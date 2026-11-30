@@ -7161,6 +7161,336 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/9"
+      },
+      "2026-12-01": {
+        "created_at": "2026-11-30T18:48:25.308133+00:00",
+        "papers": {
+          "2611.35590": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2611.35590v1"
+            },
+            "title": "GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation",
+            "title_zh": "GeoScope：遥感推理分割中掩码对象与合并策略的选择",
+            "url": "https://arxiv.org/abs/2611.35590v1",
+            "vote": "pending"
+          },
+          "2611.36109": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "medical"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "radiology"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "anatomy"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "lesion"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "tumor"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "MRI"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "CT"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "PET"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "3D medical"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmenting"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "MLLM"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2611.36109v1"
+            },
+            "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+            "title_zh": "RadContour：冻结的多模态大语言模型能否分割 3D 医学图像？",
+            "url": "https://arxiv.org/abs/2611.36109v1",
+            "vote": "pending"
+          },
+          "2611.36409": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "visual grounding"
+                      }
+                    ],
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "VLM",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "multimodal large language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "large language model"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "visual grounding"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2611.36409v1"
+            },
+            "title": "Task-Aware Reasoning for Unified Multi-Task Visual Grounding",
+            "title_zh": "面向统一多任务视觉定位的任务感知推理",
+            "url": "https://arxiv.org/abs/2611.36409v1",
+            "vote": "pending"
+          },
+          "2611.36529": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "lesion"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "MRI"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "title"
+                        ],
+                        "keyword": "vision-language model"
+                      },
+                      {
+                        "fields": [
+                          "title"
+                        ],
+                        "keyword": "vision language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2611.36529v1"
+            },
+            "title": "LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation",
+            "title_zh": "LesionSpeak：面向接地式脑部MRI报告生成的视觉语言模型分割引导LoRA适配",
+            "url": "https://arxiv.org/abs/2611.36529v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
