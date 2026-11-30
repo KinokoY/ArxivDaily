@@ -4,6 +4,14 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-01 | Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation | 待翻译 | [arXiv 2611.37682v1](https://arxiv.org/abs/2611.37682v1) |
+| 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | 待翻译 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
+| 2026-12-01 | LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation | 待翻译 | [arXiv 2611.36529v1](https://arxiv.org/abs/2611.36529v1) |
+| 2026-12-01 | Task-Aware Reasoning for Unified Multi-Task Visual Grounding | 待翻译 | [arXiv 2611.36409v1](https://arxiv.org/abs/2611.36409v1) |
+| 2026-12-01 | Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study | 待翻译 | [arXiv 2611.36242v1](https://arxiv.org/abs/2611.36242v1) |
+| 2026-12-01 | RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images? | 待翻译 | [arXiv 2611.36109v1](https://arxiv.org/abs/2611.36109v1) |
+| 2026-12-01 | GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation | 待翻译 | [arXiv 2611.35590v1](https://arxiv.org/abs/2611.35590v1) |
+| 2026-12-01 | Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays | 待翻译 | [arXiv 2611.35399v1](https://arxiv.org/abs/2611.35399v1) |
 | 2026-11-28 | A multimodal foundation model for tissue proteomics and morphology in cancer | 用于癌症组织蛋白质组学与形态学的多模态基础模型 | [arXiv 2611.31451v1](https://arxiv.org/abs/2611.31451v1) |
 | 2026-11-27 | SPiXSeg: Rethinking MLLM-based Image Segmentation as Superpixel Classification | SPiXSeg：将基于MLLM的图像分割重新思考为超像素分类 | [arXiv 2611.33842v1](https://arxiv.org/abs/2611.33842v1) |
 | 2026-11-27 | CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination | CHD-Bench：通过交互式检查诊断先天性心脏病 | [arXiv 2611.33775v1](https://arxiv.org/abs/2611.33775v1) |
