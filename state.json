@@ -23186,6 +23186,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Visual grounding spans a family of tasks, including spatial grounding, temporal grounding, spatio-temporal grounding, tracking, and segmentation. Recent work has shown that reinforcement learning can train these grounding tasks jointly within a single multimodal large language model. However, existing approaches normalize each task separately, placing related grounding tasks on different advantage scales. We propose Task-Aware Reasoning (TAR), which combines unified advantage normalization with a generated task declaration. We use a shared normalization denominator for all visual grounding tasks, placing their advantage magnitudes on a common reference scale. Since each grounding task requires its own reasoning process and output schema, the model first generates a task declaration that conditions all subsequent reasoning and output. Extensive experiments show that TAR achieves state-of-the-art performance among generalist models on most grounding benchmarks. Across representative benchmarks, TAR delivers gains of +4.4 AO on GOT-10k, +5.2 R@0.5 on ActivityNet, +3.3 cIoU on RefCOCOg, and +4.8 J&F on ReasonVOS over prior generalist models, while remaining competitive on general image and video QA.",
@@ -23205,6 +23206,18 @@
         "updated": "2026-11-26T17:13:56+00:00",
         "version_id": "2611.36409v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_rl",
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -23426,7 +23439,7 @@
         "source": "matched",
         "version_id": "2611.36409v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2611.36409v1"
       ]
