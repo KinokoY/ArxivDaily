@@ -209,7 +209,7 @@
       "created_at": "2026-11-29T15:15:05.478641+00:00"
     },
     "20261130T183934Z-0cce4676-d138667f9e5b": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-11-30T18:39:34.874318+00:00"
     }
   },
@@ -693,10 +693,12 @@
     "2026-12-01": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261130T183934Z-0cce4676-d138667f9e5b"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -5958,6 +5960,8 @@
     "20261130T183934Z-0cce4676-d138667f9e5b": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/01/20261130T183934Z-0cce4676-d138667f9e5b.md",
+      "attempt_run": "20261130T183934Z-0cce4676",
+      "attempt_started": "2026-11-30T18:48:37.749765+00:00",
       "chain_root": "20261130T183934Z-0cce4676-d138667f9e5b",
       "chain_roots": [
         "20261130T183934Z-0cce4676-d138667f9e5b"
@@ -6424,6 +6428,7 @@
         }
       ],
       "notification_hash": "7e51451ce04f88758f88121b04b278d577708af4c94f5fdb34c3b458443d95ae",
+      "quota_day": "2026-12-01",
       "recovery_of": [],
       "rendered": {
         "2611.35590": "rendered_inline_translation",
@@ -6433,7 +6438,7 @@
       },
       "run_id": "20261130T183934Z-0cce4676",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -23484,6 +23489,7 @@
       ]
     },
     "2611.35590": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -23510,7 +23516,18 @@
           "摘要未显示 RL 或 DPO 方法贡献；若正文包含 RL/DPO 训练，需要另行核实。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261130T183934Z-0cce4676-d138667f9e5b",
+      "events": [
+        {
+          "at": "2026-11-30T18:48:37.749765+00:00",
+          "digest_id": "20261130T183934Z-0cce4676-d138667f9e5b",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
       "intended_tier": "translation",
@@ -23534,6 +23551,7 @@
         "updated": "2026-11-26T05:50:54+00:00",
         "version_id": "2611.35590v1"
       },
+      "pending_digest": "20261130T183934Z-0cce4676-d138667f9e5b",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -23630,6 +23648,7 @@
       ]
     },
     "2611.36109": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -23659,7 +23678,18 @@
           "未确认该管线在更复杂隐含请求或空间/位置推理任务上的泛化能力。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261130T183934Z-0cce4676-d138667f9e5b",
+      "events": [
+        {
+          "at": "2026-11-30T18:48:37.749765+00:00",
+          "digest_id": "20261130T183934Z-0cce4676-d138667f9e5b",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
       "intended_tier": "translation",
@@ -23679,6 +23709,7 @@
         "updated": "2026-11-26T13:55:30+00:00",
         "version_id": "2611.36109v1"
       },
+      "pending_digest": "20261130T183934Z-0cce4676-d138667f9e5b",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -24049,6 +24080,7 @@
       ]
     },
     "2611.36409": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -24077,7 +24109,18 @@
           "未确认与 DPO 等偏好优化方法的直接关系或比较。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261130T183934Z-0cce4676-d138667f9e5b",
+      "events": [
+        {
+          "at": "2026-11-30T18:48:37.749765+00:00",
+          "digest_id": "20261130T183934Z-0cce4676-d138667f9e5b",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
       "intended_tier": "translation",
@@ -24100,6 +24143,7 @@
         "updated": "2026-11-26T17:13:56+00:00",
         "version_id": "2611.36409v1"
       },
+      "pending_digest": "20261130T183934Z-0cce4676-d138667f9e5b",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -24346,6 +24390,7 @@
       ]
     },
     "2611.36529": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -24375,7 +24420,18 @@
           "是否使用RL/DPO未提及，摘要中无相关方法贡献证据"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261130T183934Z-0cce4676-d138667f9e5b",
+      "events": [
+        {
+          "at": "2026-11-30T18:48:37.749765+00:00",
+          "digest_id": "20261130T183934Z-0cce4676-d138667f9e5b",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
       "intended_tier": "translation",
@@ -24400,6 +24456,7 @@
         "updated": "2026-11-26T18:32:50+00:00",
         "version_id": "2611.36529v1"
       },
+      "pending_digest": "20261130T183934Z-0cce4676-d138667f9e5b",
       "presentation_modules": [
         "title",
         "title_translation",
