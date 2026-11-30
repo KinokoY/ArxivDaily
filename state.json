@@ -23120,9 +23120,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "In this work, we go beyond conventional sparse prompting by proposing reference-guided progressive prototype-prompted SAM (RPP-SAM) for 2D vessel segmentation.",
+          "It incorporates vascular prompt embeddings into every upsampling stage through a dedicated attention mechanism, enabling progressive refinement of multi-scale vascular features during decoding.",
+          "To address this, we propose reference-guided vascular prototype learning, which estimates query-specific prototypes from top-$k$ vascular reference graphs retrieved from a database, eliminating the need for query mask annotations at inference."
+        ],
+        "dpo_is_method": false,
+        "reason": "This is a SAM-based 2D vessel segmentation architecture using progressive prototype prompting and reference-guided prototype retrieval. It does not address medical reasoning segmentation, implicit/spatial requests to pixel masks, DPO/RL, topology/structural objectives, or a theoretically grounded SAM loss/optimization target. The rule hit 'transferable_objective' is not supported: the abstract describes attention/prompt/prototype mechanisms, not an optimization objective with theory and transfer evidence.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "No evidence in the abstract that DPO or RL is used.",
+          "No evidence of a new segmentation loss or optimization objective with theoretical and transferable justification.",
+          "No evidence of reasoning segmentation or implicit/spatial language-to-mask inference."
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Vessel segmentation across diverse anatomies and imaging modalities remains challenging due to complex vascular morphologies, large-scale variations, and low contrast. Although foundation models such as the Segment Anything Model (SAM) have shown promising generalization, their conventional sparse prompting at the initial decoding stage provides limited guidance for recovering fine vascular structures. Moreover, the original decoder struggles to preserve tiny vessels and fine-grained details. In this work, we go beyond conventional sparse prompting by proposing reference-guided progressive prototype-prompted SAM (RPP-SAM) for 2D vessel segmentation. It incorporates vascular prompt embeddings into every upsampling stage through a dedicated attention mechanism, enabling progressive refinement of multi-scale vascular features during decoding. However, vascular prototypes typically require ground-truth masks, which are unavailable during inference. To address this, we propose reference-guided vascular prototype learning, which estimates query-specific prototypes from top-$k$ vascular reference graphs retrieved from a database, eliminating the need for query mask annotations at inference. Together, these components enable fully automatic segmentation while preserving fine-grained vascular characteristics. Extensive experiments on 20 public datasets across multiple anatomies and imaging modalities demonstrate that RPP-SAM consistently outperforms existing general medical and vessel-specific segmentation foundation models, improving the overall Dice and IoU by 2.78 and 4.45 percentage points on average, respectively. Code and model weights will be publicly released.",
         "authors": [
@@ -23194,6 +23218,7 @@
         "source": "matched",
         "version_id": "2611.37682v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -23250,12 +23275,7 @@
         "source": "matched",
         "version_id": "2611.37682v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2611.37682v1"
       ]
