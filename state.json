@@ -23049,9 +23049,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Open-vocabulary semantic segmentation uses text phrases to flexibly specify categories of interest across diverse remote-sensing tasks.",
+          "We propose PhraseSAM, a training-free framework built on frozen SAM 3 that selects complementary phrases and corrects class conflicts.",
+          "Across eight remote-sensing datasets, PhraseSAM achieves 60.5% mean mIoU, compared with 54.2% for GLoP-SAM3."
+        ],
+        "dpo_is_method": false,
+        "reason": "The paper is a training-free open-vocabulary remote-sensing segmentation framework using frozen SAM 3, LLM-generated phrases, phrase selection, and class-conflict correction. It does not propose RL, DPO, medical reasoning segmentation, or a traditional segmentation objective with theoretical and transfer evidence. The transferable_objective rule hit is only a keyword-level signal and is not substantiated by the abstract.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Open-vocabulary semantic segmentation uses text phrases to flexibly specify categories of interest across diverse remote-sensing tasks. However, the same class can have very different appearances across remote-sensing scenes. A single phrase may therefore cover only part of the class. Although expanding the phrase set can improve coverage, some phrases repeat existing responses, while others may activate competing classes and alter pixel labels. Semantically similar classes can still compete for the same pixels after phrase selection. We propose PhraseSAM, a training-free framework built on frozen SAM 3 that selects complementary phrases and corrects class conflicts. A large language model directly generates foreground candidate phrases and a background phrase set from the full class list. Foreground phrases are selected for class support, separation from competing classes, and complementary coverage; the background phrase set remains fixed. PhraseSAM identifies competing classes from their mutual responses and uses calibration pixels to set thresholds for changing pixel labels between those classes. The selected phrase set and correction rules are fixed before inference, with at most one correction per pixel. Across eight remote-sensing datasets, PhraseSAM achieves 60.5% mean mIoU, compared with 54.2% for GLoP-SAM3.",
         "authors": [
@@ -23110,6 +23130,7 @@
         "source": "matched",
         "version_id": "2611.36989v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -23152,12 +23173,7 @@
         "source": "matched",
         "version_id": "2611.36989v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2611.36989v1"
       ]
