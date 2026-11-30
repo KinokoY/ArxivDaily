@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-01 | Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation | 待翻译 | [arXiv 2611.37682v1](https://arxiv.org/abs/2611.37682v1) |
 | 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | 待翻译 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
-| 2026-12-01 | LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation | 待翻译 | [arXiv 2611.36529v1](https://arxiv.org/abs/2611.36529v1) |
+| 2026-12-01 | LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation | LesionSpeak：面向接地式脑部MRI报告生成的视觉语言模型分割引导LoRA适配 | [arXiv 2611.36529v1](https://arxiv.org/abs/2611.36529v1) |
 | 2026-12-01 | Task-Aware Reasoning for Unified Multi-Task Visual Grounding | 待翻译 | [arXiv 2611.36409v1](https://arxiv.org/abs/2611.36409v1) |
 | 2026-12-01 | Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study | 待翻译 | [arXiv 2611.36242v1](https://arxiv.org/abs/2611.36242v1) |
 | 2026-12-01 | RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images? | 待翻译 | [arXiv 2611.36109v1](https://arxiv.org/abs/2611.36109v1) |
