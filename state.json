@@ -22955,9 +22955,35 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We present LesionSpeak, a segmentation-guided LoRA adaptation framework that uses lesion masks as training-time supervision without requiring masks at inference.",
+          "we encode segmentation-derived laterality and lesion attributes as structured training supervision and study contour-guided training.",
+          "the auxiliary lesion-aware vision-adapted variant additionally predicts lesion attributes before generating a report.",
+          "Replacing the patient MRI with another patient's image from the same cohort and MRI sequence reduces laterality agreement by 16.92-24.13 percentage points across the three auxiliary-model seeds"
+        ],
+        "dpo_is_method": false,
+        "reason": "摘要显示任务为脑MRI grounded报告生成，方法为分割引导的LoRA适配，利用病灶掩码作为训练期结构化监督（侧别/属性）且推理不需掩码；有真实方法贡献和空间侧别监督，但不是推理分割到像素掩码，且无RL/DPO或理论/迁移目标证据，因此与核心兴趣部分相关但需正文确认。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 58,
+        "status": "uncertain",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "是否在推理阶段进行像素级掩码推理或输出未被摘要支持",
+          "分割引导是否构成空间/位置推理到像素掩码的机制尚不明确",
+          "是否有理论依据或可迁移到推理分割的目标未被摘要支持",
+          "是否使用RL/DPO未提及，摘要中无相关方法贡献证据"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Brain MRI report generation requires more than fluent text. A useful model must identify the lesion, use the MRI sequence context appropriately, and describe findings that match the input image. However, vision-language models trained only on image-report pairs often produce plausible reports that still confuse lesion side, misidentify sequence type, or mention unsupported findings. We present LesionSpeak, a segmentation-guided LoRA adaptation framework that uses lesion masks as training-time supervision without requiring masks at inference. Using 1,938 training MRI-report records from the AutoRG-Brain RadGenome-Brain MRI dataset, we encode segmentation-derived laterality and lesion attributes as structured training supervision and study contour-guided training. In the auxiliary comparison, all compared models receive MRI montages and sequence metadata; the auxiliary lesion-aware vision-adapted variant additionally predicts lesion attributes before generating a report. On 580 test records, without segmentation masks for input construction or generation, the fine-tuned baseline with seed 42 achieves BLEU-1 of 27.80, while the auxiliary variant achieves BLEU-1 of 30.89 +/- 1.16, BLEU-4 of 10.46 +/- 0.74, ROUGE-L of 34.00 +/- 0.95, and BERTScore-F1 of 57.27 +/- 0.59 across three training seeds (mean +/- sample standard deviation). Reference-text laterality agreement is 70.48 +/- 2.59% across three training seeds on 402 eligible test records, compared with 56.22% for the fine-tuned baseline (seed 42). Replacing the patient MRI with another patient's image from the same cohort and MRI sequence reduces laterality agreement by 16.92-24.13 percentage points across the three auxiliary-model seeds, whereas the fine-tuned baseline (seed 42) shows a 0.00-point difference, supporting image dependence of the auxiliary model's reference-text laterality agreement.",
         "authors": [
@@ -23039,6 +23065,7 @@
         "source": "matched",
         "version_id": "2611.36529v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -23103,12 +23130,7 @@
         "source": "matched",
         "version_id": "2611.36529v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "selection"
-      },
+      "stage": "uncertain",
       "versions": [
         "2611.36529v1"
       ]
