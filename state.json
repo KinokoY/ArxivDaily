@@ -22455,9 +22455,35 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Medical vision-language models (VLMs) predominantly rely on global image-report alignment, which captures holistic semantic correspondence but provides limited supervision for localized visual representations.",
+          "We present CheXLoc, a report-supervised framework that learns locally aligned visual representations from paired chest radiographs and reports without explicit spatial annotations.",
+          "CheXLoc derives entity-informed token weights by learning importance weights for clinical entity types and mapping them to the corresponding report tokens.",
+          "The resulting token weights modulate the contributions of individual tokens to local patch-token alignment, complementing global image-report alignment.",
+          "These results support the use of radiology reports as scalable weak supervision for learning locally aligned visual representations without spatial annotations."
+        ],
+        "dpo_is_method": false,
+        "reason": "This is a medical vision-language pretraining paper for local image-report alignment using entity-informed token weights. It does not address reasoning segmentation, implicit/spatial reasoning to pixel masks, DPO/RL methods, or traditional segmentation objectives with theory and transfer evidence. The reported transfer is to disease classification, not mask prediction or reasoning segmentation.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "Whether token-level local alignment could be adapted to medical reasoning segmentation is not shown.",
+          "The abstract provides no pixel/mask-level localization or reasoning-segmentation evaluation.",
+          "No evidence of DPO, reinforcement learning, or a segmentation objective with theoretical/transfer justification is present."
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical vision-language models (VLMs) predominantly rely on global image-report alignment, which captures holistic semantic correspondence but provides limited supervision for localized visual representations. Methods that explicitly learn local representations often require costly spatial annotations, including bounding boxes, segmentation masks, or radiologist gaze. We present CheXLoc, a report-supervised framework that learns locally aligned visual representations from paired chest radiographs and reports without explicit spatial annotations. CheXLoc derives entity-informed token weights by learning importance weights for clinical entity types and mapping them to the corresponding report tokens. The resulting token weights modulate the contributions of individual tokens to local patch-token alignment, complementing global image-report alignment. Pretrained on 240,197 radiographs from 59,693 patients, CheXLoc achieves the highest 1/RadCliQ-V1 scores among the evaluated methods on MIMIC-CXR, CheXpert Plus, and ReXGradient. Relative to MAIRA-2-7B, its scores are higher by 53.2%, 8.2%, and 55.7%, respectively. With 0.282 billion parameters, CheXLoc requires 17.4% as much peak GPU memory and 22.7% as much inference time as MAIRA-2-7B. Its visual representations also transfer to disease classification, achieving AUROCs of 0.966 and 0.937 on Shenzhen and TBX11K, respectively, with 1% of the downstream training data. Image-removal and lesion-level perturbation analyses further show that generated reports are sensitive to visual input and disease-specific regions. These results support the use of radiology reports as scalable weak supervision for learning locally aligned visual representations without spatial annotations.",
         "authors": [
@@ -22544,6 +22570,7 @@
         "source": "matched",
         "version_id": "2611.35399v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -22612,12 +22639,7 @@
         "source": "matched",
         "version_id": "2611.35399v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2611.35399v1"
       ]
