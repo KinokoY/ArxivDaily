@@ -22551,7 +22551,9 @@
       ]
     },
     "2611.35590": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
@@ -22572,6 +22574,40 @@
         "published": "2026-11-26T05:50:54+00:00",
         "title": "GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation",
         "updated": "2026-11-26T05:50:54+00:00",
+        "version_id": "2611.35590v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2611.35590v1"
       },
       "rule_hits": [
@@ -22612,6 +22648,11 @@
         "version_id": "2611.35590v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-11-30T18:39:34.874318+00:00",
+        "run_id": "20261130T183934Z-0cce4676",
+        "stage": "selection"
+      },
       "versions": [
         "2611.35590v1"
       ]
