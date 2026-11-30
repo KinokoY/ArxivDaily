@@ -22617,7 +22617,9 @@
       ]
     },
     "2611.36109": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
@@ -22634,6 +22636,103 @@
         "published": "2026-11-26T13:55:30+00:00",
         "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
         "updated": "2026-11-26T13:55:30+00:00",
+        "version_id": "2611.36109v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomy"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "lesion"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MRI"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "PET"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "3D medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MLLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2611.36109v1"
       },
       "rule_hits": [
@@ -22737,6 +22836,11 @@
         "version_id": "2611.36109v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-11-30T18:39:34.874318+00:00",
+        "run_id": "20261130T183934Z-0cce4676",
+        "stage": "selection"
+      },
       "versions": [
         "2611.36109v1"
       ]
