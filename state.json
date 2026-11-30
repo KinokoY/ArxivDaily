@@ -22620,9 +22620,35 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words.",
+          "We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion.",
+          "The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes.",
+          "Deterministic geometry then assembles the outlines into a 3D mask."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文提出 RadContour，一种无需训练的冻结多模态大模型管线，用于文本提示的 3D 医学图像分割。其方法贡献在于由 MLLM 从自由文本提示规划目标、由粗到细进行 3D 定位，并在关键帧上描绘闭合轮廓，再以确定性几何组装为 3D 掩码。这直接对应医学影像中从文本/空间推理到像素或体素掩码的机制研究，且包含 17 个 CT/MRI/PET 基准的零样本评估。论文未将 RL 或 DPO 作为方法贡献，因此不标记为 RL/DPO 方法。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 86,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未读取正文，无法确认“plans the target”和“localizes it in 3D from coarse to fine”是否包含可验证的显式空间推理机制，还是主要由提示工程与几何后处理实现。",
+          "摘要未说明是否与推理分割或医学推理分割方法进行直接比较；性能主要报告 Dice 指标。",
+          "未确认其训练无关 MLLM 管线是否存在隐含的优化目标或理论分析。",
+          "未确认该管线在更复杂隐含请求或空间/位置推理任务上的泛化能力。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
         "authors": [
@@ -22735,6 +22761,7 @@
         "source": "matched",
         "version_id": "2611.36109v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -22835,12 +22862,7 @@
         "source": "matched",
         "version_id": "2611.36109v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2611.36109v1"
       ]
