@@ -207,6 +207,10 @@
     "20261129T151505Z-317ec8a8-35c74786a0a6": {
       "attempts": 1,
       "created_at": "2026-11-29T15:15:05.478641+00:00"
+    },
+    "20261130T183934Z-0cce4676-d138667f9e5b": {
+      "attempts": 0,
+      "created_at": "2026-11-30T18:39:34.874318+00:00"
     }
   },
   "collection": {
@@ -5950,6 +5954,486 @@
       "run_id": "20261129T151505Z-317ec8a8",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261130T183934Z-0cce4676-d138667f9e5b": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/01/20261130T183934Z-0cce4676-d138667f9e5b.md",
+      "chain_root": "20261130T183934Z-0cce4676-d138667f9e5b",
+      "chain_roots": [
+        "20261130T183934Z-0cce4676-d138667f9e5b"
+      ],
+      "content_hash": "d138667f9e5b02de32ce276c5b7a43e9bb348bda6d85da8aee3767d9bdeafd77",
+      "created_at": "2026-11-30T18:39:34.874318+00:00",
+      "day": "2026-12-01",
+      "digest_id": "20261130T183934Z-0cce4676-d138667f9e5b",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/10",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Brain MRI report generation requires more than fluent text. A useful model must identify the lesion, use the MRI sequence context appropriately, and describe findings that match the input image. However, vision-language models trained only on image-report pairs often produce plausible reports that still confuse lesion side, misidentify sequence type, or mention unsupported findings. We present LesionSpeak, a segmentation-guided LoRA adaptation framework that uses lesion masks as training-time supervision without requiring masks at inference. Using 1,938 training MRI-report records from the AutoRG-Brain RadGenome-Brain MRI dataset, we encode segmentation-derived laterality and lesion attributes as structured training supervision and study contour-guided training. In the auxiliary comparison, all compared models receive MRI montages and sequence metadata; the auxiliary lesion-aware vision-adapted variant additionally predicts lesion attributes before generating a report. On 580 test records, without segmentation masks for input construction or generation, the fine-tuned baseline with seed 42 achieves BLEU-1 of 27.80, while the auxiliary variant achieves BLEU-1 of 30.89 +/- 1.16, BLEU-4 of 10.46 +/- 0.74, ROUGE-L of 34.00 +/- 0.95, and BERTScore-F1 of 57.27 +/- 0.59 across three training seeds (mean +/- sample standard deviation). Reference-text laterality agreement is 70.48 +/- 2.59% across three training seeds on 402 eligible test records, compared with 56.22% for the fine-tuned baseline (seed 42). Replacing the patient MRI with another patient's image from the same cohort and MRI sequence reduces laterality agreement by 16.92-24.13 percentage points across the three auxiliary-model seeds, whereas the fine-tuned baseline (seed 42) shows a 0.00-point difference, supporting image dependence of the auxiliary model's reference-text laterality agreement.",
+            "authors": [
+              "Almustapha A. Wakili",
+              "Muhammad Adam",
+              "Julius Akan",
+              "Stephanie Y. Jo",
+              "Lei Zhang",
+              "Woosub Jung"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.36529v1",
+            "published": "2026-11-26T18:32:50+00:00",
+            "title": "LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation",
+            "updated": "2026-11-26T18:32:50+00:00",
+            "version_id": "2611.36529v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "lesion"
+                    },
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "MRI"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "title"
+                      ],
+                      "keyword": "vision-language model"
+                    },
+                    {
+                      "fields": [
+                        "title"
+                      ],
+                      "keyword": "vision language model"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "vision-language models"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2611.36529v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "脑部MRI报告生成不仅仅需要流畅的文本。一个有用的模型必须识别病灶、恰当利用MRI序列上下文，并描述与输入图像相符的发现。然而，仅基于图像-报告对训练的视觉语言模型常生成看似合理但仍会混淆病灶侧别、误判序列类型或提及无依据发现的报告。我们提出LesionSpeak，一种分割引导的LoRA适配框架，在训练时使用病灶掩膜作为监督，但在推理时无需掩膜。使用来自AutoRG-Brain RadGenome-Brain MRI数据集的1,938条训练MRI-报告记录，我们将分割衍生的侧别和病灶属性编码为结构化训练监督，并研究轮廓引导训练。在辅助比较中，所有对比模型均接收MRI拼图和序列元数据；辅助病灶感知视觉适配变体在生成报告前额外预测病灶属性。在580条测试记录上，在输入构建或生成均不使用分割掩膜的情况下，种子42的微调基线达到BLEU-1为27.80，而辅助变体在三个训练种子上的BLEU-1为30.89 +/- 1.16，BLEU-4为10.46 +/- 0.74，ROUGE-L为34.00 +/- 0.95，BERTScore-F1为57.27 +/- 0.59（均值 +/- 样本标准差）。在402条合格测试记录上，三个训练种子的参考文本侧别一致率为70.48 +/- 2.59%，而微调基线（种子42）为56.22%。将患者MRI替换为同一队列和MRI序列的另一患者图像后，三个辅助模型种子的侧别一致率下降16.92-24.13个百分点，而微调基线（种子42）差异为0.00个百分点，这支持了辅助模型参考文本侧别一致率的图像依赖性。",
+            "title_zh": "LesionSpeak：面向接地式脑部MRI报告生成的视觉语言模型分割引导LoRA适配"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Visual grounding spans a family of tasks, including spatial grounding, temporal grounding, spatio-temporal grounding, tracking, and segmentation. Recent work has shown that reinforcement learning can train these grounding tasks jointly within a single multimodal large language model. However, existing approaches normalize each task separately, placing related grounding tasks on different advantage scales. We propose Task-Aware Reasoning (TAR), which combines unified advantage normalization with a generated task declaration. We use a shared normalization denominator for all visual grounding tasks, placing their advantage magnitudes on a common reference scale. Since each grounding task requires its own reasoning process and output schema, the model first generates a task declaration that conditions all subsequent reasoning and output. Extensive experiments show that TAR achieves state-of-the-art performance among generalist models on most grounding benchmarks. Across representative benchmarks, TAR delivers gains of +4.4 AO on GOT-10k, +5.2 R@0.5 on ActivityNet, +3.3 cIoU on RefCOCOg, and +4.8 J&F on ReasonVOS over prior generalist models, while remaining competitive on general image and video QA.",
+            "authors": [
+              "Sheng Cheng",
+              "Wenhao Wu",
+              "Bolin Lai",
+              "Xiaofeng Gao",
+              "Davide Modolo"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.36409v1",
+            "published": "2026-11-26T17:13:56+00:00",
+            "title": "Task-Aware Reasoning for Unified Multi-Task Visual Grounding",
+            "updated": "2026-11-26T17:13:56+00:00",
+            "version_id": "2611.36409v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_rl",
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "REASON",
+                  "RL_PREF"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "visual grounding"
+                    }
+                  ],
+                  "RL_PREF": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "reinforcement learning"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "general_rl"
+              },
+              {
+                "groups": [
+                  "SEG",
+                  "VLM",
+                  "RL_PREF"
+                ],
+                "keywords": {
+                  "RL_PREF": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "reinforcement learning"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "multimodal large language model"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "large language model"
+                    }
+                  ]
+                },
+                "route": "general_rl"
+              },
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "visual grounding"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2611.36409v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "视觉定位涵盖一系列任务，包括空间定位、时间定位、时空定位、跟踪和分割。近期工作表明，强化学习可以在单一多模态大语言模型内联合训练这些定位任务。然而，现有方法对每个任务分别进行归一化，使相关定位任务处于不同的优势尺度上。我们提出任务感知推理（Task-Aware Reasoning, TAR），它将统一优势归一化与生成式任务声明相结合。我们对所有视觉定位任务使用共享的归一化分母，将其优势幅度置于共同的参考尺度上。由于每个定位任务都需要各自的推理过程和输出模式，模型首先生成一个任务声明，以此作为所有后续推理和输出的条件。大量实验表明，TAR 在大多数定位基准上取得了通用模型中的最先进性能。在代表性基准上，与先前的通用模型相比，TAR 在 GOT-10k 上提升 +4.4 AO，在 ActivityNet 上提升 +5.2 R@0.5，在 RefCOCOg 上提升 +3.3 cIoU，在 ReasonVOS 上提升 +4.8 J&F，同时在一般图像和视频问答上保持竞争力。",
+            "title_zh": "面向统一多任务视觉定位的任务感知推理"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
+            "authors": [
+              "Abdullah Hamdi",
+              "Carlos Hinojosa"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.36109v1",
+            "published": "2026-11-26T13:55:30+00:00",
+            "title": "RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images?",
+            "updated": "2026-11-26T13:55:30+00:00",
+            "version_id": "2611.36109v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "medical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "radiology"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "anatomy"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "lesion"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "tumor"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "MRI"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "CT"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "PET"
+                    },
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "3D medical"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmenting"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "MLLM"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2611.36109v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "在 3D 医学图像中分割解剖结构和病变是诊断、治疗规划和疾病监测的基础。然而，密集的 3D 标注是医学中最稀缺的数据之一，而基于这些标注训练的分割模型在训练分布之外泛化能力很差。通用多模态大语言模型（MLLMs）并非为分割体数据而训练，但它们已经掌握了临床医生用语言描述的许多解剖学和放射学知识。我们提出 RadContour，一种无需训练的流程，将冻结的 MLLM 转变为面向 CT、MRI 和 PET 体数据的文本提示 3D 分割器，在切片上绘制轮廓，如同放射科医生勾画病灶。MLLM 是唯一的视觉组件。它从自由文本提示中规划目标，由粗到细地在 3D 中定位目标，并在少数关键帧上描绘闭合轮廓。随后，确定性几何方法将这些轮廓组装成 3D 掩码。我们在涵盖 923 个体数据的 17 个公开 CT、MRI 和 PET 基准上对 RadContour 进行零样本评估。在九个肿瘤和病变基准上，RadContour 在相同病例上匹配了训练过的当前最优方法的平均 Dice（58.7 对 58.4），并且是其他所有训练过的文本可提示模型的两倍以上。在软组织肉瘤上，它几乎使最佳训练模型的 Dice 翻倍（76.5 对 39.3）。在 25 个骨干 MLLM 上，准确率随骨干强度变化，而流程保持不变。",
+            "title_zh": "RadContour：冻结的多模态大语言模型能否分割 3D 医学图像？"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Remote sensing reasoning segmentation requires models to infer requested regions, delineate their spatial extent, and organize masks into specified output groups. Visually similar instances often induce duplicate localization, and accurate foreground coverage can still accompany incorrect grouping. Existing benchmarks evaluate queries in isolation, offering limited insight into whether predictions track changes in target selection and grouping on the same scene. Thus, we construct GeoScope-Bench with 851 same-image instruction pairs annotated with reference masks and output groups across five controlled transitions: identity, extent, membership, partition, and paraphrasing. We further propose GeoScope to explicitly decouple atomic target localization from topological group assembly via a structured plan. To prevent similarly described targets from collapsing onto one instance, Joint Mask-Token Readout concatenates target segments in a single causal sequence, conditioning later mask-token states on earlier target context for implicit feature-space de-duplication. Experiments show that GeoScope substantially leads on GeoScope-Bench and achieves the highest mean scores on EarthReason and three zero-shot referring benchmarks. The benchmark and code will be publicly released at https://github.com/YeeCharm/GeoScope.",
+            "authors": [
+              "Yichang Luo",
+              "Shixiong Liu",
+              "Kan Wei",
+              "Yan Zhao",
+              "Boxiang Yang",
+              "Lei Wang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2611.35590v1",
+            "published": "2026-11-26T05:50:54+00:00",
+            "title": "GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation",
+            "updated": "2026-11-26T05:50:54+00:00",
+            "version_id": "2611.35590v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "reasoning segmentation"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2611.35590v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "遥感推理分割要求模型推断所请求的区域、描绘其空间范围，并将掩码组织为指定的输出分组。视觉上相似的实例常导致重复定位，而准确的前景覆盖仍可能伴随错误的分组。现有基准孤立地评估查询，难以揭示预测是否随同一场景中目标选择与分组的变化而变化。因此，我们构建了 GeoScope-Bench，包含 851 个同图像指令对，标注了参考掩码和输出分组，覆盖五种受控变换：同一性、范围、成员关系、划分和改写。我们进一步提出 GeoScope，通过结构化计划将原子目标定位与拓扑分组组装显式解耦。为防止描述相似的目标坍缩到同一实例上，联合掩码-令牌读出将目标片段拼接在单个因果序列中，使后续掩码-令牌状态以先前目标上下文为条件，从而在隐特征空间实现去重。实验表明，GeoScope 在 GeoScope-Bench 上大幅领先，并在 EarthReason 和三个零样本指代基准上取得最高平均分。基准与代码将在 https://github.com/YeeCharm/GeoScope 公开发布。",
+            "title_zh": "GeoScope：遥感推理分割中掩码对象与合并策略的选择"
+          }
+        }
+      ],
+      "notification_hash": "7e51451ce04f88758f88121b04b278d577708af4c94f5fdb34c3b458443d95ae",
+      "recovery_of": [],
+      "rendered": {
+        "2611.35590": "rendered_inline_translation",
+        "2611.36109": "rendered_inline_translation",
+        "2611.36409": "rendered_inline_translation",
+        "2611.36529": "rendered_inline_translation"
+      },
+      "run_id": "20261130T183934Z-0cce4676",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
