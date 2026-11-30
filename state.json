@@ -22815,9 +22815,34 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Recent work has shown that reinforcement learning can train these grounding tasks jointly within a single multimodal large language model.",
+          "We propose Task-Aware Reasoning (TAR), which combines unified advantage normalization with a generated task declaration.",
+          "We use a shared normalization denominator for all visual grounding tasks, placing their advantage magnitudes on a common reference scale.",
+          "Extensive experiments show that TAR achieves state-of-the-art performance among generalist models on most grounding benchmarks."
+        ],
+        "dpo_is_method": false,
+        "reason": "摘要明确将强化学习作为统一多任务视觉定位的训练方法，并提出统一优势归一化与任务声明生成；这是通用视觉定位/分割中的 RL 方法贡献，而非仅背景提及或基线比较。方法涉及空间、时序、跟踪与分割等多任务，与推理分割和位置到掩码的兴趣相关；但不涉及医学影像，也没有 DPO 或充分理论/迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "general_rl",
+        "score": 78,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未确认统一优势归一化的理论依据是否充分。",
+          "未确认生成的 task declaration 是否属于语言思维链，还是仅作为条件化输出格式。",
+          "未确认与 DPO 等偏好优化方法的直接关系或比较。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Visual grounding spans a family of tasks, including spatial grounding, temporal grounding, spatio-temporal grounding, tracking, and segmentation. Recent work has shown that reinforcement learning can train these grounding tasks jointly within a single multimodal large language model. However, existing approaches normalize each task separately, placing related grounding tasks on different advantage scales. We propose Task-Aware Reasoning (TAR), which combines unified advantage normalization with a generated task declaration. We use a shared normalization denominator for all visual grounding tasks, placing their advantage magnitudes on a common reference scale. Since each grounding task requires its own reasoning process and output schema, the model first generates a task declaration that conditions all subsequent reasoning and output. Extensive experiments show that TAR achieves state-of-the-art performance among generalist models on most grounding benchmarks. Across representative benchmarks, TAR delivers gains of +4.4 AO on GOT-10k, +5.2 R@0.5 on ActivityNet, +3.3 cIoU on RefCOCOg, and +4.8 J&F on ReasonVOS over prior generalist models, while remaining competitive on general image and video QA.",
         "authors": [
@@ -22944,6 +22969,7 @@
         "source": "matched",
         "version_id": "2611.36409v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_rl",
         "general_reasoning"
@@ -23056,12 +23082,7 @@
         "source": "matched",
         "version_id": "2611.36409v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2611.36409v1"
       ]
