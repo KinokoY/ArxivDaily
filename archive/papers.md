@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-01 | Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation | 超越稀疏提示：参考引导的渐进式原型提示SAM用于血管分割 | [arXiv 2611.37682v1](https://arxiv.org/abs/2611.37682v1) |
-| 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | 待翻译 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
+| 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | PhraseSAM：面向开放词汇遥感分割的短语选择与类别校正 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
 | 2026-12-01 | LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation | LesionSpeak：面向接地式脑部MRI报告生成的视觉语言模型分割引导LoRA适配 | [arXiv 2611.36529v1](https://arxiv.org/abs/2611.36529v1) |
 | 2026-12-01 | Task-Aware Reasoning for Unified Multi-Task Visual Grounding | 面向统一多任务视觉定位的任务感知推理 | [arXiv 2611.36409v1](https://arxiv.org/abs/2611.36409v1) |
 | 2026-12-01 | Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study | 待翻译 | [arXiv 2611.36242v1](https://arxiv.org/abs/2611.36242v1) |
