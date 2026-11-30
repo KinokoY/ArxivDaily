@@ -10,7 +10,7 @@
 | 2026-12-01 | Task-Aware Reasoning for Unified Multi-Task Visual Grounding | 面向统一多任务视觉定位的任务感知推理 | [arXiv 2611.36409v1](https://arxiv.org/abs/2611.36409v1) |
 | 2026-12-01 | Do Segmentation Encoders Learn Diagnostic Representations? A Skin-Lesion Classification Study | 待翻译 | [arXiv 2611.36242v1](https://arxiv.org/abs/2611.36242v1) |
 | 2026-12-01 | RadContour: Can Frozen Multimodal LLMs Segment 3D Medical Images? | RadContour：冻结的多模态大语言模型能否分割 3D 医学图像？ | [arXiv 2611.36109v1](https://arxiv.org/abs/2611.36109v1) |
-| 2026-12-01 | GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation | 待翻译 | [arXiv 2611.35590v1](https://arxiv.org/abs/2611.35590v1) |
+| 2026-12-01 | GeoScope: What to Mask and What to Merge in Remote Sensing Reasoning Segmentation | GeoScope：遥感推理分割中掩码对象与合并策略的选择 | [arXiv 2611.35590v1](https://arxiv.org/abs/2611.35590v1) |
 | 2026-12-01 | Learning Entity-Informed Token Weights for Local Vision-Language Pretraining in Chest X-rays | 待翻译 | [arXiv 2611.35399v1](https://arxiv.org/abs/2611.35399v1) |
 | 2026-11-28 | A multimodal foundation model for tissue proteomics and morphology in cancer | 用于癌症组织蛋白质组学与形态学的多模态基础模型 | [arXiv 2611.31451v1](https://arxiv.org/abs/2611.31451v1) |
 | 2026-11-27 | SPiXSeg: Rethinking MLLM-based Image Segmentation as Superpixel Classification | SPiXSeg：将基于MLLM的图像分割重新思考为超像素分类 | [arXiv 2611.33842v1](https://arxiv.org/abs/2611.33842v1) |

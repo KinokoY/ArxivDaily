@@ -22798,11 +22798,13 @@
         "version_id": "2611.35590v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-11-30T18:39:34.874318+00:00",
-        "run_id": "20261130T183934Z-0cce4676",
-        "stage": "translation"
+      "title_zh": "GeoScope：遥感推理分割中掩码对象与合并策略的选择",
+      "translation": {
+        "abstract_zh": "遥感推理分割要求模型推断所请求的区域、描绘其空间范围，并将掩码组织为指定的输出分组。视觉上相似的实例常导致重复定位，而准确的前景覆盖仍可能伴随错误的分组。现有基准孤立地评估查询，难以揭示预测是否随同一场景中目标选择与分组的变化而变化。因此，我们构建了 GeoScope-Bench，包含 851 个同图像指令对，标注了参考掩码和输出分组，覆盖五种受控变换：同一性、范围、成员关系、划分和改写。我们进一步提出 GeoScope，通过结构化计划将原子目标定位与拓扑分组组装显式解耦。为防止描述相似的目标坍缩到同一实例上，联合掩码-令牌读出将目标片段拼接在单个因果序列中，使后续掩码-令牌状态以先前目标上下文为条件，从而在隐特征空间实现去重。实验表明，GeoScope 在 GeoScope-Bench 上大幅领先，并在 EarthReason 和三个零样本指代基准上取得最高平均分。基准与代码将在 https://github.com/YeeCharm/GeoScope 公开发布。",
+        "title_zh": "GeoScope：遥感推理分割中掩码对象与合并策略的选择"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2611.35590v1"
       ]
