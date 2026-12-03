@@ -25263,9 +25263,31 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We therefore build an object-centric 3D representation with off-the-shelf reconstruction and segmentation models, once per scene and before any question is known. Given to the VLM alongside the original frames, it significantly improves accuracy on four spatial benchmarks, without fine-tuning any model."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文研究通用视频 VLM 的空间推理，通过基于现成重建与分割模型构建对象中心 3D 表示并作为上下文输入提升空间问答，无需微调。它不是医学影像推理分割，也没有提出 RL 或 DPO 方法；按兴趣规则仅作为通用推理的轻量条目保留。其核心贡献是场景表示与 VLM 空间推理评估，而非分割目标或像素掩码推理机制。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 62,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未读取正文，无法确认是否包含推理分割或像素级掩码预测任务",
+          "未确认其分割模型是否仅作为现成感知组件，而非本研究训练目标",
+          "未确认是否有 RL、DPO 或强化学习相关方法贡献"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-language models (VLMs) still struggle to reason about space from video, misjudging distances, sizes and directions. Yet simply telling them where objects are can make a large difference. Given the video together with a text list of the objects in the scene and their ground-truth metric 3D boxes, Gemini 3.8 Flash answers correctly 94.8% of a sample of questions from the spatial benchmark VSI-Bench, compared with 68.6% from the video alone. This 26.2-point gain shows that the VLM can use 3D geometry to answer spatial questions much more accurately than it can infer that geometry from video. The challenge is to recover such a list from images. We therefore build an object-centric 3D representation with off-the-shelf reconstruction and segmentation models, once per scene and before any question is known. Given to the VLM alongside the original frames, it significantly improves accuracy on four spatial benchmarks, without fine-tuning any model. It also improves all five frontier VLMs we tested and provides larger gains than other 3D perception methods with the same VLM. In a controlled study, we introduce one type of error at a time into ground-truth lists to see which errors matter most to the VLM. Missing an object needed to answer a question costs the VLM two thirds of what the whole list adds. In contrast, adding unrelated objects barely affects its answers, although detection metrics count each of them as an error. Our results show that conventional detection metrics do not fully reflect what matters for VLM spatial reasoning. Covering every object a question may ask about matters more than avoiding unrelated detections.",
         "authors": [
@@ -25317,6 +25339,7 @@
         "source": "matched",
         "version_id": "2611.38360v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -25353,12 +25376,7 @@
         "source": "matched",
         "version_id": "2611.38360v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2611.38360v1"
       ]
