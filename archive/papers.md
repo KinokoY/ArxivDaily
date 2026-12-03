@@ -4,6 +4,25 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-03 | Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3 | 待翻译 | [arXiv 2612.03468v1](https://arxiv.org/abs/2612.03468v1) |
+| 2026-12-03 | FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | 待翻译 | [arXiv 2612.03399v1](https://arxiv.org/abs/2612.03399v1) |
+| 2026-12-03 | Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation | 待翻译 | [arXiv 2612.03261v1](https://arxiv.org/abs/2612.03261v1) |
+| 2026-12-03 | Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection | 待翻译 | [arXiv 2612.02787v1](https://arxiv.org/abs/2612.02787v1) |
+| 2026-12-03 | World Models on Segmentation Features enable Mask-Guided Planning | 待翻译 | [arXiv 2612.01651v1](https://arxiv.org/abs/2612.01651v1) |
+| 2026-12-03 | Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance | 待翻译 | [arXiv 2612.01532v1](https://arxiv.org/abs/2612.01532v1) |
+| 2026-12-03 | SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation | 待翻译 | [arXiv 2612.01507v1](https://arxiv.org/abs/2612.01507v1) |
+| 2026-12-03 | Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation | 待翻译 | [arXiv 2612.01435v1](https://arxiv.org/abs/2612.01435v1) |
+| 2026-12-03 | Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments | 待翻译 | [arXiv 2612.01165v1](https://arxiv.org/abs/2612.01165v1) |
+| 2026-12-03 | Boston Bowel Preparation Scale-Guided Semantic Priors for Prompt-Free Fecal Segmentation in Colonoscopy Images | 待翻译 | [arXiv 2612.01054v1](https://arxiv.org/abs/2612.01054v1) |
+| 2026-12-03 | Boundary Adaptation for Sparse Segmentation Refinement | 待翻译 | [arXiv 2612.00311v1](https://arxiv.org/abs/2612.00311v1) |
+| 2026-12-03 | Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights | 待翻译 | [arXiv 2611.41047v1](https://arxiv.org/abs/2611.41047v1) |
+| 2026-12-03 | SGG: Semantically Grounded Generation for Referring Video Object Segmentation | 待翻译 | [arXiv 2611.40670v1](https://arxiv.org/abs/2611.40670v1) |
+| 2026-12-03 | AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation | 待翻译 | [arXiv 2611.40119v2](https://arxiv.org/abs/2611.40119v2) |
+| 2026-12-03 | ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation | 待翻译 | [arXiv 2611.39687v1](https://arxiv.org/abs/2611.39687v1) |
+| 2026-12-03 | KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks | 待翻译 | [arXiv 2611.39507v2](https://arxiv.org/abs/2611.39507v2) |
+| 2026-12-03 | Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation | 待翻译 | [arXiv 2611.38601v1](https://arxiv.org/abs/2611.38601v1) |
+| 2026-12-03 | Structured 3D Scene Representations Improve VLM Spatial Reasoning | 待翻译 | [arXiv 2611.38360v1](https://arxiv.org/abs/2611.38360v1) |
+| 2026-12-03 | Jolia 2: Reconciling Vision-Language Alignment and Dense Visual Learning for 3D CT Foundation Models | 待翻译 | [arXiv 2611.38128v1](https://arxiv.org/abs/2611.38128v1) |
 | 2026-12-01 | Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation | 超越稀疏提示：参考引导的渐进式原型提示SAM用于血管分割 | [arXiv 2611.37682v1](https://arxiv.org/abs/2611.37682v1) |
 | 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | PhraseSAM：面向开放词汇遥感分割的短语选择与类别校正 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
 | 2026-12-01 | LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation | LesionSpeak：面向接地式脑部MRI报告生成的视觉语言模型分割引导LoRA适配 | [arXiv 2611.36529v1](https://arxiv.org/abs/2611.36529v1) |
