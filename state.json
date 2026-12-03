@@ -25324,7 +25324,9 @@
       ]
     },
     "2611.38601": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
@@ -25343,6 +25345,38 @@
         "published": "2026-11-28T07:22:57+00:00",
         "title": "Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation",
         "updated": "2026-11-28T07:22:57+00:00",
+        "version_id": "2611.38601v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2611.38601v1"
       },
       "rule_hits": [
@@ -25381,6 +25415,11 @@
         "version_id": "2611.38601v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-03T06:31:36.840310+00:00",
+        "run_id": "20261203T063136Z-d33fa87f",
+        "stage": "selection"
+      },
       "versions": [
         "2611.38601v1"
       ]
