@@ -26814,6 +26814,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical reasoning segmentation aims to generate precise target masks and spatially consistent positional explanations from natural-language queries. However, existing approaches often lack progressively refined spatial guidance for accurate target localization and delineation, while effective guidance injection remains challenging due to the insufficient correspondence between spatial maps and their associated semantic conditions. Moreover, limited or unidirectional vision-language interaction prevents intermediate segmentation evidence from informing shared representations for mask and text generation. To address these limitations, we propose SPIRE, a unified framework that couples a multimodal large language model with diffusion-based mask generation through three complementary modules. Multi-Granularity Spatial Reasoning supervises successive, interdependent latent states, yielding paired spatial probability maps and semantic conditions at complementary granularities. Mask-Guided Attention Injection then modulates each condition's diffusion attention with its paired map, preserving semantic--spatial correspondence during mask generation. Furthermore, Reciprocal Vision--Language Exchange returns intermediate segmentation features to the language model, whose updated representations guide mask completion and positional explanation, promoting spatial consistency between them. Experiments across six imaging modalities demonstrate state-of-the-art segmentation quality and mask--text spatial consistency, while ablations support the effectiveness of all three modules.",
@@ -26832,6 +26833,18 @@
         "updated": "2026-12-01T10:45:34+00:00",
         "version_id": "2612.01507v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning",
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -27115,7 +27128,7 @@
         "source": "matched",
         "version_id": "2612.01507v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.01507v1"
       ]
@@ -27167,6 +27180,17 @@
         "updated": "2026-12-01T11:02:08+00:00",
         "version_id": "2612.01532v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
