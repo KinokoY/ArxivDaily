@@ -10,7 +10,7 @@
 | 2026-12-03 | Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection | 用于低SWaP航天器巡检的冻结视觉语言模型 | [arXiv 2612.02787v1](https://arxiv.org/abs/2612.02787v1) |
 | 2026-12-03 | World Models on Segmentation Features enable Mask-Guided Planning | 基于分割特征的世界模型实现掩码引导规划 | [arXiv 2612.01651v1](https://arxiv.org/abs/2612.01651v1) |
 | 2026-12-03 | Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance | 待翻译 | [arXiv 2612.01532v1](https://arxiv.org/abs/2612.01532v1) |
-| 2026-12-03 | SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation | 待翻译 | [arXiv 2612.01507v1](https://arxiv.org/abs/2612.01507v1) |
+| 2026-12-03 | SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation | SPIRE：用于医学推理分割的空间接地渐进注入与双向交换 | [arXiv 2612.01507v1](https://arxiv.org/abs/2612.01507v1) |
 | 2026-12-03 | Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation | 待翻译 | [arXiv 2612.01435v1](https://arxiv.org/abs/2612.01435v1) |
 | 2026-12-03 | Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments | 待翻译 | [arXiv 2612.01165v1](https://arxiv.org/abs/2612.01165v1) |
 | 2026-12-03 | Boston Bowel Preparation Scale-Guided Semantic Priors for Prompt-Free Fecal Segmentation in Colonoscopy Images | 待翻译 | [arXiv 2612.01054v1](https://arxiv.org/abs/2612.01054v1) |
