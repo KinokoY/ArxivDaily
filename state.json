@@ -27405,6 +27405,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-language models let text prompts specify new spacecraft inspection targets after launch but strain tight onboard size, weight, and power budgets. This work evaluates the Segment Anything Model 3 (SAM3) for prompt-driven segmentation of spacecraft bodies, solar arrays, antennas, and thrusters. With text prompts and fixed weights, SAM3 reaches a test average precision (AP) of 0.390 at 1008 px, 0.055 below a supervised YOLO11n. Label-free encoder adaptation before launch leaves clean accuracy unchanged and, in a confirmatory test, reduces the AP lost to simulated shadow by 0.046 and 0.068 at two levels, on bodies and solar arrays only, with shadow from the training simulator. In exploratory runs, pruning 30% of the encoder's multilayer perceptron channels makes it about 10% faster on the edge board without measurable accuracy loss, and weight-only INT8 quantization nearly halves the weights but slows the encoder. On an emulated 10 W Jetson Orin Nano 4GB, frozen SAM3 takes 1.99 s per frame at 672 px and 4.80 s at 1008 px, against 0.17 s and 0.41 s on a Dell Pro Max with GB10. Promptable models suit flexible post-launch targeting, fixed detectors stay cheaper for recurring tasks, and larger edge hardware brings onboard use closer.",
@@ -27425,6 +27426,17 @@
         "updated": "2026-12-01T21:20:15+00:00",
         "version_id": "2612.02787v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -27505,7 +27517,7 @@
         "source": "matched",
         "version_id": "2612.02787v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.02787v1"
       ]
