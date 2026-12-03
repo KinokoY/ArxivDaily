@@ -8242,6 +8242,8 @@
       },
       "2026-12-03": {
         "created_at": "2026-12-03T06:47:40.434067+00:00",
+        "node_id": "I_kwDOU5T3Lc8AAAABkxT5rg",
+        "number": 11,
         "papers": {
           "2611.38360": {
             "rule_trace": {
@@ -8831,7 +8833,8 @@
             "vote": "pending"
           }
         },
-        "status": "open"
+        "status": "open",
+        "url": "https://github.com/KinokoY/ArxivDaily/issues/11"
       }
     },
     "repository": "KinokoY/ArxivDaily"
