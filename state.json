@@ -25906,11 +25906,13 @@
         "version_id": "2611.39687v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "translation"
+      "title_zh": "ROTE：基于MoE的持续分割中平衡专家分配的路由时间尺度框架",
+      "translation": {
+        "abstract_zh": "持续分割在动态临床环境中至关重要，模型必须适应不断变化的成像协议和解剖目标，同时不遗忘先前学到的知识。在持续场景中，将混合专家（MoE）模块嵌入Segment Anything Model（SAM）解码器可实现可扩展的容量扩展，而无需微调主干网络。然而，现有的MoE门控机制常面临专家分配不平衡的挑战，路由权重迅速坍缩到一小部分专家上。这导致容量利用不足、专家可重用性下降，并在长任务序列中加剧灾难性遗忘。为解决专家分配不平衡和灾难性遗忘的挑战，我们提出ROTE，一种用于MoE增强SAM持续分割的路由时间尺度框架。ROTE集成了：(1) 基于KAN的局部正则化软路由，强制均衡路由以防止早期专家垄断；(2) 受嵌套学习启发的分层时间学习，在SAM主干、路由和专家之间解耦不同时间尺度上的更新，以维持长期持续学习。大量实验表明，ROTE持续提升分割性能并缓解灾难性遗忘。实现代码公开于：https://github.com/PerceptionComputingLab/ROTE。",
+        "title_zh": "ROTE：基于MoE的持续分割中平衡专家分配的路由时间尺度框架"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2611.39687v1"
       ]
