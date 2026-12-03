@@ -26048,7 +26048,8 @@
     },
     "2611.40670": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -26181,6 +26182,11 @@
         "version_id": "2611.40670v1"
       },
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-03T06:31:36.840310+00:00",
+        "run_id": "20261203T063136Z-d33fa87f",
+        "stage": "translation"
+      },
       "versions": [
         "2611.40670v1"
       ]
