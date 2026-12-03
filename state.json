@@ -25792,9 +25792,30 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Existing studies usually formulate bowel cleanliness analysis as image-level grading or rely mainly on local visual features for segmentation, leaving clinically meaningful global cleanliness information underused for pixel-level delineation.",
+          "We propose BBPS-PriSeg, a deployment-oriented automatic fecal segmentation framework that converts the Boston Bowel Preparation Scale (BBPS) from an image-level clinical score into a semantic prior for segmentation.",
+          "The framework jointly models ordinal bowel-preparation cleanliness semantics and feces-presence semantics, and transforms them into sparse and dense conditioning priors for mask decoding.",
+          "Compared with a full-image box baseline based on the Medical Segment Anything Model (MedSAM), BBPS-PriSeg improved the overall Dice similarity coefficient from 91.46% to 92.56% and the positive-sample Dice similarity coefficient from 89.89% to 90.68%, while maintaining the same false-positive rate of 1.96% on negative samples."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是结肠镜图像中的粪便分割，核心贡献是将BBPS图像级临床评分转化为语义先验，用于无提示词的分割条件化；属于临床先验引导的医学分割工程框架。摘要未体现医学推理分割、隐含请求或空间/位置推理到像素掩码的机制，也未提出RL、DPO、拓扑/结构目标或可迁移的损失/优化目标。MedSAM仅作为比较基线，不是本研究方法。规则命中的transferable_objective在摘要中没有理论依据与向目标任务的迁移证据，因此不选。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 20,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Automatic fecal segmentation in colonoscopy images is important for bowel preparation assessment, image quality control, invalid-frame filtering, and downstream computer-aided diagnosis. Existing studies usually formulate bowel cleanliness analysis as image-level grading or rely mainly on local visual features for segmentation, leaving clinically meaningful global cleanliness information underused for pixel-level delineation. We propose BBPS-PriSeg, a deployment-oriented automatic fecal segmentation framework that converts the Boston Bowel Preparation Scale (BBPS) from an image-level clinical score into a semantic prior for segmentation. The framework jointly models ordinal bowel-preparation cleanliness semantics and feces-presence semantics, and transforms them into sparse and dense conditioning priors for mask decoding. Unlike box-prompt-based segmentation, BBPS-PriSeg performs inference without manual or automatically generated bounding-box prompts. We constructed a colonoscopy image dataset containing 2240 images, each paired with a Boston Bowel Preparation Scale label and a pixel-wise fecal annotation. Compared with a full-image box baseline based on the Medical Segment Anything Model (MedSAM), BBPS-PriSeg improved the overall Dice similarity coefficient from 91.46% to 92.56% and the positive-sample Dice similarity coefficient from 89.89% to 90.68%, while maintaining the same false-positive rate of 1.96% on negative samples. These results show that clinically interpretable bowel-preparation knowledge can be converted into segmentation-oriented conditioning information, providing a practical artificial intelligence component for automatic fecal segmentation in colonoscopy image analysis systems.",
         "authors": [
@@ -25859,6 +25880,7 @@
         "source": "matched",
         "version_id": "2612.01054v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -25907,12 +25929,7 @@
         "source": "matched",
         "version_id": "2612.01054v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.01054v1"
       ]
