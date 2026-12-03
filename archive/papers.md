@@ -22,7 +22,7 @@
 | 2026-12-03 | KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks | KitchenVLM：面向机器人执行人类任务的视觉语言校正 | [arXiv 2611.39507v2](https://arxiv.org/abs/2611.39507v2) |
 | 2026-12-03 | Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation | 视频目标分割的证据驱动故障诊断与恢复 | [arXiv 2611.38601v1](https://arxiv.org/abs/2611.38601v1) |
 | 2026-12-03 | Structured 3D Scene Representations Improve VLM Spatial Reasoning | 结构化3D场景表示提升VLM空间推理能力 | [arXiv 2611.38360v1](https://arxiv.org/abs/2611.38360v1) |
-| 2026-12-03 | Jolia 2: Reconciling Vision-Language Alignment and Dense Visual Learning for 3D CT Foundation Models | 待翻译 | [arXiv 2611.38128v1](https://arxiv.org/abs/2611.38128v1) |
+| 2026-12-03 | Jolia 2: Reconciling Vision-Language Alignment and Dense Visual Learning for 3D CT Foundation Models | Jolia 2：协调视觉-语言对齐与密集视觉学习以构建3D CT基础模型 | [arXiv 2611.38128v1](https://arxiv.org/abs/2611.38128v1) |
 | 2026-12-01 | Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation | 超越稀疏提示：参考引导的渐进式原型提示SAM用于血管分割 | [arXiv 2611.37682v1](https://arxiv.org/abs/2611.37682v1) |
 | 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | PhraseSAM：面向开放词汇遥感分割的短语选择与类别校正 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
 | 2026-12-01 | LesionSpeak: Segmentation-guided LoRA adaptation of a vision-language model for grounded brain MRI report generation | LesionSpeak：面向接地式脑部MRI报告生成的视觉语言模型分割引导LoRA适配 | [arXiv 2611.36529v1](https://arxiv.org/abs/2611.36529v1) |
