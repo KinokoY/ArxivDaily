@@ -21,7 +21,7 @@
 | 2026-12-03 | ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation | ROTE：基于MoE的持续分割中平衡专家分配的路由时间尺度框架 | [arXiv 2611.39687v1](https://arxiv.org/abs/2611.39687v1) |
 | 2026-12-03 | KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks | 待翻译 | [arXiv 2611.39507v2](https://arxiv.org/abs/2611.39507v2) |
 | 2026-12-03 | Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation | 待翻译 | [arXiv 2611.38601v1](https://arxiv.org/abs/2611.38601v1) |
-| 2026-12-03 | Structured 3D Scene Representations Improve VLM Spatial Reasoning | 待翻译 | [arXiv 2611.38360v1](https://arxiv.org/abs/2611.38360v1) |
+| 2026-12-03 | Structured 3D Scene Representations Improve VLM Spatial Reasoning | 结构化3D场景表示提升VLM空间推理能力 | [arXiv 2611.38360v1](https://arxiv.org/abs/2611.38360v1) |
 | 2026-12-03 | Jolia 2: Reconciling Vision-Language Alignment and Dense Visual Learning for 3D CT Foundation Models | 待翻译 | [arXiv 2611.38128v1](https://arxiv.org/abs/2611.38128v1) |
 | 2026-12-01 | Beyond Sparse Prompts: Reference-Guided Progressive Prototype-Prompted SAM for Vessel Segmentation | 超越稀疏提示：参考引导的渐进式原型提示SAM用于血管分割 | [arXiv 2611.37682v1](https://arxiv.org/abs/2611.37682v1) |
 | 2026-12-01 | PhraseSAM: Phrase Selection and Class Correction for Open-Vocabulary Remote Sensing Segmentation | PhraseSAM：面向开放词汇遥感分割的短语选择与类别校正 | [arXiv 2611.36989v1](https://arxiv.org/abs/2611.36989v1) |
