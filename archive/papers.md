@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-03 | Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3 | 基于 SAM3 双层蒸馏的跨域少样本分割 | [arXiv 2612.03468v1](https://arxiv.org/abs/2612.03468v1) |
-| 2026-12-03 | FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | 待翻译 | [arXiv 2612.03399v1](https://arxiv.org/abs/2612.03399v1) |
+| 2026-12-03 | FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | FFSeg: 面向遥感推理性分割的冻结与融合方法 | [arXiv 2612.03399v1](https://arxiv.org/abs/2612.03399v1) |
 | 2026-12-03 | Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation | 待翻译 | [arXiv 2612.03261v1](https://arxiv.org/abs/2612.03261v1) |
 | 2026-12-03 | Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection | 待翻译 | [arXiv 2612.02787v1](https://arxiv.org/abs/2612.02787v1) |
 | 2026-12-03 | World Models on Segmentation Features enable Mask-Guided Planning | 待翻译 | [arXiv 2612.01651v1](https://arxiv.org/abs/2612.01651v1) |

@@ -28088,11 +28088,13 @@
         "version_id": "2612.03399v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "translation"
+      "title_zh": "FFSeg: 面向遥感推理性分割的冻结与融合方法",
+      "translation": {
+        "abstract_zh": "推理性分割将隐含的文本问题映射为目标区域的像素掩码，在灾害响应、基础设施巡检和土地利用分析等遥感应用中至关重要。光学遥感场景带来巨大挑战：画布大、尺度变化极端、小目标密集且背景杂乱。一种实用方案是让视觉语言模型（VLM）为分割一切模型（SAM）提出几何提示，但当前流程通常仅保留一个解码掩码，忽略了SAM的多尺度假设。本文提出FFSeg，一种用于提示预测方法的即插即用模块。首先，ScaleFuse模块在问题条件下对SAM的多个输出进行软融合，生成一个能够在不同区域信任不同尺度的置信图。其次，DualLook模块在完整图像和放大裁剪图上对冻结的几何VLM重新提示，门控SoftFuse头将ScaleFuse置信度与修正分支合并为最终掩码。接入提示预测方法后，FFSeg在EarthReason数据集上提升了这些宿主方法，在各项指标上超越最强基线，同时提升而非降低视觉问答（VQA）性能，并在三个指代遥感数据集的零样本评估中表现良好迁移。代码见https://github.com/zhangyifan25/FFSeg。",
+        "title_zh": "FFSeg: 面向遥感推理性分割的冻结与融合方法"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2612.03399v1"
       ]
