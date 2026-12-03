@@ -6452,7 +6452,7 @@
     "counts": {
       "combinations": [
         {
-          "dislike": 2,
+          "dislike": 3,
           "groups": [
             "SAM",
             "SEG"
@@ -6461,11 +6461,23 @@
           "route": "transferable_objective",
           "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
           "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
         }
       ],
       "keywords": [
         {
-          "dislike": 2,
+          "dislike": 3,
           "group": "SAM",
           "groups": [
             "SAM",
@@ -6491,7 +6503,7 @@
           "source": "matched"
         },
         {
-          "dislike": 2,
+          "dislike": 3,
           "group": "SEG",
           "groups": [
             "SAM",
@@ -6528,9 +6540,147 @@
           "route": "transferable_objective",
           "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
           "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "MED",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "medical",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "MED",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "CT",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "MED",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "computed tomography",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "MED",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "organ",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "MED",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "volumetric",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "SEG",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "segmentation",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "VLM",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "vision-language models",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "VLM",
+          "groups": [
+            "MED",
+            "SEG",
+            "VLM"
+          ],
+          "keyword": "VLM",
+          "like": 0,
+          "route": "medical_reasoning",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "SAM",
+          "groups": [
+            "SAM",
+            "SEG"
+          ],
+          "keyword": "segment anything",
+          "like": 0,
+          "route": "transferable_objective",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
+        },
+        {
+          "dislike": 1,
+          "group": "SAM",
+          "groups": [
+            "SAM",
+            "SEG"
+          ],
+          "keyword": "segment anything model",
+          "like": 0,
+          "route": "transferable_objective",
+          "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+          "source": "matched"
         }
       ],
-      "rated_papers": 2
+      "rated_papers": 3
     },
     "issues": {
       "2026-11-14": {
@@ -6844,8 +6994,10 @@
         "url": "https://github.com/KinokoY/ArxivDaily/issues/4"
       },
       "2026-11-19": {
+        "cleanup_action": "close",
+        "cleanup_pending": "complete",
         "created_at": "2026-11-19T15:28:52.761531+00:00",
-        "last_read_at": "2026-11-30T18:39:34.874318+00:00",
+        "last_read_at": "2026-12-03T06:31:36.840310+00:00",
         "node_id": "I_kwDOU5T3Lc8AAAABgwO71g",
         "number": 5,
         "papers": {
@@ -6964,7 +7116,7 @@
             "title": "NativeSeg: Native Vision Language Segmentation of 3D Computed Tomography via Spatial Visual Tokens and Verified Local Zoom",
             "title_zh": "NativeSeg：通过空间视觉令牌与验证式局部缩放对三维计算机断层扫描进行原生视觉语言分割",
             "url": "https://arxiv.org/abs/2611.24443v1",
-            "vote": "pending"
+            "vote": "dislike"
           }
         },
         "status": "open",
