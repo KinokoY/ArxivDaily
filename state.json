@@ -25655,7 +25655,9 @@
       ]
     },
     "2611.41047": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
@@ -25676,6 +25678,47 @@
         "published": "2026-11-30T12:32:50+00:00",
         "title": "Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights",
         "updated": "2026-11-30T12:32:50+00:00",
+        "version_id": "2611.41047v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "text-guided segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2611.41047v1"
       },
       "rule_hits": [
@@ -25723,6 +25766,11 @@
         "version_id": "2611.41047v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-03T06:31:36.840310+00:00",
+        "run_id": "20261203T063136Z-d33fa87f",
+        "stage": "selection"
+      },
       "versions": [
         "2611.41047v1"
       ]
