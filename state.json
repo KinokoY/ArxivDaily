@@ -25327,9 +25327,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Despite advances in visual object tracking, occlusions, appearance changes, and distractors continue to cause persistent failures.",
+          "a unified VLM that jointly assesses tracking correctness and localization, trained with identity-conditioned contrasts for recovery and restraint",
+          "Our framework improves SAM~3 on all four VOS benchmarks while running 3.3$\\times$ faster than Dual-Agent",
+          "transfers to SAM~2.1 and SeC without adaptation, gaining up to 15.4 J&F."
+        ],
+        "dpo_is_method": false,
+        "reason": "The abstract is about general video object segmentation/tracking failure diagnosis and recovery using a VLM. It does not address medical reasoning segmentation, implicit/spatial reasoning to pixel masks, RL/DPO, or a traditional segmentation/SAM optimization objective with both theory and transfer evidence. The claimed transfer to SAM~2.1 and SeC is model/framework transfer, not evidence for a transferable objective.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": true,
+        "uncertainty": [
+          "Full text may contain additional loss/optimization details not visible in the abstract; not verified."
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Despite advances in visual object tracking, occlusions, appearance changes, and distractors continue to cause persistent failures. Existing methods improve propagation robustness, while recent VLM-based approaches enable explicit verification and correction. However, reliable self-correction requires more than detecting errors and predicting corrections: it demands principled decisions about when to intervene, whether a correction is reliable, and when additional evidence is necessary. We address these challenges with an evidence-driven self-correcting framework comprising three components: (i) a training-free sequential failure detector that accumulates evidence from temporal dynamics, (ii) a unified VLM that jointly assesses tracking correctness and localization, trained with identity-conditioned contrasts for recovery and restraint, and (iii) active zooming with confidence-aware commitment to resolve identity ambiguity and prevent unreliable memory updates. Our framework improves SAM~3 on all four VOS benchmarks while running 3.3$\\times$ faster than Dual-Agent, detects 86\\% of failures on SA-V with nearly half of Dual-Agent's inspections, and transfers to SAM~2.1 and SeC without adaptation, gaining up to 15.4 J&F. Project page: https://valaybundele.github.io/VIGIL.",
         "authors": [
@@ -25379,6 +25402,7 @@
         "source": "matched",
         "version_id": "2611.38601v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -25414,12 +25438,7 @@
         "source": "matched",
         "version_id": "2611.38601v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2611.38601v1"
       ]
