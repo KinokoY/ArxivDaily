@@ -213,7 +213,7 @@
       "created_at": "2026-11-30T18:39:34.874318+00:00"
     },
     "20261203T063136Z-d33fa87f-700b27a440c1": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-03T06:31:36.840310+00:00"
     }
   },
@@ -707,10 +707,12 @@
     "2026-12-03": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261203T063136Z-d33fa87f-700b27a440c1"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -6462,6 +6464,8 @@
     "20261203T063136Z-d33fa87f-700b27a440c1": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/03/20261203T063136Z-d33fa87f-700b27a440c1.md",
+      "attempt_run": "20261203T063136Z-d33fa87f",
+      "attempt_started": "2026-12-03T06:47:50.160373+00:00",
       "chain_root": "20261203T063136Z-d33fa87f-700b27a440c1",
       "chain_roots": [
         "20261203T063136Z-d33fa87f-700b27a440c1"
@@ -7390,6 +7394,7 @@
         }
       ],
       "notification_hash": "3dfb91d0ddff5f1262be288677d5bbf043bd5576e80cac2a851c64cc8258dab9",
+      "quota_day": "2026-12-03",
       "recovery_of": [],
       "rendered": {
         "2611.38360": "translation_archive_link_only",
@@ -7405,7 +7410,7 @@
       },
       "run_id": "20261203T063136Z-d33fa87f",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -26905,6 +26910,7 @@
       ]
     },
     "2611.38360": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -26930,7 +26936,18 @@
           "未确认是否有 RL、DPO 或强化学习相关方法贡献"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "translation_archive_link_only",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -26953,6 +26970,7 @@
         "updated": "2026-11-27T23:20:12+00:00",
         "version_id": "2611.38360v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27314,6 +27332,7 @@
       ]
     },
     "2611.39687": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -27342,7 +27361,18 @@
           "Whether RL or DPO is used anywhere in the method, despite neither being mentioned in the abstract"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "translation_archive_link_only",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -27365,6 +27395,7 @@
         "updated": "2026-11-29T14:08:09+00:00",
         "version_id": "2611.39687v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27483,6 +27514,7 @@
       ]
     },
     "2611.40119": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -27511,7 +27543,18 @@
           "What are the semi-supervised cross-teaching losses and their contribution beyond the abstract's empirical claims?"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -27534,6 +27577,7 @@
         "updated": "2026-12-01T16:09:32+00:00",
         "version_id": "2611.40119v2"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27628,6 +27672,7 @@
       ]
     },
     "2611.40670": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -27657,7 +27702,18 @@
           "摘要未显示存在损失函数或优化目标层面的理论贡献。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -27681,6 +27737,7 @@
         "updated": "2026-11-30T08:30:06+00:00",
         "version_id": "2611.40670v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -28533,6 +28590,7 @@
       ]
     },
     "2612.01507": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -28560,7 +28618,18 @@
           "摘要未提及 RL 或 DPO，无法确认是否存在未在摘要中呈现的相关方法贡献。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -28582,6 +28651,7 @@
         "updated": "2026-12-01T10:45:34+00:00",
         "version_id": "2612.01507v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29024,6 +29094,7 @@
       ]
     },
     "2612.01651": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29051,7 +29122,18 @@
           "The relationship to RL/DPO optimization methods is not established."
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -29074,6 +29156,7 @@
         "updated": "2026-12-01T12:09:00+00:00",
         "version_id": "2612.01651v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29178,6 +29261,7 @@
       ]
     },
     "2612.02787": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29206,7 +29290,18 @@
           "未确认该工作是否属于推理分割，而不只是显式文本提示的通用目标分割。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -29230,6 +29325,7 @@
         "updated": "2026-12-01T21:20:15+00:00",
         "version_id": "2612.02787v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29334,6 +29430,7 @@
       ]
     },
     "2612.03261": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29361,7 +29458,18 @@
           "摘要只报告事件分割实验优于重建/体素迁移范式，未确认对医学推理分割的实质价值"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -29385,6 +29493,7 @@
         "updated": "2026-12-02T06:35:23+00:00",
         "version_id": "2612.03261v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29515,6 +29624,7 @@
       ]
     },
     "2612.03399": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29542,7 +29652,18 @@
           "Full-text confirmation of gain magnitudes and zero-shot transfer details is unavailable from the abstract alone."
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -29565,6 +29686,7 @@
         "updated": "2026-12-02T08:32:57+00:00",
         "version_id": "2612.03399v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29739,6 +29861,7 @@
       ]
     },
     "2612.03468": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29767,7 +29890,18 @@
           "需正文确认是否包含任何 RL 或 DPO 方法（摘要表面无）"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261203T063136Z-d33fa87f-700b27a440c1",
+      "events": [
+        {
+          "at": "2026-12-03T06:47:50.160373+00:00",
+          "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
@@ -29794,6 +29928,7 @@
         "updated": "2026-12-02T09:23:07+00:00",
         "version_id": "2612.03468v1"
       },
+      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
