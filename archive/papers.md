@@ -17,7 +17,7 @@
 | 2026-12-03 | Boundary Adaptation for Sparse Segmentation Refinement | 待翻译 | [arXiv 2612.00311v1](https://arxiv.org/abs/2612.00311v1) |
 | 2026-12-03 | Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights | 待翻译 | [arXiv 2611.41047v1](https://arxiv.org/abs/2611.41047v1) |
 | 2026-12-03 | SGG: Semantically Grounded Generation for Referring Video Object Segmentation | SGG：面向指代视频目标分割的语义接地生成 | [arXiv 2611.40670v1](https://arxiv.org/abs/2611.40670v1) |
-| 2026-12-03 | AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation | 待翻译 | [arXiv 2611.40119v2](https://arxiv.org/abs/2611.40119v2) |
+| 2026-12-03 | AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation | AA-OCTSeg：一种用于跨设备光学相干断层扫描分割的解剖感知框架 | [arXiv 2611.40119v2](https://arxiv.org/abs/2611.40119v2) |
 | 2026-12-03 | ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation | 待翻译 | [arXiv 2611.39687v1](https://arxiv.org/abs/2611.39687v1) |
 | 2026-12-03 | KitchenVLM: Vision-Language Corrections for Robotic Execution of Human Tasks | 待翻译 | [arXiv 2611.39507v2](https://arxiv.org/abs/2611.39507v2) |
 | 2026-12-03 | Evidence-Driven Failure Diagnosis and Recovery for Video Object Segmentation | 待翻译 | [arXiv 2611.38601v1](https://arxiv.org/abs/2611.38601v1) |
