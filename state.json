@@ -27540,6 +27540,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "The sparse and asynchronous nature of event streams makes dense annotation difficult, leading to a persistent shortage of labeled data for supervised event segmentation. Event-Mask-Annotation-Free (EMAF) learning offers a promising alternative, yet existing methods either reconstruct pseudo-images or transfer knowledge directly to event voxels. The former often introduces artifacts and suppresses high-frequency structures, while the latter suffers from representation mismatch with pretrained image models. To address this bottleneck, we propose a representation-oriented transfer framework for EMAF event segmentation. Instead of recovering dense appearance, we learn a contour-dominant event structural map supervised by RGB high-frequency cues during distillation. This representation preserves sparse event contours, avoids reconstruction-induced hallucination and information loss, and better matches the structural priors of the Segment Anything Model (SAM). To further improve cross-modal compatibility, we introduce spatial prior adaptation and sparse token alignment within the distillation pipeline. Extensive experiments show that our method consistently outperforms reconstruction-based and voxel-based transfer paradigms while maintaining competitive parameter efficiency.",
@@ -27560,6 +27561,17 @@
         "updated": "2026-12-02T06:35:23+00:00",
         "version_id": "2612.03261v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -27666,7 +27678,7 @@
         "source": "matched",
         "version_id": "2612.03261v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.03261v1"
       ]
