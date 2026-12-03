@@ -25869,9 +25869,31 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Within this framework, we propose Progressive Lossless Latent Compression (PLLC), a unified latent-space method that compresses latent representations of downstream task models.",
+          "We then apply PLLC to real-world Caltech-101 classification and Cityscapes segmentation, where the exact minimum rates for preserving task performance are unknown."
+        ],
+        "dpo_is_method": false,
+        "reason": "The paper proposes a learned latent compression method (PLLC) and rate-verifiable testbeds. Segmentation appears only as a downstream benchmark for preserving task performance, not as a reasoning-segmentation task, medical imaging task, or segmentation/SAM optimization objective. There is no RL or DPO method contribution and no mechanism for implicit or spatial reasoning to pixel masks. The transferable_objective rule hit is not substantiated for this research interest because the theoretical rate-bound discussion concerns compression, not a segmentation objective with demonstrated transfer to reasoning segmentation.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 4,
+        "status": "reject",
+        "theory_evidence": true,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "Whether PLLC contains any segmentation-specific loss or optimization objective is not stated in the abstract.",
+          "Whether the rate-verifiable compression framework could transfer to medical or general reasoning segmentation is not demonstrated in the abstract."
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Classical compression theory follows a rate-verification paradigm: prove a lower bound on the achievable coding rate, then design codes that approach this bound. Learned image compression has largely advanced through empirical comparison instead, partly because the entropy of natural images is unknown and the distance to the optimal rate cannot be directly measured. This paper proposes a step toward bringing rate verification back into learned compression. We construct a series of simple controlled visual environments whose task-relevant semantic entropy is exactly computable, making it possible to evaluate learned compressors by their distance to a known lower bound. These environments are not intended to match the full complexity of natural images; rather, they provide rate-verifiable testbeds for developing and diagnosing compression methods before transferring them to real-world data. Within this framework, we propose Progressive Lossless Latent Compression (PLLC), a unified latent-space method that compresses latent representations of downstream task models. PLLC first learns a quantized bottleneck that meets reference performance, defined as the downstream performance of the original task model before the compression module is inserted. It then progressively strengthens rate regularization. In controlled classification and segmentation environments, this strategy preserves reference performance at coding rates approaching the known semantic entropy lower bounds. We then apply PLLC to real-world Caltech-101 classification and Cityscapes segmentation, where the exact minimum rates for preserving task performance are unknown. On both benchmarks, PLLC compresses the latent representations while maintaining the original task models' downstream performance.",
         "authors": [
@@ -25932,6 +25954,7 @@
         "source": "matched",
         "version_id": "2612.01165v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -25976,12 +25999,7 @@
         "source": "matched",
         "version_id": "2612.01165v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.01165v1"
       ]
