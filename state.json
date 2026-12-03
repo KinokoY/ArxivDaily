@@ -26189,9 +26189,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we propose Mat-PMG, a framework that injects part-aware multimodal ``common sense'' priors from Large Pre-trained Models (LPMs).",
+          "we introduce BM-SAM, a bottom-up material-aware segmentation strategy.",
+          "we design the PP-Adapter, a computationally efficient module utilizing masked cross-attention to seamlessly bind these part-level physical priors and global contexts into the diffusion backbone.",
+          "Mat-PMG favorably reduces physical misidentifications, achieving highly competitive performance in MR estimation."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文面向物体中心的PBR材质估计，核心是SAM式材质感知分割与扩散适配器，用于缓解Metallic/Roughness歧义；摘要未涉及医学影像、推理分割、空间/位置推理到像素掩码、DPO或RL，也未提出有理论依据且可迁移到上述任务的分割优化目标。命中transferable_objective仅为规则提示，摘要没有损失函数理论或迁移证据支持。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未读正文，无法确认是否包含未在摘要中提及的分割优化目标理论或向医学推理分割迁移的实验。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "While Stable Diffusion (SD) based object-centric PBR estimation excels at albedo prediction, it often struggles on Metallic and Roughness (MR) properties. This stems from a domain gap: unlike high-frequency albedo textures, MR properties are typically ``part-wise low-frequency'', remaining mostly spatially uniform across macroscopically physically homogeneous regions. To explicitly model this characteristic and mitigate material ambiguity, we propose Mat-PMG, a framework that injects part-aware multimodal ``common sense'' priors from Large Pre-trained Models (LPMs). To realize this, we introduce two critical modules. First, accurate part-wise prior extraction requires isolating single-material regions to mitigate ``prior pollution''. To achieve this, we introduce BM-SAM, a bottom-up material-aware segmentation strategy. Second, for effective prior injection, we design the PP-Adapter, a computationally efficient module utilizing masked cross-attention to seamlessly bind these part-level physical priors and global contexts into the diffusion backbone. Extensive experiments demonstrate that Mat-PMG favorably reduces physical misidentifications, achieving highly competitive performance in MR estimation. Code is made public at https://github.com/SerCharles/Mat-PMG.",
         "authors": [
@@ -26241,6 +26264,7 @@
         "source": "matched",
         "version_id": "2612.01532v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -26276,12 +26300,7 @@
         "source": "matched",
         "version_id": "2612.01532v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.01532v1"
       ]
