@@ -25389,9 +25389,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we present KitchenVLM, a multimodal framework for generating and optimizing executable robot actions from human instructional videos.",
+          "KitchenVLM addresses these issues with an agentic feedback loop, where vision-language models (VLMs) serve as evaluators and planners to detect object or state mismatches, assess action feasibility, and generate corrective steps that refine execution.",
+          "By incorporating keyframe selection, language-guided segmentation, and robot verification, KitchenVLM refines robotic plans to ensure contextual accuracy and executability."
+        ],
+        "dpo_is_method": false,
+        "reason": "This is a robotics vision-language action-planning and correction framework, not medical reasoning segmentation or general image reasoning segmentation. Language-guided segmentation appears only as an auxiliary component for robotic plan refinement, and the method contribution is an agentic VLM feedback loop rather than DPO/RL or a transferable segmentation objective. It falls outside the stated research scope.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "In this paper, we present KitchenVLM, a multimodal framework for generating and optimizing executable robot actions from human instructional videos. While recent advances in video understanding and step generation have shown promising results, translating these steps into robot-executable actions remains challenging, particularly for complex, long-horizon tasks such as those in kitchen environments. These challenges arise from domain discrepancies between human videos and robotic settings, as well as mismatches between human actions and robot capabilities. KitchenVLM addresses these issues with an agentic feedback loop, where vision-language models (VLMs) serve as evaluators and planners to detect object or state mismatches, assess action feasibility, and generate corrective steps that refine execution. By incorporating keyframe selection, language-guided segmentation, and robot verification, KitchenVLM refines robotic plans to ensure contextual accuracy and executability. Through perspective evaluation and correction, our framework enhances the adaptability and robustness of robotic task execution in kitchen environments, advancing the integration of VLMs into robot learning and executable plan correction. Project page: https://kl-research.github.io/kitchenvlm",
         "authors": [
@@ -25443,6 +25463,7 @@
         "source": "matched",
         "version_id": "2611.39507v2"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -25478,12 +25499,7 @@
         "source": "matched",
         "version_id": "2611.39507v2"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2611.39507v2"
       ]
