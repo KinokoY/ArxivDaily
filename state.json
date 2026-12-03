@@ -25731,9 +25731,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Existing sparse methods use entropy for sparse pixel selection, but in high-quality segmentation networks (like SAM) high-entropy pixels do not strongly correlate with pixels that require correction.",
+          "We present a novel sparse pixel selection strategy for segmentation refinement called Boundary Adaptation, and a corresponding pointwise refinement architecture called Boundary-SAM.",
+          "We show the proposed sparse refinement method yields the most consistent improvements over high-quality mask-based methods across datasets of natural images, satellite images of houses, and CT scans."
+        ],
+        "dpo_is_method": false,
+        "reason": "The paper proposes Boundary Adaptation, a sparse pixel selection strategy, and Boundary-SAM, a pointwise refinement architecture for segmentation. The contribution is a general segmentation refinement method, not RL/DPO, not reasoning segmentation, and not a theoretically grounded segmentation/SAM loss or optimization objective. CT scan experiments are only one evaluation dataset and do not establish transfer to medical reasoning segmentation or the target pixel-mask reasoning mechanisms.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "To be computationally efficient, segmentation networks typically predict masks at a low resolution. These coarse masks have errors concentrated along the boundary, which are particularly significant for small objects. Refinement methods have been proposed to correct these coarse masks, often updating a sparse subset of pixels for computational efficiency. Existing sparse methods use entropy for sparse pixel selection, but in high-quality segmentation networks (like SAM) high-entropy pixels do not strongly correlate with pixels that require correction. We present a novel sparse pixel selection strategy for segmentation refinement called Boundary Adaptation, and a corresponding pointwise refinement architecture called Boundary-SAM. We show the proposed sparse refinement method yields the most consistent improvements over high-quality mask-based methods across datasets of natural images, satellite images of houses, and CT scans. Code is available at https://github.com/gauenk/badapt",
         "authors": [
@@ -25782,6 +25802,7 @@
         "source": "matched",
         "version_id": "2612.00311v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -25818,12 +25839,7 @@
         "source": "matched",
         "version_id": "2612.00311v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.00311v1"
       ]
