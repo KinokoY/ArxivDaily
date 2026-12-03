@@ -26019,9 +26019,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Medical reasoning segmentation aims to generate precise target masks and spatially consistent positional explanations from natural-language queries.",
+          "We propose SPIRE, a unified framework that couples a multimodal large language model with diffusion-based mask generation through three complementary modules.",
+          "Experiments across six imaging modalities demonstrate state-of-the-art segmentation quality and mask--text spatial consistency, while ablations support the effectiveness of all three modules."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文明确面向医学推理分割，目标是从自然语言查询生成精确掩码与空间一致的位置解释；摘要提出 SPIRE 统一框架，将多模态大语言模型与扩散掩码生成耦合，并通过多粒度空间推理、掩码引导注意力注入和互惠视觉-语言交换实现空间定位与掩码-文本一致性。这些是本研究的方法贡献，直接匹配医学影像推理分割与空间/位置推理到像素掩码的兴趣。摘要未涉及 RL 或 DPO，也未给出理论或迁移到其他优化目标的证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 88,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未读取全文，无法确认三个模块的具体实现细节、消融实验设置与统计显著性。",
+          "摘要未提及理论分析或可迁移至其他任务的优化目标，无法确认是否存在实质理论/迁移证据。",
+          "摘要未提及 RL 或 DPO，无法确认是否存在未在摘要中呈现的相关方法贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical reasoning segmentation aims to generate precise target masks and spatially consistent positional explanations from natural-language queries. However, existing approaches often lack progressively refined spatial guidance for accurate target localization and delineation, while effective guidance injection remains challenging due to the insufficient correspondence between spatial maps and their associated semantic conditions. Moreover, limited or unidirectional vision-language interaction prevents intermediate segmentation evidence from informing shared representations for mask and text generation. To address these limitations, we propose SPIRE, a unified framework that couples a multimodal large language model with diffusion-based mask generation through three complementary modules. Multi-Granularity Spatial Reasoning supervises successive, interdependent latent states, yielding paired spatial probability maps and semantic conditions at complementary granularities. Mask-Guided Attention Injection then modulates each condition's diffusion attention with its paired map, preserving semantic--spatial correspondence during mask generation. Furthermore, Reciprocal Vision--Language Exchange returns intermediate segmentation features to the language model, whose updated representations guide mask completion and positional explanation, promoting spatial consistency between them. Experiments across six imaging modalities demonstrate state-of-the-art segmentation quality and mask--text spatial consistency, while ablations support the effectiveness of all three modules.",
         "authors": [
@@ -26178,6 +26202,7 @@
         "source": "matched",
         "version_id": "2612.01507v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning",
         "general_reasoning"
@@ -26321,12 +26346,7 @@
         "source": "matched",
         "version_id": "2612.01507v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.01507v1"
       ]
