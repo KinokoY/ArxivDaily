@@ -25181,9 +25181,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We introduce Jolia 2, a foundation model trained with a novel method, MaTIS (Masks, Text and Image Self-supervision), which adds organ masks to report alignment and image-only self-supervision.",
+          "The masks now guide where each organ query looks and train the spatial features through a segmentation head.",
+          "Masks come from an automatic segmentation model, with no human annotation, and are used as training targets, not at inference, unlike most mask-based methods."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文是 CT 基础模型的视觉-语言对齐与密集视觉学习工作，任务是 finding classification 与器官分割；MaTIS 将自动器官掩码作为训练目标加入报告对齐和图像自监督，以改善空间特征，并非医学推理分割、隐含请求/空间位置推理到像素掩码，也没有 RL/DPO 方法贡献或可迁移的优化目标理论。因此与关注方向不匹配。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未显示推理分割或基于隐含请求/空间位置推理生成像素掩码的机制，全文是否包含此类机制未确认。",
+          "摘要未提供传统分割优化目标的理论依据或向推理分割迁移的实质证据。",
+          "未确认论文是否包含 DPO 或强化学习作为方法贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "A foundation model should serve many tasks with one encoder. In CT, finding classification and segmentation are the two most common tasks, yet no model leads on both. Image-text alignment learns global representations adapted for classification, but leaves spatial features weakly structured. Image-only self-supervision and segmentation training give well-structured spatial features, but lag behind on classification. We argue that this trade-off comes from a missing spatial signal in report alignment, and that organ masks can supply it. We introduce Jolia 2, a foundation model trained with a novel method, MaTIS (Masks, Text and Image Self-supervision), which adds organ masks to report alignment and image-only self-supervision. It builds on ConQuer, which aligns organ queries with the matching sections of the report and was used to train the first version of Jolia. The masks now guide where each organ query looks and train the spatial features through a segmentation head. Masks come from an automatic segmentation model, with no human annotation, and are used as training targets, not at inference, unlike most mask-based methods. On five backbones, this improves both tasks by 1.8 AUC on finding classification, and 3.0 Dice for segmentation on average over ConQuer. A coarse signal, like a point or a box per organ keeps most of the gain. Jolia 2, trained with MaTIS on public data, ranks first among about 30 CT models on finding classification (mean AUC 88.9 vs. 85.9), and leads zero-shot classification and retrieval. Additionally, Jolia 2 helps to bridge the gap between finding classification and segmentation: with a frozen encoder, it is ahead of all self-supervised and vision-language models, only behind a supervised segmentation model. These results show that one frozen encoder can serve both tasks, once report alignment receives a spatial signal. Weights will be released shortly.",
         "authors": [
@@ -25253,6 +25277,7 @@
         "source": "matched",
         "version_id": "2611.38128v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -25304,12 +25329,7 @@
         "source": "matched",
         "version_id": "2611.38128v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2611.38128v1"
       ]
