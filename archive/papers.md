@@ -15,7 +15,7 @@
 | 2026-12-03 | Approaching the Bit Limit: Lossless Latent Compression with Rate-Verifiable Environments | 逼近比特极限：具有速率可验证环境的无损潜在压缩 | [arXiv 2612.01165v1](https://arxiv.org/abs/2612.01165v1) |
 | 2026-12-03 | Boston Bowel Preparation Scale-Guided Semantic Priors for Prompt-Free Fecal Segmentation in Colonoscopy Images | 波士顿肠道准备量表引导的语义先验用于结肠镜图像中无提示粪便分割 | [arXiv 2612.01054v1](https://arxiv.org/abs/2612.01054v1) |
 | 2026-12-03 | Boundary Adaptation for Sparse Segmentation Refinement | 稀疏分割细化的边界自适应 | [arXiv 2612.00311v1](https://arxiv.org/abs/2612.00311v1) |
-| 2026-12-03 | Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights | 待翻译 | [arXiv 2611.41047v1](https://arxiv.org/abs/2611.41047v1) |
+| 2026-12-03 | Vision Transformers Through the Looking Glass: Seeing at Pixel Resolution with Frozen Weights | 透过镜子的视觉Transformer：以冻结权重实现像素级分辨率视觉 | [arXiv 2611.41047v1](https://arxiv.org/abs/2611.41047v1) |
 | 2026-12-03 | SGG: Semantically Grounded Generation for Referring Video Object Segmentation | SGG：面向指代视频目标分割的语义接地生成 | [arXiv 2611.40670v1](https://arxiv.org/abs/2611.40670v1) |
 | 2026-12-03 | AA-OCTSeg: An Anatomy-Aware Framework for Cross-Device Optical Coherence Tomography Segmentation | AA-OCTSeg：一种用于跨设备光学相干断层扫描分割的解剖感知框架 | [arXiv 2611.40119v2](https://arxiv.org/abs/2611.40119v2) |
 | 2026-12-03 | ROTE: Routing-Timescale Framework for Balanced Expert Allocation in MoE-Based Continual Segmentation | ROTE：基于MoE的持续分割中平衡专家分配的路由时间尺度框架 | [arXiv 2611.39687v1](https://arxiv.org/abs/2611.39687v1) |

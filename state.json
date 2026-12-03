@@ -26364,11 +26364,8 @@
         "version_id": "2611.41047v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-03T06:31:36.840310+00:00",
-        "run_id": "20261203T063136Z-d33fa87f",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "透过镜子的视觉Transformer：以冻结权重实现像素级分辨率视觉",
       "versions": [
         "2611.41047v1"
       ]
