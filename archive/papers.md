@@ -8,7 +8,7 @@
 | 2026-12-03 | FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | FFSeg: 面向遥感推理性分割的冻结与融合方法 | [arXiv 2612.03399v1](https://arxiv.org/abs/2612.03399v1) |
 | 2026-12-03 | Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation | 面向结构的事件表示用于无需事件掩码标注的实例分割 | [arXiv 2612.03261v1](https://arxiv.org/abs/2612.03261v1) |
 | 2026-12-03 | Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection | 用于低SWaP航天器巡检的冻结视觉语言模型 | [arXiv 2612.02787v1](https://arxiv.org/abs/2612.02787v1) |
-| 2026-12-03 | World Models on Segmentation Features enable Mask-Guided Planning | 待翻译 | [arXiv 2612.01651v1](https://arxiv.org/abs/2612.01651v1) |
+| 2026-12-03 | World Models on Segmentation Features enable Mask-Guided Planning | 基于分割特征的世界模型实现掩码引导规划 | [arXiv 2612.01651v1](https://arxiv.org/abs/2612.01651v1) |
 | 2026-12-03 | Mat-PMG: Addressing Material Ambiguity in Object-Centric PBR Estimation via Part-aware Multimodal Guidance | 待翻译 | [arXiv 2612.01532v1](https://arxiv.org/abs/2612.01532v1) |
 | 2026-12-03 | SPIRE: Spatially-grounded Progressive Injection with Reciprocal Exchange for Medical Reasoning Segmentation | 待翻译 | [arXiv 2612.01507v1](https://arxiv.org/abs/2612.01507v1) |
 | 2026-12-03 | Dense-Prompt-Guided Adaptation of the Segment Anything Model for Fully Automatic Multiple Sclerosis Lesion Segmentation | 待翻译 | [arXiv 2612.01435v1](https://arxiv.org/abs/2612.01435v1) |
