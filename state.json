@@ -25789,7 +25789,9 @@
       ]
     },
     "2612.01054": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
@@ -25810,6 +25812,51 @@
         "published": "2026-12-01T06:05:26+00:00",
         "title": "Boston Bowel Preparation Scale-Guided Semantic Priors for Prompt-Free Fecal Segmentation in Colonoscopy Images",
         "updated": "2026-12-01T06:05:26+00:00",
+        "version_id": "2612.01054v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MedSAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.01054v1"
       },
       "rule_hits": [
@@ -25861,6 +25908,11 @@
         "version_id": "2612.01054v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-03T06:31:36.840310+00:00",
+        "run_id": "20261203T063136Z-d33fa87f",
+        "stage": "selection"
+      },
       "versions": [
         "2612.01054v1"
       ]
