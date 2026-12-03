@@ -6473,9 +6473,16 @@
       "content_hash": "700b27a440c13a47c05bf333c705f0b087e43fdfa635d1e1216536cfefefd1b6",
       "created_at": "2026-12-03T06:31:36.840310+00:00",
       "day": "2026-12-03",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "72757804",
+        "status": "confirmed"
+      },
       "digest_id": "20261203T063136Z-d33fa87f-700b27a440c1",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/11",
+      "finished_at": "2026-12-03T06:47:56.130173+00:00",
       "items": [
         {
           "modules": [
@@ -7410,7 +7417,7 @@
       },
       "run_id": "20261203T063136Z-d33fa87f",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -26910,7 +26917,6 @@
       ]
     },
     "2611.38360": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -26944,7 +26950,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -26970,7 +26976,6 @@
         "updated": "2026-11-27T23:20:12+00:00",
         "version_id": "2611.38360v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27052,7 +27057,7 @@
         "source": "matched",
         "version_id": "2611.38360v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "结构化3D场景表示提升VLM空间推理能力",
       "translation": {
         "abstract_zh": "视觉语言模型（VLM）在基于视频的空间推理方面仍存在困难，常误判距离、大小和方向。然而，仅告知其物体位置就能带来巨大差异。给定视频以及场景中物体的文本列表及其真实度量3D框，Gemini 3.8 Flash在空间基准VSI-Bench的样本问题上正确率为94.8%，而仅凭视频时为68.6%。这26.2个百分点的提升表明，VLM利用3D几何信息回答空间问题比从视频中推断该几何信息要准确得多。挑战在于从图像中恢复这样的列表。因此，我们利用现成的重建和分割模型构建以物体为中心的3D表示，每个场景在未知任何问题之前进行一次。将该表示与原始帧一起提供给VLM，在四个空间基准上显著提高了准确率，且无需微调任何模型。它还改善了我们测试的所有五个前沿VLM，并且在同一VLM下比其他3D感知方法带来更大增益。在一项受控研究中，我们一次向真实列表引入一种错误，以观察哪些错误对VLM影响最大。缺少回答问题所需的物体对VLM造成的损失是整个列表所带来增益的三分之二。相比之下，添加无关物体几乎不影响其答案，尽管检测指标将每个无关物体都计为错误。我们的结果表明，传统检测指标不能完全反映对VLM空间推理至关重要的因素。覆盖问题可能问及的所有物体比避免无关检测更重要。",
@@ -27332,7 +27337,6 @@
       ]
     },
     "2611.39687": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -27369,7 +27373,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "translation_archive_link_only",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -27395,7 +27399,6 @@
         "updated": "2026-11-29T14:08:09+00:00",
         "version_id": "2611.39687v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27501,7 +27504,7 @@
         "source": "matched",
         "version_id": "2611.39687v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ROTE：基于MoE的持续分割中平衡专家分配的路由时间尺度框架",
       "translation": {
         "abstract_zh": "持续分割在动态临床环境中至关重要，模型必须适应不断变化的成像协议和解剖目标，同时不遗忘先前学到的知识。在持续场景中，将混合专家（MoE）模块嵌入Segment Anything Model（SAM）解码器可实现可扩展的容量扩展，而无需微调主干网络。然而，现有的MoE门控机制常面临专家分配不平衡的挑战，路由权重迅速坍缩到一小部分专家上。这导致容量利用不足、专家可重用性下降，并在长任务序列中加剧灾难性遗忘。为解决专家分配不平衡和灾难性遗忘的挑战，我们提出ROTE，一种用于MoE增强SAM持续分割的路由时间尺度框架。ROTE集成了：(1) 基于KAN的局部正则化软路由，强制均衡路由以防止早期专家垄断；(2) 受嵌套学习启发的分层时间学习，在SAM主干、路由和专家之间解耦不同时间尺度上的更新，以维持长期持续学习。大量实验表明，ROTE持续提升分割性能并缓解灾难性遗忘。实现代码公开于：https://github.com/PerceptionComputingLab/ROTE。",
@@ -27514,7 +27517,6 @@
       ]
     },
     "2611.40119": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -27551,7 +27553,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -27577,7 +27579,6 @@
         "updated": "2026-12-01T16:09:32+00:00",
         "version_id": "2611.40119v2"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27659,7 +27660,7 @@
         "source": "matched",
         "version_id": "2611.40119v2"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "AA-OCTSeg：一种用于跨设备光学相干断层扫描分割的解剖感知框架",
       "translation": {
         "abstract_zh": "光学相干断层扫描（OCT）中的视网膜层分割对于眼部解剖结构和疾病的定量评估至关重要，但在跨成像设备和复杂视网膜解剖结构下仍具挑战性。我们开发了AA-OCTSeg（解剖感知OCT分割），一个用于跨设备二维OCT分割的开源框架。AA-OCTSeg 集成了解剖感知增强以建模视网膜形态变化，以及解剖感知扰动以模拟局部信号退化。半监督交叉教学策略使基于SAM的网络和U-Net能够从AI-READI、JHU HC-MS、Duke DME和OCT5k数据集的标注与未标注OCT扫描中学习。在推理时，预测结果经融合并使用Viterbi解码进行细化，以强制视网膜层的解剖顺序。AA-OCTSeg在MICCAI 2026 OCT分割域适应挑战赛中排名第一，在隐藏测试集上取得0.8068的分数。在来自未见过的Bioptigen设备的外部Duke AMD数据集上，AA-OCTSeg在评估方法中取得了最低的平均绝对误差2.49像素和84.0%的Dice分数。消融研究表明，解剖感知增强和解剖后处理提高了分割鲁棒性。跨设备OCT分割在复杂解剖和病理结构周围尤为具有挑战性，包括中心凹、视盘和视网膜病变。在增强、半监督学习和后处理中贯穿解剖先验，可提高跨设备和扫描类型的分割鲁棒性，同时减少对手动标注的依赖。AA-OCTSeg提供了公开可用的框架和训练模型，用于跨OCT设备的视网膜层分割，支持依赖定量视网膜测量的研究和临床应用。",
@@ -27672,7 +27673,6 @@
       ]
     },
     "2611.40670": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -27710,7 +27710,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -27737,7 +27737,6 @@
         "updated": "2026-11-30T08:30:06+00:00",
         "version_id": "2611.40670v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -27819,7 +27818,7 @@
         "source": "matched",
         "version_id": "2611.40670v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SGG：面向指代视频目标分割的语义接地生成",
       "translation": {
         "abstract_zh": "指代视频目标分割（RVOS）旨在根据自然语言表达在整段视频中识别并分割目标对象。预训练视频生成模型为 RVOS 提供了丰富的视觉-语言对应关系与时空表示。然而，适配这些模型面临两个关键挑战：在面向重建的视频隐空间中区分语言指定的目标，以及从空间上不完美的生成表示中恢复准确且完整的对象掩码。为应对这些挑战，我们提出语义接地生成（SGG），一种生成式 RVOS 框架，利用语义表示统一语言条件的目标生成与视觉接地的掩码细化。具体而言，我们引入语义增强生成（SEG），其将作用于冻结 DINOv3 特征的可训练语义专家与掩码生成专家通过门控时空注意力耦合。结合文本调制与文本交叉注意力，SEG 实现了语义接地的视频到掩码生成。随后，视觉细化解码利用 SAM2 将隐空间解码重构为提示条件的 分割。隐空间导出的空间特征引导 DINOv3 特征聚合为共享对象表示，该表示被投影为稀疏提示。该表示进一步引导 DINOv3 特征的动态局部聚合，以细化隐空间导出的空间特征，用于稠密提示构建。SAM2 将这些互补提示与其自身的视频特征相结合，生成准确且完整的目标掩码，同时保留生成隐空间中编码的指代语义。在多个 RVOS 基准上的大量实验表明，SGG 取得了最先进的性能。",
@@ -28590,7 +28589,6 @@
       ]
     },
     "2612.01507": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -28626,7 +28624,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -28651,7 +28649,6 @@
         "updated": "2026-12-01T10:45:34+00:00",
         "version_id": "2612.01507v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -28947,7 +28944,7 @@
         "source": "matched",
         "version_id": "2612.01507v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SPIRE：用于医学推理分割的空间接地渐进注入与双向交换",
       "translation": {
         "abstract_zh": "医学推理分割旨在根据自然语言查询生成精确的目标掩码和空间一致的位置解释。然而，现有方法往往缺乏逐步细化的空间引导来实现准确的目标定位与描绘，同时由于空间图与其关联语义条件之间的对应不足，有效的引导注入仍然具有挑战性。此外，有限或单向的视觉-语言交互阻碍了中间分割证据为掩码和文本生成共享表示提供信息。为解决这些局限，我们提出SPIRE，一个通过三个互补模块将多模态大语言模型与基于扩散的掩码生成相耦合的统一框架。多粒度空间推理监督连续的、相互依赖的潜在状态，在互补粒度上产生成对的空间概率图和语义条件。掩码引导注意力注入随后用其配对图调制每个条件的扩散注意力，在掩码生成过程中保持语义-空间对应关系。此外，双向视觉-语言交换将中间分割特征返回给语言模型，其更新后的表示引导掩码补全和位置解释，促进二者之间的空间一致性。跨六种成像模态的实验展示了最先进的分割质量以及掩码-文本空间一致性，同时消融实验支持了所有三个模块的有效性。",
@@ -29094,7 +29091,6 @@
       ]
     },
     "2612.01651": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29130,7 +29126,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -29156,7 +29152,6 @@
         "updated": "2026-12-01T12:09:00+00:00",
         "version_id": "2612.01651v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29248,7 +29243,7 @@
         "source": "matched",
         "version_id": "2612.01651v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "基于分割特征的世界模型实现掩码引导规划",
       "translation": {
         "abstract_zh": "潜在世界模型通常依赖完整的RGB目标图像来指导轨迹优化，这一假设在现实场景中不切实际，且对与任务无关的视觉变化高度敏感。在本工作中，我们表明基于掩码的视觉规划提供了一种稳健且实用的替代方案，前提是优化景观由信息丰富的几何代价函数引导。通过采用诸如广义交并比（gIoU）等距离感知公式，规划器可在整个场景中接收连续的非局部优化信号，从而驱动有效的轨迹搜索。基于这一原理，我们引入了SAM-WM，一种以动作为条件的世界模型，它用基于语言的目地掩码替代目标图像。通过在冻结的Segment Anything 3（SAM3）骨干网络的稠密潜在表示上直接学习前向动力学，SAM-WM将以动作为条件的特征预测与可提示掩码解码相结合，通过交叉熵方法在gIoU目标下评估候选规划。在四个多样化的导航、到达和操作基准上，SAM-WM大幅优于朴素掩码适配的世界模型基线，同时在复杂空间任务上匹配或超越享有特权RGB目标信息的模型，且从未观测到目标图像。源代码见：https://lorebianchi98.github.io/SAM-WM/。",
@@ -29261,7 +29256,6 @@
       ]
     },
     "2612.02787": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29298,7 +29292,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -29325,7 +29319,6 @@
         "updated": "2026-12-01T21:20:15+00:00",
         "version_id": "2612.02787v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29417,7 +29410,7 @@
         "source": "matched",
         "version_id": "2612.02787v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "用于低SWaP航天器巡检的冻结视觉语言模型",
       "translation": {
         "abstract_zh": "视觉语言模型允许在发射后通过文本提示指定新的航天器巡检目标，但会给紧张的星载尺寸、重量和功耗预算带来压力。本工作评估了Segment Anything Model 3 (SAM3) 对航天器本体、太阳翼、天线和推力器的提示驱动分割。在文本提示和固定权重下，SAM3在1008 px下达到0.390的测试平均精度 (AP)，比监督式YOLO11n低0.055。发射前的无标签编码器自适应保持干净精度不变，并在验证性测试中，在两种水平下，仅对本体和太阳翼，将模拟阴影导致的AP损失分别降低0.046和0.068，阴影来自训练模拟器。在探索性运行中，剪枝编码器多层感知机通道的30%使其在边缘板上速度提升约10%，且无可测量的精度损失，仅权重量化INT8几乎将权重减半，但使编码器变慢。在仿真的10 W Jetson Orin Nano 4GB上，冻结的SAM3在672 px下每帧耗时1.99 s，在1008 px下耗时4.80 s，而在搭载GB10的Dell Pro Max上分别为0.17 s和0.41 s。可提示模型适合灵活的发射后目标定位，固定检测器在重复任务上成本更低，更大的边缘硬件使星载使用更接近现实。",
@@ -29430,7 +29423,6 @@
       ]
     },
     "2612.03261": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29466,7 +29458,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -29493,7 +29485,6 @@
         "updated": "2026-12-02T06:35:23+00:00",
         "version_id": "2612.03261v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29611,7 +29602,7 @@
         "source": "matched",
         "version_id": "2612.03261v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "面向结构的事件表示用于无需事件掩码标注的实例分割",
       "translation": {
         "abstract_zh": "事件流的稀疏和异步特性使得密集标注变得困难，导致监督式事件分割的标注数据长期短缺。无需事件掩码标注（EMAF）学习提供了一种有前景的替代方案，然而现有方法要么重建伪图像，要么直接将知识迁移到事件体素上。前者常常引入伪影并抑制高频结构，而后者则遭受与预训练图像模型的表示不匹配问题。为解决这一瓶颈，我们提出了一种面向表示的迁移框架用于EMAF事件分割。我们不恢复密集外观，而是在蒸馏过程中学习一种以轮廓为主的事件结构图，由RGB高频线索监督。这种表示保留了稀疏事件轮廓，避免了重建引起的幻觉和信息损失，并更好地匹配了Segment Anything Model（SAM）的结构先验。为进一步提高跨模态兼容性，我们在蒸馏流程中引入了空间先验适应和稀疏令牌对齐。大量实验表明，我们的方法始终优于基于重建和基于体素的迁移范式，同时保持有竞争力的参数效率。",
@@ -29624,7 +29615,6 @@
       ]
     },
     "2612.03399": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29660,7 +29650,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -29686,7 +29676,6 @@
         "updated": "2026-12-02T08:32:57+00:00",
         "version_id": "2612.03399v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -29848,7 +29837,7 @@
         "source": "matched",
         "version_id": "2612.03399v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "FFSeg: 面向遥感推理性分割的冻结与融合方法",
       "translation": {
         "abstract_zh": "推理性分割将隐含的文本问题映射为目标区域的像素掩码，在灾害响应、基础设施巡检和土地利用分析等遥感应用中至关重要。光学遥感场景带来巨大挑战：画布大、尺度变化极端、小目标密集且背景杂乱。一种实用方案是让视觉语言模型（VLM）为分割一切模型（SAM）提出几何提示，但当前流程通常仅保留一个解码掩码，忽略了SAM的多尺度假设。本文提出FFSeg，一种用于提示预测方法的即插即用模块。首先，ScaleFuse模块在问题条件下对SAM的多个输出进行软融合，生成一个能够在不同区域信任不同尺度的置信图。其次，DualLook模块在完整图像和放大裁剪图上对冻结的几何VLM重新提示，门控SoftFuse头将ScaleFuse置信度与修正分支合并为最终掩码。接入提示预测方法后，FFSeg在EarthReason数据集上提升了这些宿主方法，在各项指标上超越最强基线，同时提升而非降低视觉问答（VQA）性能，并在三个指代遥感数据集的零样本评估中表现良好迁移。代码见https://github.com/zhangyifan25/FFSeg。",
@@ -29861,7 +29850,6 @@
       ]
     },
     "2612.03468": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29898,7 +29886,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -29928,7 +29916,6 @@
         "updated": "2026-12-02T09:23:07+00:00",
         "version_id": "2612.03468v1"
       },
-      "pending_digest": "20261203T063136Z-d33fa87f-700b27a440c1",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -30034,7 +30021,7 @@
         "source": "matched",
         "version_id": "2612.03468v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "基于 SAM3 双层蒸馏的跨域少样本分割",
       "translation": {
         "abstract_zh": "跨域少样本分割（CD-FSS）旨在仅使用少量带标注的参考样本，在未见域中分割目标对象。近期基于 Segment Anything Model（SAM）的方法所需的特定任务训练较少，但依赖成对视觉匹配；当参考与目标外观差异较大时，其可靠性下降，导致每个目标的 IoU 出现较大波动。SAM3 支持可提示概念分割，并提供了语义提示空间以学习可复用的类别原型。该原型能够在不同目标上产生稳定预测，但无法充分表示不同的外观。基于这些观察，我们提出基于 SAM3 的双层蒸馏（D$^2$-SAM3），这是一个采用类别级和图像级互补自蒸馏的轻量级框架。(i) 类别原型蒸馏将 GT 框提示的预测迁移为可复用的类别原型；(ii) 视觉残差蒸馏为每个类别单独校准参考-目标视觉对应关系，并将得到的视觉预测表示为相对于基于原型的预测的残差；(iii) 可靠性感知融合根据对应关系的可靠性和基于原型的预测的不确定性来控制该残差。三者共同产生类别稳定且目标自适应的表示。在 SAM3 冻结的情况下，D$^2$-SAM3 每个类别仅优化约 8.2K 个参数。大量实验证明了其强大的 CD-FSS 性能、对参考选择的鲁棒性，以及在任务和语义粒度上的泛化能力。",
