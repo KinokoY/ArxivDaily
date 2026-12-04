@@ -219,7 +219,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-03T06:31:36.840310+00:00"
+    "last_complete_end": "2026-12-04T14:28:59.235654+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -25509,6 +25509,7 @@
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
       "intended_tier": "translation",
+      "latest_version": "2611.36109v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Segmenting anatomies and pathologies in 3D medical images underpins diagnosis, treatment planning, and disease monitoring. Yet dense 3D labels are among the scarcest data in medicine, and segmentation models trained on them generalize poorly beyond their training distribution. General-purpose Multimodal Large Language Models (MLLMs) are not trained to segment volumes, but they already know much of the anatomy and radiology a clinician describes in words. We present RadContour, a training-free pipeline that turns a frozen MLLM into a text-prompted 3D segmenter of CT, MRI, and PET volumes, drawing outlines on slices, much as radiologists contour a lesion. The MLLM is the only vision component. It plans the target from a free-text prompt, localizes it in 3D from coarse to fine, and traces closed outlines on a few keyframes. Deterministic geometry then assembles the outlines into a 3D mask. We evaluate RadContour zero-shot on 17 public CT, MRI, and PET benchmarks spanning 923 volumes. On nine tumor and lesion benchmarks, RadContour matches the mean Dice of the trained state of the art on identical cases (58.7 vs. 58.4) and more than doubles that of every other trained text-promptable model. On soft-tissue sarcoma, it nearly doubles the Dice of the best trained model (76.5 vs. 39.3). Across 25 backbone MLLMs, accuracy follows backbone strength with an unchanged pipeline.",
@@ -26599,6 +26600,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-11-30T18:39:34.874318+00:00",
+      "latest_version": "2611.37682v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vessel segmentation across diverse anatomies and imaging modalities remains challenging due to complex vascular morphologies, large-scale variations, and low contrast. Although foundation models such as the Segment Anything Model (SAM) have shown promising generalization, their conventional sparse prompting at the initial decoding stage provides limited guidance for recovering fine vascular structures. Moreover, the original decoder struggles to preserve tiny vessels and fine-grained details. In this work, we go beyond conventional sparse prompting by proposing reference-guided progressive prototype-prompted SAM (RPP-SAM) for 2D vessel segmentation. It incorporates vascular prompt embeddings into every upsampling stage through a dedicated attention mechanism, enabling progressive refinement of multi-scale vascular features during decoding. However, vascular prototypes typically require ground-truth masks, which are unavailable during inference. To address this, we propose reference-guided vascular prototype learning, which estimates query-specific prototypes from top-$k$ vascular reference graphs retrieved from a database, eliminating the need for query mask annotations at inference. Together, these components enable fully automatic segmentation while preserving fine-grained vascular characteristics. Extensive experiments on 20 public datasets across multiple anatomies and imaging modalities demonstrate that RPP-SAM consistently outperforms existing general medical and vessel-specific segmentation foundation models, improving the overall Dice and IoU by 2.78 and 4.45 percentage points on average, respectively. Code and model weights will be publicly released.",
@@ -26777,6 +26779,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2611.38128v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "A foundation model should serve many tasks with one encoder. In CT, finding classification and segmentation are the two most common tasks, yet no model leads on both. Image-text alignment learns global representations adapted for classification, but leaves spatial features weakly structured. Image-only self-supervision and segmentation training give well-structured spatial features, but lag behind on classification. We argue that this trade-off comes from a missing spatial signal in report alignment, and that organ masks can supply it. We introduce Jolia 2, a foundation model trained with a novel method, MaTIS (Masks, Text and Image Self-supervision), which adds organ masks to report alignment and image-only self-supervision. It builds on ConQuer, which aligns organ queries with the matching sections of the report and was used to train the first version of Jolia. The masks now guide where each organ query looks and train the spatial features through a segmentation head. Masks come from an automatic segmentation model, with no human annotation, and are used as training targets, not at inference, unlike most mask-based methods. On five backbones, this improves both tasks by 1.8 AUC on finding classification, and 3.0 Dice for segmentation on average over ConQuer. A coarse signal, like a point or a box per organ keeps most of the gain. Jolia 2, trained with MaTIS on public data, ranks first among about 30 CT models on finding classification (mean AUC 88.9 vs. 85.9), and leads zero-shot classification and retrieval. Additionally, Jolia 2 helps to bridge the gap between finding classification and segmentation: with a frozen encoder, it is ahead of all self-supervised and vision-language models, only behind a supervised segmentation model. These results show that one frozen encoder can serve both tasks, once report alignment receives a spatial signal. Weights will be released shortly.",
@@ -26958,6 +26961,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2611.38360v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-language models (VLMs) still struggle to reason about space from video, misjudging distances, sizes and directions. Yet simply telling them where objects are can make a large difference. Given the video together with a text list of the objects in the scene and their ground-truth metric 3D boxes, Gemini 3.8 Flash answers correctly 94.8% of a sample of questions from the spatial benchmark VSI-Bench, compared with 68.6% from the video alone. This 26.2-point gain shows that the VLM can use 3D geometry to answer spatial questions much more accurately than it can infer that geometry from video. The challenge is to recover such a list from images. We therefore build an object-centric 3D representation with off-the-shelf reconstruction and segmentation models, once per scene and before any question is known. Given to the VLM alongside the original frames, it significantly improves accuracy on four spatial benchmarks, without fine-tuning any model. It also improves all five frontier VLMs we tested and provides larger gains than other 3D perception methods with the same VLM. In a controlled study, we introduce one type of error at a time into ground-truth lists to see which errors matter most to the VLM. Missing an object needed to answer a question costs the VLM two thirds of what the whole list adds. In contrast, adding unrelated objects barely affects its answers, although detection metrics count each of them as an error. Our results show that conventional detection metrics do not fully reflect what matters for VLM spatial reasoning. Covering every object a question may ask about matters more than avoiding unrelated detections.",
@@ -27100,6 +27104,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2611.38601v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Despite advances in visual object tracking, occlusions, appearance changes, and distractors continue to cause persistent failures. Existing methods improve propagation robustness, while recent VLM-based approaches enable explicit verification and correction. However, reliable self-correction requires more than detecting errors and predicting corrections: it demands principled decisions about when to intervene, whether a correction is reliable, and when additional evidence is necessary. We address these challenges with an evidence-driven self-correcting framework comprising three components: (i) a training-free sequential failure detector that accumulates evidence from temporal dynamics, (ii) a unified VLM that jointly assesses tracking correctness and localization, trained with identity-conditioned contrasts for recovery and restraint, and (iii) active zooming with confidence-aware commitment to resolve identity ambiguity and prevent unreliable memory updates. Our framework improves SAM~3 on all four VOS benchmarks while running 3.3$\\times$ faster than Dual-Agent, detects 86\\% of failures on SA-V with nearly half of Dual-Agent's inspections, and transfers to SAM~2.1 and SeC without adaptation, gaining up to 15.4 J&F. Project page: https://valaybundele.github.io/VIGIL.",
@@ -27231,6 +27236,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2611.39507v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "In this paper, we present KitchenVLM, a multimodal framework for generating and optimizing executable robot actions from human instructional videos. While recent advances in video understanding and step generation have shown promising results, translating these steps into robot-executable actions remains challenging, particularly for complex, long-horizon tasks such as those in kitchen environments. These challenges arise from domain discrepancies between human videos and robotic settings, as well as mismatches between human actions and robot capabilities. KitchenVLM addresses these issues with an agentic feedback loop, where vision-language models (VLMs) serve as evaluators and planners to detect object or state mismatches, assess action feasibility, and generate corrective steps that refine execution. By incorporating keyframe selection, language-guided segmentation, and robot verification, KitchenVLM refines robotic plans to ensure contextual accuracy and executability. Through perspective evaluation and correction, our framework enhances the adaptability and robustness of robotic task execution in kitchen environments, advancing the integration of VLMs into robot learning and executable plan correction. Project page: https://kl-research.github.io/kitchenvlm",
@@ -27381,6 +27387,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2611.39687v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Continual segmentation is essential in dynamic clinical environments, where models must adapt to evolving imaging protocols and anatomical targets without forgetting previously learned knowledge. In continual settings, embedding Mixture-of-Experts (MoE) modules into the Segment Anything Model (SAM) decoder enables scalable capacity expansion without fine-tuning the backbone. However, existing MoE gating mechanisms are often challenged by expert allocation imbalance, where routing weights rapidly collapse onto a small subset of experts. This results in under-utilized capacity, degraded expert reusability, and aggravated catastrophic forgetting over long task sequences. To address challenges of expert allocation imbalance and catastrophic forgetting, we propose ROTE, a ROuting-TimEscale framework for continual segmentation with MoE-augmented SAM. ROTE integrates: (1) Locally-Regularized Soft Routing with KAN enforces balanced routing to prevent early expert monopolization; and (2) Hierarchical Temporal Learning inspired by nested learning decouples updates across time scales between SAM backbone, routing and expert to maintain long-term continual learning. Extensive experiments show ROTE consistently improves segmentation performance and mitigates catastrophic forgetting. The implementation code is publicly available at: https://github.com/PerceptionComputingLab/ROTE.",
@@ -27561,6 +27568,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2611.40119v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Retinal layer segmentation in optical coherence tomography (OCT) is essential for quantitative assessment of ocular anatomy and disease but remains challenging across imaging devices and complex retinal anatomies. We developed AA-OCTSeg (Anatomy-Aware OCT Segmentation), an open-source framework for cross-device 2D OCT segmentation. AA-OCTSeg incorporates anatomy-aware augmentations to model variations in retinal morphology and anatomy-aware perturbations to simulate local signal degradation. A semi-supervised cross-teaching strategy enables a SAM-based network and a U-Net to learn from labeled and unlabeled OCT scans from the AI-READI, JHU HC-MS, Duke DME, and OCT5k datasets. At inference, predictions are fused and refined using Viterbi decoding to enforce anatomical ordering of retinal layers. AA-OCTSeg ranked first in the MICCAI 2026 Domain Adaptation for OCT Segmentation Challenge, achieving a score of 0.8068 on the hidden test set. On an external Duke AMD dataset from an unseen Bioptigen device, AA-OCTSeg achieved the lowest mean absolute error of 2.49 pixels among the evaluated methods and a Dice score of 84.0%. Ablation studies demonstrated that anatomy-aware augmentation and anatomical post-processing improved segmentation robustness. Cross-device OCT segmentation is particularly challenging around complex anatomical and pathological structures, including the fovea, optic disc, and retinal lesions. Incorporating anatomical priors throughout augmentation, semi-supervised learning, and post-processing improves segmentation robustness across devices and scan types while reducing reliance on manual annotations. AA-OCTSeg provides an openly available framework and trained models for retinal layer segmentation across OCT devices, supporting research and clinical applications that rely on quantitative retinal measurements.",
@@ -27718,6 +27726,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2611.40670v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Referring video object segmentation (RVOS) aims to identify and segment target objects throughout a video according to a natural-language expression. Pretrained video generative models offer rich visual-linguistic correspondences and spatiotemporal representations for RVOS. However, adapting these models poses two key challenges: distinguishing language-specified targets within reconstruction-oriented video latents and recovering accurate and complete object masks from spatially imperfect generated representations. To address these challenges, we propose Semantically Grounded Generation (SGG), a generative RVOS framework that leverages semantic representations to unify language-conditioned target generation and visually grounded mask refinement. Specifically, we introduce Semantically Enhanced Generation (SEG), which couples a trainable semantic expert operating on frozen DINOv3 features with the mask-generating expert via gated spatiotemporal attention. Together with text modulation and text cross-attention, SEG enables semantically grounded video-to-mask generation. Visually Refined Decoding then reformulates latent decoding as prompt-conditioned segmentation using SAM2. Latent-derived spatial features guide the aggregation of DINOv3 features into a shared object representation, which is projected into a sparse prompt. This representation further guides dynamic local aggregation of DINOv3 features to refine latent-derived spatial features for dense prompt construction. SAM2 integrates these complementary prompts with its own video features to produce accurate and complete target masks while preserving the referring semantics encoded in the generated latents. Extensive experiments on multiple RVOS benchmarks demonstrate that SGG achieves state-of-the-art performance.",
@@ -28011,6 +28020,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2612.00311v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "To be computationally efficient, segmentation networks typically predict masks at a low resolution. These coarse masks have errors concentrated along the boundary, which are particularly significant for small objects. Refinement methods have been proposed to correct these coarse masks, often updating a sparse subset of pixels for computational efficiency. Existing sparse methods use entropy for sparse pixel selection, but in high-quality segmentation networks (like SAM) high-entropy pixels do not strongly correlate with pixels that require correction. We present a novel sparse pixel selection strategy for segmentation refinement called Boundary Adaptation, and a corresponding pointwise refinement architecture called Boundary-SAM. We show the proposed sparse refinement method yields the most consistent improvements over high-quality mask-based methods across datasets of natural images, satellite images of houses, and CT scans. Code is available at https://github.com/gauenk/badapt",
@@ -28143,6 +28153,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2612.01054v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Automatic fecal segmentation in colonoscopy images is important for bowel preparation assessment, image quality control, invalid-frame filtering, and downstream computer-aided diagnosis. Existing studies usually formulate bowel cleanliness analysis as image-level grading or rely mainly on local visual features for segmentation, leaving clinically meaningful global cleanliness information underused for pixel-level delineation. We propose BBPS-PriSeg, a deployment-oriented automatic fecal segmentation framework that converts the Boston Bowel Preparation Scale (BBPS) from an image-level clinical score into a semantic prior for segmentation. The framework jointly models ordinal bowel-preparation cleanliness semantics and feces-presence semantics, and transforms them into sparse and dense conditioning priors for mask decoding. Unlike box-prompt-based segmentation, BBPS-PriSeg performs inference without manual or automatically generated bounding-box prompts. We constructed a colonoscopy image dataset containing 2240 images, each paired with a Boston Bowel Preparation Scale label and a pixel-wise fecal annotation. Compared with a full-image box baseline based on the Medical Segment Anything Model (MedSAM), BBPS-PriSeg improved the overall Dice similarity coefficient from 91.46% to 92.56% and the positive-sample Dice similarity coefficient from 89.89% to 90.68%, while maintaining the same false-positive rate of 1.96% on negative samples. These results show that clinically interpretable bowel-preparation knowledge can be converted into segmentation-oriented conditioning information, providing a practical artificial intelligence component for automatic fecal segmentation in colonoscopy image analysis systems.",
@@ -28304,6 +28315,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2612.01165v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Classical compression theory follows a rate-verification paradigm: prove a lower bound on the achievable coding rate, then design codes that approach this bound. Learned image compression has largely advanced through empirical comparison instead, partly because the entropy of natural images is unknown and the distance to the optimal rate cannot be directly measured. This paper proposes a step toward bringing rate verification back into learned compression. We construct a series of simple controlled visual environments whose task-relevant semantic entropy is exactly computable, making it possible to evaluate learned compressors by their distance to a known lower bound. These environments are not intended to match the full complexity of natural images; rather, they provide rate-verifiable testbeds for developing and diagnosing compression methods before transferring them to real-world data. Within this framework, we propose Progressive Lossless Latent Compression (PLLC), a unified latent-space method that compresses latent representations of downstream task models. PLLC first learns a quantized bottleneck that meets reference performance, defined as the downstream performance of the original task model before the compression module is inserted. It then progressively strengthens rate regularization. In controlled classification and segmentation environments, this strategy preserves reference performance at coding rates approaching the known semantic entropy lower bounds. We then apply PLLC to real-world Caltech-101 classification and Cityscapes segmentation, where the exact minimum rates for preserving task performance are unknown. On both benchmarks, PLLC compresses the latent representations while maintaining the original task models' downstream performance.",
@@ -28428,6 +28440,86 @@
         "2612.01165v1"
       ]
     },
+    "2612.01269": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "We introduce TARS (Transferable Assembly of Reusable Subtasks), a reinforcement learning-based approach that enables Vision-Language Models (VLMs) to solve complex problems by dynamically assembling sequences of reusable, format-verifiable subtasks. To address the scarcity of supervisory signals for intermediate steps, which is the core challenge in compositional reasoning, TARS employs a composite reward function that couples final-answer accuracy with the structural adherence of intermediate subtask outputs. This design encourages the model to decompose complex problems into parsed, format-compliant segments, effectively turning reasoning into an automatically checkable process without requiring costly human-annotated traces or external semantic verifiers. We evaluate cross-task transfer performance across segmentation, counting, and spatial VQA benchmarks. Our results across multiple training seeds and two VLM backbones demonstrate that TARS achieves superior transfer proficiency compared to supervised fine-tuning and free-form reasoning RL. These findings suggest that learning to assemble typed, verifiable subtasks is an effective strategy for improving cross-task transfer in VLMs.",
+        "authors": [
+          "Namgi Kim",
+          "Sungsu Hur",
+          "Jinyoung Choi",
+          "Dongwan Kim",
+          "Bohyung Han"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.01269v1",
+        "published": "2026-12-01T08:35:50+00:00",
+        "title": "TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning",
+        "updated": "2026-12-01T08:35:50+00:00",
+        "version_id": "2612.01269v1"
+      },
+      "rule_hits": [
+        "general_rl"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.01269v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.01269v1"
+      ]
+    },
     "2612.01435": {
       "attempts": {
         "selection": 1,
@@ -28455,6 +28547,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2612.01435v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Multiple sclerosis (MS) lesion segmentation in magnetic resonance imaging (MRI) is challenging due to the small size, irregular shape, and low contrast of lesions. Although the Segment Anything Model (SAM) has strong generalization ability in natural image segmentation, its direct use in medical imaging is limited by manual prompt dependence and the domain gap between natural and medical images. We propose a fully automatic dense-prompt-guided framework that adapts SAM to multimodal MRI without full fine-tuning. Fluid-attenuated inversion recovery (FLAIR), T1-weighted, and T2-weighted images are processed by the SAM image encoder and a parallel HarDNet-85-based dense-prompt branch with a lightweight Small Decoder, whose output is fused with the SAM image embedding for automatic mask prediction. Lightweight adapters are incorporated into the image encoder and mask decoder, while a query-conditioned HyPAdapter dynamically generates projection weights from decoder query tokens. A two-stage training strategy progressively activates encoder-side adaptation while keeping the original encoder parameters frozen. On the MSSEG 2016 test set, the proposed framework achieved a mean Dice similarity coefficient (DSC) of 71.49% and a mean intersection over union (mIoU) of 62.12% over lesion-containing slices. Adding the query-conditioned HyPAdapter increased mean DSC by 9.87 percentage points compared with the configuration using dense guidance and standard adapters.",
@@ -28632,6 +28725,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.01507v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical reasoning segmentation aims to generate precise target masks and spatially consistent positional explanations from natural-language queries. However, existing approaches often lack progressively refined spatial guidance for accurate target localization and delineation, while effective guidance injection remains challenging due to the insufficient correspondence between spatial maps and their associated semantic conditions. Moreover, limited or unidirectional vision-language interaction prevents intermediate segmentation evidence from informing shared representations for mask and text generation. To address these limitations, we propose SPIRE, a unified framework that couples a multimodal large language model with diffusion-based mask generation through three complementary modules. Multi-Granularity Spatial Reasoning supervises successive, interdependent latent states, yielding paired spatial probability maps and semantic conditions at complementary granularities. Mask-Guided Attention Injection then modulates each condition's diffusion attention with its paired map, preserving semantic--spatial correspondence during mask generation. Furthermore, Reciprocal Vision--Language Exchange returns intermediate segmentation features to the language model, whose updated representations guide mask completion and positional explanation, promoting spatial consistency between them. Experiments across six imaging modalities demonstrate state-of-the-art segmentation quality and mask--text spatial consistency, while ablations support the effectiveness of all three modules.",
@@ -28803,8 +28897,8 @@
       },
       "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
-        "medical_reasoning",
-        "general_reasoning"
+        "general_reasoning",
+        "medical_reasoning"
       ],
       "rule_trace": {
         "clauses": [
@@ -28987,6 +29081,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
+      "latest_version": "2612.01532v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "While Stable Diffusion (SD) based object-centric PBR estimation excels at albedo prediction, it often struggles on Metallic and Roughness (MR) properties. This stems from a domain gap: unlike high-frequency albedo textures, MR properties are typically ``part-wise low-frequency'', remaining mostly spatially uniform across macroscopically physically homogeneous regions. To explicitly model this characteristic and mitigate material ambiguity, we propose Mat-PMG, a framework that injects part-aware multimodal ``common sense'' priors from Large Pre-trained Models (LPMs). To realize this, we introduce two critical modules. First, accurate part-wise prior extraction requires isolating single-material regions to mitigate ``prior pollution''. To achieve this, we introduce BM-SAM, a bottom-up material-aware segmentation strategy. Second, for effective prior injection, we design the PP-Adapter, a computationally efficient module utilizing masked cross-attention to seamlessly bind these part-level physical priors and global contexts into the diffusion backbone. Extensive experiments demonstrate that Mat-PMG favorably reduces physical misidentifications, achieving highly competitive performance in MR estimation. Code is made public at https://github.com/SerCharles/Mat-PMG.",
@@ -29134,6 +29229,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.01651v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Latent world models typically rely on full RGB goal images to guide trajectory optimization, an assumption that is impractical in real-world scenarios and highly sensitive to task-irrelevant visual shifts. In this work, we show that mask-based visual planning offers a robust and practical alternative, provided the optimization landscape is guided by an informative geometric cost function. By employing distance-aware formulations like Generalized Intersection over Union (gIoU), the planner receives continuous, non-local optimization signals across the scene to drive effective trajectory search. Building on this principle, we introduce SAM-WM, an action-conditioned world model that replaces goal images with language-grounded destination masks. By learning forward dynamics directly over the dense latent representations of a frozen Segment Anything 3 (SAM3) backbone, SAM-WM pairs action-conditioned feature forecasting with promptable mask decoding to evaluate candidate plans under a gIoU objective via the Cross-Entropy Method. Across four diverse navigation, reaching, and manipulation benchmarks, SAM-WM substantially outperforms naive mask-adapted world models baselines, while matching or exceeding privileged RGB-goal models on complex spatial tasks without ever observing a target image. The source code is available at: https://lorebianchi98.github.io/SAM-WM/ .",
@@ -29256,6 +29352,139 @@
         "2612.01651v1"
       ]
     },
+    "2612.02382": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Name-free 3D visual grounding identifies objects from descriptions of their function, spatial relations, or viewpoint without explicitly naming their categories. Unlike conventional single-object grounding, a description may refer either to all instances of a kind or to specific instances among others of the same kind. Most existing methods predict a single object and rely on scarce 3D-language supervision. We show that set-valued grounding can instead be resolved in 2D, without learning in 3D. Our framework uses a single call to a LoRA-adapted vision-language model to produce a structured grounding record containing free-text object names, a selection mode (one instance, several specific instances, or all instances of the named kinds), and image points identifying the intended instances. The model learns from image-space targets derived from 3D annotations, without a 3D loss or access to the scene's category list. A frozen video segmenter, SAM3, tracks the named objects across views, while fixed multi-view geometry lifts their masks onto the scene mesh. The predicted mode and points then determine the final set of instances. On SURPRISE3D, our framework achieves 36.85 A25, 22.85 A50, and 23.80 mIoU, establishing the highest reported results across all three metrics and exceeding the best published A25 by 12.87 points. It also outperforms an end-to-end baseline using the same two models by 7.98 A25 points. An oracle analysis identifies 2D segmentation as the dominant remaining bottleneck and shows that, given correct upstream predictions and masks, the fixed 3D stage recovers almost every target. Code is available at https://github.com/yathAg/set-valued-3dvg.",
+        "authors": [
+          "Yatharth Agarwal",
+          "Vijay Raghunathan"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.02382v1",
+        "published": "2026-12-01T18:32:25+00:00",
+        "title": "Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call",
+        "updated": "2026-12-01T18:32:25+00:00",
+        "version_id": "2612.02382v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.02382v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.02382v1"
+      ]
+    },
+    "2612.02457": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT head decodes the mask. Trained on MARSET, a new dataset of high-resolution renders with pixel-accurate masks, MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation.",
+        "authors": [
+          "Yufei Deng",
+          "Youmin Zhang",
+          "Junchao Yuan",
+          "Chenyang Fu",
+          "Yuchen Wan",
+          "Rong Xiao",
+          "Fabio Tosi",
+          "Matteo Poggi"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.02457v1",
+        "published": "2026-12-01T18:59:58+00:00",
+        "title": "MARS: Segment Anything via Correspondence Matching",
+        "updated": "2026-12-01T18:59:58+00:00",
+        "version_id": "2612.02457v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.02457v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.02457v1"
+      ]
+    },
     "2612.02787": {
       "attempts": {
         "selection": 1,
@@ -29300,6 +29529,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.02787v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-language models let text prompts specify new spacecraft inspection targets after launch but strain tight onboard size, weight, and power budgets. This work evaluates the Segment Anything Model 3 (SAM3) for prompt-driven segmentation of spacecraft bodies, solar arrays, antennas, and thrusters. With text prompts and fixed weights, SAM3 reaches a test average precision (AP) of 0.390 at 1008 px, 0.055 below a supervised YOLO11n. Label-free encoder adaptation before launch leaves clean accuracy unchanged and, in a confirmatory test, reduces the AP lost to simulated shadow by 0.046 and 0.068 at two levels, on bodies and solar arrays only, with shadow from the training simulator. In exploratory runs, pruning 30% of the encoder's multilayer perceptron channels makes it about 10% faster on the edge board without measurable accuracy loss, and weight-only INT8 quantization nearly halves the weights but slows the encoder. On an emulated 10 W Jetson Orin Nano 4GB, frozen SAM3 takes 1.99 s per frame at 672 px and 4.80 s at 1008 px, against 0.17 s and 0.41 s on a Dell Pro Max with GB10. Promptable models suit flexible post-launch targeting, fixed detectors stay cheaper for recurring tasks, and larger edge hardware brings onboard use closer.",
@@ -29421,6 +29651,76 @@
       "translation_provider": "llm",
       "versions": [
         "2612.02787v1"
+      ]
+    },
+    "2612.02971": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Pixel-level grounding enables multimodal large language models (MLLMs) to translate visual understanding into precise interactions for AI assistants and embodied agents. However, existing methods rely on costly specialist segmenters or segmentation-specific adaptations, increasing computation and risking degradation of general vision-language capabilities. Our key insight is that pretrained multimodal representations already contain substantial segmentation-relevant information, and the main challenge is accessing it effectively. We introduce Words to Masks (W2M), a lightweight interface where native visual features retrieve target cues from contextualized text states via spatially adaptive cross-attention, without external segmenters, dedicated SEG embeddings, or attention modifications. Remarkably, training only the decoder with a frozen MLLM achieves 70\\% cIoU on referring segmentation, rising to 80\\% with full adaptation. Controlled experiments confirm that text-state guidance outperforms SEG-state conditioning, while decoding from native visual features better preserves general vision-language capabilities. Across tasks, W2M matches or surpasses specialist-assisted methods with 83\\% fewer added parameters and 87\\% lower inference latency than a representative SAM-based baseline, highlighting the potential of pretrained representation readout for accurate, efficient segmentation. All code and model weights will be released to public.",
+        "authors": [
+          "Yejie Guo",
+          "Haobo Yuan",
+          "Haotao Wang",
+          "Chung-Chi Tsai",
+          "Lee Hsin-Ying",
+          "Ming-Hsuan Yang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.02971v1",
+        "published": "2026-12-02T01:30:34+00:00",
+        "title": "Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations",
+        "updated": "2026-12-02T01:30:34+00:00",
+        "version_id": "2612.02971v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.02971v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.02971v1"
       ]
     },
     "2612.03261": {
@@ -29658,6 +29958,7 @@
       "failures": {},
       "first_discovered": "2026-12-03T06:31:36.840310+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.03399v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Reasoning segmentation maps an implicit text question to a pixel mask of the intended region, and is central to remote sensing applications such as disaster response, infrastructure inspection, and land-use analysis. Optical remote sensing scenes make this hard, with large canvases, extreme scale variation, dense small objects, and cluttered backgrounds. A practical recipe lets a Vision-Language Model (VLM) propose geometric prompts for a Segment Anything Model (SAM), yet current pipelines typically keep only one decoded mask and overlook SAM's multi-scale hypotheses. In this paper, we propose FFSeg, a plug-and-play module for prompt prediction methods. First, the ScaleFuse module soft-fuses SAM's multiple outputs under question conditioning, producing a confidence map that can trust different scales in different regions. Second, the DualLook module re-prompts a frozen geometry VLM on the full image and on a zoomed crop, and a gated SoftFuse head merges the ScaleFuse confidence with the revised branches into the final mask. Plugged into prompt prediction methods, FFSeg lifts these hosts on the EarthReason dataset, surpassing the strongest baseline on each metric while lifting Visual Question Answering (VQA) instead of degrading it and transferring well in zero-shot evaluation on three referring remote sensing datasets. Code is available at https://github.com/zhangyifan25/FFSeg.",
@@ -29763,8 +30064,8 @@
       },
       "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
-        "transferable_objective",
-        "general_reasoning"
+        "general_reasoning",
+        "transferable_objective"
       ],
       "rule_trace": {
         "clauses": [
@@ -30032,6 +30333,536 @@
       "translation_provider": "llm",
       "versions": [
         "2612.03468v1"
+      ]
+    },
+    "2612.04416": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "We study whether a single candidate-selection model can make object-level decisions across image referring, reasoning segmentation, video track selection, and object association. We present Objev, which takes an image or video, a question, and candidate masks, boxes, or tracks from an external generator, and outputs a probability for every candidate in one forward pass to select one, several, or no instances. Each candidate enters a vision-language model as a hybrid instance, a token pooled from the model's own visual features followed by its box as text, and a Yes/No readout scores all candidates without generating an answer. One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks. We also introduce Objev-Bench, groups of related image and video questions whose answers must stay fixed when options are reordered or added, and must change when the question, the referenced instance, or the target changes. Objev-4B achieves 64.6% exact-set accuracy on Objev-Bench test, against at most 18.2% for released decision models, and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B using the same candidates. Because a RAS-style selector trained with the same backbone and data matches Objev-4B there, this lead stems mostly from backbone and data. Under the same training recipe, hybrid instances outperform text boxes and object tokens by 3.0 and 1.8 points on Objev-Bench test, while generating the answer is more accurate but slower. Accuracy is bounded by candidate recall and by the question types seen in training.",
+        "authors": [
+          "Kaining Ying",
+          "Henghui Ding"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.04416v1",
+        "published": "2026-12-01T18:59:08+00:00",
+        "title": "Objev: A Unified Object-Centric Decision Model",
+        "updated": "2026-12-01T18:59:08+00:00",
+        "version_id": "2612.04416v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.04416v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.04416v1"
+      ]
+    },
+    "2612.04970": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Video amodal segmentation (VAS) predicts the complete shape of a target object, including occluded regions. This task is inherently challenging because amodal perception is ill-posed with multiple plausible solutions and under-constrained when observable cues are limited. Existing methods often rely on frame-wise additional inputs to supplement insufficient visual evidence. However, these requirements limit practicality by tying the model's inference process to these auxiliary inputs. In this paper, we propose SAMVAS, a SAM2-based VAS framework. By leveraging its tracking-based design, our method maintains the target across frames using only an initial prompt. To adapt SAM2 to amodal segmentation, we further introduce visibility-guided memory selection and self-prompt propagation strategies. By filtering unreliable memory features and adaptively updating target locations, our framework achieves self-guided temporal propagation across complex changes in position and shape. We evaluate SAMVAS on synthetic and real-world VAS datasets. Experimental results show that our approach consistently outperforms existing methods and demonstrates the effectiveness of adapting SAM2 to amodal perception.",
+        "authors": [
+          "Eunjin Son",
+          "Sang Jun Lee"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.04970v1",
+        "published": "2026-12-03T04:40:37+00:00",
+        "title": "Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation",
+        "updated": "2026-12-03T04:40:37+00:00",
+        "version_id": "2612.04970v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.04970v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.04970v1"
+      ]
+    },
+    "2612.04991": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Vision-language models (VLMs) have shown promising performance in ultrasound understanding, yet existing benchmarks primarily assess categorical recognition and reasoning, leaving their quantitative measurement capabilities largely unexplored. We introduce SonoMeasure, a benchmark comprising 33,577 ultrasound images from 22 public datasets and 140,552 continuous question-answer pairs. SonoMeasure evaluates two complementary task families: radiomic-style lesion quantification, covering geometric and regional intensity-based features, and anatomical biometry across diverse clinical applications. To investigate the role of localization in quantitative measurement, we evaluate each question with and without expert-provided spatial guidance (segmentation masks or measurement overlays). Across 15 general-purpose and medical VLMs, spatial guidance substantially improves geometric quantification for stronger models, reducing GPT-6-Sol's geometry error from 23.0% to 4.5%, while intensity-based errors remain largely unchanged. Medical domain adaptation provides inconsistent benefits, and models frequently produce prompt-driven numerical defaults rather than image-grounded estimates. These findings reveal that accurate localization does not necessarily translate into reliable quantitative measurement, particularly for regional intensity statistics, highlighting persistent limitations in VLMs' quantitative ultrasound understanding. Data and code will be publicly released.",
+        "authors": [
+          "Yasamin Medghalchi",
+          "Ali Balapour",
+          "Mohammad Asadi",
+          "Moein Heidari",
+          "Faraz Hach",
+          "Ilker Hacihaliloglu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.04991v1",
+        "published": "2026-12-03T04:57:37+00:00",
+        "title": "SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding",
+        "updated": "2026-12-03T04:57:37+00:00",
+        "version_id": "2612.04991v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "lesion"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "ultrasound"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.04991v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.04991v1"
+      ]
+    },
+    "2612.05643": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Although referring image segmentation made recently remarkable progress on natural images, it is still far from being solved for specialized domains where reliable referring expressions are missing. A popular approach for overcoming this lack of textual data consists in leveraging Vision Language Models (VLMs) to generate synthetic training expressions. However, VLMs are known for generating imprecise referring expressions and finetuning referring segmentation models with these off-the-shelf expressions leads to insufficient segmentation accuracies. To address this issue without requiring expensive human written expressions, we propose ReferClearly. Our method adapts the VLM with reinforcement learning to obtain more precise referring expressions. As a reward signal, ReferClearly uses the segmentation accuracy of the to-be-trained segmentation model. We then utilize these enhanced training expressions to finetune the downstream referring segmentation model on new domains. In extensive experiments, we demonstrate the effectiveness of our method on various specialized image domains. We find that aligning the VLM leads to enhanced synthetic expressions and, hence, accuracy improvements in the referring segmentation model. In comparison to segmentation models pretrained on natural images only, ReferClearly improves segmentation accuracy by 20 percentage points on average. Compared against finetuning with off-the-shelf expressions, we observe an average increase of 11 percentage points.",
+        "authors": [
+          "Tristan Piater",
+          "Björn Barz",
+          "Alexander Freytag",
+          "Florian Sprick",
+          "Joachim Denzler"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.05643v1",
+        "published": "2026-12-03T13:07:03+00:00",
+        "title": "ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs",
+        "updated": "2026-12-03T13:07:03+00:00",
+        "version_id": "2612.05643v1"
+      },
+      "rule_hits": [
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring image segmentation"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring image segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.05643v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.05643v1"
+      ]
+    },
+    "2612.05647": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "paper": {
+        "abstract": "Agentic reasoning segmentation enables vision-language models (VLMs) to interact with segmentation tools through spatial prompts and iterative feedback. In such systems, segmentation failures can arise at multiple stages, including target localization, prompt generation, mask prediction, and candidate selection. However, existing approaches often optimize agent tool-use strategies or segmentation models in isolation, overlooking how changes in one component affect the other. The agent determines the prompts received by the tool, while the tool's outputs influence the agent's subsequent decisions. We propose Seg-RSI, a recursive Harness-Tool Co-Evolution framework that jointly improves an executable agent harness and a trainable segmentation tool while keeping the underlying VLM frozen. Specifically, Experience-Guided Harness Evolution diagnoses interaction failures from execution trajectories and revises the executable harness to improve the agent's tool-use behavior, while Agent-Conditioned Tool Evolution optimizes the segmentation tool using prompts generated by the evolved agent and ground-truth supervision. The updated system then generates new execution experience to guide the next round of evolution. Evolved on ReasonSeg, Seg-RSI achieves average gains of 4.77 percentage points in cIoU and 2.19 in gIoU across four reasoning segmentation benchmarks, improving both metrics on all four. Further evaluations show promising generalization to medical out-of-distribution benchmarks.",
+        "authors": [
+          "Xingyu Qian",
+          "Jiayang Xu",
+          "Yuelin Zhang",
+          "Songyou Li",
+          "Yufei Li",
+          "Jiacheng Cen",
+          "Dan Shen",
+          "Wenbing Huang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.05647v1",
+        "published": "2026-12-03T13:09:17+00:00",
+        "title": "Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation",
+        "updated": "2026-12-03T13:09:17+00:00",
+        "version_id": "2612.05647v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                }
+              ],
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.05647v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.05647v1"
       ]
     }
   },
@@ -32381,10 +33212,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-04",
+      "discovered_candidates": 45,
+      "discovered_papers": 45,
       "run_id": "20261204T142859Z-c59bced4",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-04T14:28:00+00:00",
+          "seen": 7187,
+          "start": "2026-11-20T14:28:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-04T14:28:59.235654+00:00",
       "window": {
         "end": "2026-12-04T14:28:59.235654+00:00",

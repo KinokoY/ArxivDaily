@@ -4,6 +4,15 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-04 | Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation | 待翻译 | [arXiv 2612.05647v1](https://arxiv.org/abs/2612.05647v1) |
+| 2026-12-04 | ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs | 待翻译 | [arXiv 2612.05643v1](https://arxiv.org/abs/2612.05643v1) |
+| 2026-12-04 | SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding | 待翻译 | [arXiv 2612.04991v1](https://arxiv.org/abs/2612.04991v1) |
+| 2026-12-04 | Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation | 待翻译 | [arXiv 2612.04970v1](https://arxiv.org/abs/2612.04970v1) |
+| 2026-12-04 | Objev: A Unified Object-Centric Decision Model | 待翻译 | [arXiv 2612.04416v1](https://arxiv.org/abs/2612.04416v1) |
+| 2026-12-04 | Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations | 待翻译 | [arXiv 2612.02971v1](https://arxiv.org/abs/2612.02971v1) |
+| 2026-12-04 | MARS: Segment Anything via Correspondence Matching | 待翻译 | [arXiv 2612.02457v1](https://arxiv.org/abs/2612.02457v1) |
+| 2026-12-04 | Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call | 待翻译 | [arXiv 2612.02382v1](https://arxiv.org/abs/2612.02382v1) |
+| 2026-12-04 | TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning | 待翻译 | [arXiv 2612.01269v1](https://arxiv.org/abs/2612.01269v1) |
 | 2026-12-03 | Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3 | 基于 SAM3 双层蒸馏的跨域少样本分割 | [arXiv 2612.03468v1](https://arxiv.org/abs/2612.03468v1) |
 | 2026-12-03 | FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | FFSeg: 面向遥感推理性分割的冻结与融合方法 | [arXiv 2612.03399v1](https://arxiv.org/abs/2612.03399v1) |
 | 2026-12-03 | Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation | 面向结构的事件表示用于无需事件掩码标注的实例分割 | [arXiv 2612.03261v1](https://arxiv.org/abs/2612.03261v1) |
