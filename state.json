@@ -29417,9 +29417,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We recast the task as correspondence matching and introduce MARS",
+          "Trained on MARSET, a new dataset of high-resolution renders with pixel-accurate masks, MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文提出基于对应匹配的提示分割架构和新数据集，属于通用可提示分割/SAM 变体；摘要未涉及医学影像、隐含请求或空间/位置推理到像素掩码的推理分割，也未将 DPO 或 RL 作为方法贡献。规则命中的 transferable_objective 未获摘要支持：没有传统分割损失或优化目标的理论依据，也没有目标函数向医学或推理分割迁移的实质证据，所谓 transfer 仅指模型跨域与 one-shot 迁移。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 15,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Promptable segmentation tells a model where the target is but not what it looks like, so even correct point prompts can leak into the background or leave holes. We recast the task as correspondence matching and introduce MARS: each positive point becomes a visual prompt pairing its position with the image feature sampled there, and a ViT matches these prompts against the whole image before a DPT head decodes the mask. Trained on MARSET, a new dataset of high-resolution renders with pixel-accurate masks, MARS outperforms SAM and HQ-SAM in most settings, keeps improving as prompts are added, and transfers to specialized domains and one-shot segmentation.",
         "authors": [
@@ -29479,6 +29498,7 @@
         "source": "matched",
         "version_id": "2612.02457v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -29520,12 +29540,7 @@
         "source": "matched",
         "version_id": "2612.02457v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-04T14:28:59.235654+00:00",
-        "run_id": "20261204T142859Z-c59bced4",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.02457v1"
       ]
