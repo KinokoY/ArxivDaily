@@ -29353,7 +29353,9 @@
       ]
     },
     "2612.02382": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
@@ -29370,6 +29372,39 @@
         "published": "2026-12-01T18:32:25+00:00",
         "title": "Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call",
         "updated": "2026-12-01T18:32:25+00:00",
+        "version_id": "2612.02382v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.02382v1"
       },
       "rule_hits": [
@@ -29409,6 +29444,11 @@
         "version_id": "2612.02382v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-04T14:28:59.235654+00:00",
+        "run_id": "20261204T142859Z-c59bced4",
+        "stage": "selection"
+      },
       "versions": [
         "2612.02382v1"
       ]
