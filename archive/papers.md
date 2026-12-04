@@ -8,7 +8,7 @@
 | 2026-12-04 | ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs | ReferClearly - 利用强化学习增强的VLM生成的表达实现专业领域指代分割 | [arXiv 2612.05643v1](https://arxiv.org/abs/2612.05643v1) |
 | 2026-12-04 | SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding | 待翻译 | [arXiv 2612.04991v1](https://arxiv.org/abs/2612.04991v1) |
 | 2026-12-04 | Adapting SAM2 for Video Amodal Segmentation with Self-Guided Temporal Propagation | 待翻译 | [arXiv 2612.04970v1](https://arxiv.org/abs/2612.04970v1) |
-| 2026-12-04 | Objev: A Unified Object-Centric Decision Model | 待翻译 | [arXiv 2612.04416v1](https://arxiv.org/abs/2612.04416v1) |
+| 2026-12-04 | Objev: A Unified Object-Centric Decision Model | Objev：统一的以对象为中心的决策模型 | [arXiv 2612.04416v1](https://arxiv.org/abs/2612.04416v1) |
 | 2026-12-04 | Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations | 从词到掩码：通过读取预训练多模态大语言模型表征实现像素级定位 | [arXiv 2612.02971v1](https://arxiv.org/abs/2612.02971v1) |
 | 2026-12-04 | MARS: Segment Anything via Correspondence Matching | 待翻译 | [arXiv 2612.02457v1](https://arxiv.org/abs/2612.02457v1) |
 | 2026-12-04 | Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call | 待翻译 | [arXiv 2612.02382v1](https://arxiv.org/abs/2612.02382v1) |
