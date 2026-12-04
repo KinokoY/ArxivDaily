@@ -30556,7 +30556,9 @@
       ]
     },
     "2612.05643": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
@@ -30576,6 +30578,138 @@
         "published": "2026-12-03T13:07:03+00:00",
         "title": "ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs",
         "updated": "2026-12-03T13:07:03+00:00",
+        "version_id": "2612.05643v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring image segmentation"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring image segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.05643v1"
       },
       "rule_hits": [
@@ -30715,6 +30849,11 @@
         "version_id": "2612.05643v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-04T14:28:59.235654+00:00",
+        "run_id": "20261204T142859Z-c59bced4",
+        "stage": "selection"
+      },
       "versions": [
         "2612.05643v1"
       ]
