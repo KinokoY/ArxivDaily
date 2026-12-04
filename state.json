@@ -30463,9 +30463,34 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We study whether a single candidate-selection model can make object-level decisions across image referring, reasoning segmentation, video track selection, and object association.",
+          "We present Objev, which takes an image or video, a question, and candidate masks, boxes, or tracks from an external generator, and outputs a probability for every candidate in one forward pass to select one, several, or no instances.",
+          "Each candidate enters a vision-language model as a hybrid instance, a token pooled from the model's own visual features followed by its box as text, and a Yes/No readout scores all candidates without generating an answer.",
+          "Because a RAS-style selector trained with the same backbone and data matches Objev-4B there, this lead stems mostly from backbone and data."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文提出统一的候选选择/对象级决策模型，将候选作为视觉语言模型中的混合实例并用Yes/No读数打分，覆盖图像指代、推理分割、视频轨迹选择和对象关联。其方法贡献是候选选择与统一决策，而非RL或DPO；推理分割的像素掩码依赖外部候选生成器，因此按规则保留为轻量相关。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 68,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未确认模型是否直接生成或细化像素掩码；摘要显示候选掩码、框或轨迹由外部生成器提供。",
+          "未确认其训练目标是否包含像素级推理或结构/拓扑约束。",
+          "未确认推理分割任务上的提升有多少来自统一决策方法本身，而非骨干与数据。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "We study whether a single candidate-selection model can make object-level decisions across image referring, reasoning segmentation, video track selection, and object association. We present Objev, which takes an image or video, a question, and candidate masks, boxes, or tracks from an external generator, and outputs a probability for every candidate in one forward pass to select one, several, or no instances. Each candidate enters a vision-language model as a hybrid instance, a token pooled from the model's own visual features followed by its box as text, and a Yes/No readout scores all candidates without generating an answer. One checkpoint per scale (0.8B, 4B, and 9B) is trained on all tasks. We also introduce Objev-Bench, groups of related image and video questions whose answers must stay fixed when options are reordered or added, and must change when the question, the referenced instance, or the target changes. Objev-4B achieves 64.6% exact-set accuracy on Objev-Bench test, against at most 18.2% for released decision models, and 77.8 gIoU on gRefCOCO val versus 68.9 for RAS-13B using the same candidates. Because a RAS-style selector trained with the same backbone and data matches Objev-4B there, this lead stems mostly from backbone and data. Under the same training recipe, hybrid instances outperform text boxes and object tokens by 3.0 and 1.8 points on Objev-Bench test, while generating the answer is more accurate but slower. Accuracy is bounded by candidate recall and by the question types seen in training.",
         "authors": [
@@ -30513,6 +30538,7 @@
         "source": "matched",
         "version_id": "2612.04416v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -30548,12 +30574,7 @@
         "source": "matched",
         "version_id": "2612.04416v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-04T14:28:59.235654+00:00",
-        "run_id": "20261204T142859Z-c59bced4",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.04416v1"
       ]
