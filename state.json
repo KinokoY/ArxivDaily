@@ -28471,6 +28471,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "We introduce TARS (Transferable Assembly of Reusable Subtasks), a reinforcement learning-based approach that enables Vision-Language Models (VLMs) to solve complex problems by dynamically assembling sequences of reusable, format-verifiable subtasks. To address the scarcity of supervisory signals for intermediate steps, which is the core challenge in compositional reasoning, TARS employs a composite reward function that couples final-answer accuracy with the structural adherence of intermediate subtask outputs. This design encourages the model to decompose complex problems into parsed, format-compliant segments, effectively turning reasoning into an automatically checkable process without requiring costly human-annotated traces or external semantic verifiers. We evaluate cross-task transfer performance across segmentation, counting, and spatial VQA benchmarks. Our results across multiple training seeds and two VLM backbones demonstrate that TARS achieves superior transfer proficiency compared to supervised fine-tuning and free-form reasoning RL. These findings suggest that learning to assemble typed, verifiable subtasks is an effective strategy for improving cross-task transfer in VLMs.",
@@ -28491,6 +28492,17 @@
         "updated": "2026-12-01T08:35:50+00:00",
         "version_id": "2612.01269v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_rl"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -28591,7 +28603,7 @@
         "source": "matched",
         "version_id": "2612.01269v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.01269v1"
       ]
