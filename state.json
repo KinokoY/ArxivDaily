@@ -29654,7 +29654,9 @@
       ]
     },
     "2612.02971": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
@@ -29675,6 +29677,44 @@
         "published": "2026-12-02T01:30:34+00:00",
         "title": "Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations",
         "updated": "2026-12-02T01:30:34+00:00",
+        "version_id": "2612.02971v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.02971v1"
       },
       "rule_hits": [
@@ -29719,6 +29759,11 @@
         "version_id": "2612.02971v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-04T14:28:59.235654+00:00",
+        "run_id": "20261204T142859Z-c59bced4",
+        "stage": "selection"
+      },
       "versions": [
         "2612.02971v1"
       ]
