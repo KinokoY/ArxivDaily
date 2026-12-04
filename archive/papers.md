@@ -12,7 +12,7 @@
 | 2026-12-04 | Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations | 从词到掩码：通过读取预训练多模态大语言模型表征实现像素级定位 | [arXiv 2612.02971v1](https://arxiv.org/abs/2612.02971v1) |
 | 2026-12-04 | MARS: Segment Anything via Correspondence Matching | 待翻译 | [arXiv 2612.02457v1](https://arxiv.org/abs/2612.02457v1) |
 | 2026-12-04 | Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call | 通过一次视觉-语言模型调用在2D中解决集合值3D视觉定位 | [arXiv 2612.02382v1](https://arxiv.org/abs/2612.02382v1) |
-| 2026-12-04 | TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning | 待翻译 | [arXiv 2612.01269v1](https://arxiv.org/abs/2612.01269v1) |
+| 2026-12-04 | TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning | TARS：通过强化学习实现可复用子任务的可迁移组装 | [arXiv 2612.01269v1](https://arxiv.org/abs/2612.01269v1) |
 | 2026-12-03 | Cross-Domain Few-Shot Segmentation via Dual-level Distillation on SAM3 | 基于 SAM3 双层蒸馏的跨域少样本分割 | [arXiv 2612.03468v1](https://arxiv.org/abs/2612.03468v1) |
 | 2026-12-03 | FFSeg: Freeze-and-Fuse for Remote Sensing Reasoning Segmentation | FFSeg: 面向遥感推理性分割的冻结与融合方法 | [arXiv 2612.03399v1](https://arxiv.org/abs/2612.03399v1) |
 | 2026-12-03 | Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation | 面向结构的事件表示用于无需事件掩码标注的实例分割 | [arXiv 2612.03261v1](https://arxiv.org/abs/2612.03261v1) |
