@@ -217,7 +217,7 @@
       "created_at": "2026-12-03T06:31:36.840310+00:00"
     },
     "20261204T142859Z-c59bced4-2526f09863b7": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-04T14:28:59.235654+00:00"
     }
   },
@@ -721,10 +721,12 @@
     "2026-12-04": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261204T142859Z-c59bced4-2526f09863b7"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -7434,6 +7436,8 @@
     "20261204T142859Z-c59bced4-2526f09863b7": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/04/20261204T142859Z-c59bced4-2526f09863b7.md",
+      "attempt_run": "20261204T142859Z-c59bced4",
+      "attempt_started": "2026-12-04T14:38:31.791754+00:00",
       "chain_root": "20261204T142859Z-c59bced4-2526f09863b7",
       "chain_roots": [
         "20261204T142859Z-c59bced4-2526f09863b7"
@@ -8070,6 +8074,7 @@
         }
       ],
       "notification_hash": "cb724c389a5334a2a7193d6ab59d1e010ee911881a64eadbdf269b0c4eaa320a",
+      "quota_day": "2026-12-04",
       "recovery_of": [],
       "rendered": {
         "2612.01269": "rendered_inline_translation",
@@ -8081,7 +8086,7 @@
       },
       "run_id": "20261204T142859Z-c59bced4",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -29544,6 +29549,7 @@
       ]
     },
     "2612.01269": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -29572,7 +29578,18 @@
           "未确认跨任务迁移增益是否主要来自格式可验证子任务而非 RL 优化本身。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261204T142859Z-c59bced4-2526f09863b7",
+      "events": [
+        {
+          "at": "2026-12-04T14:38:31.791754+00:00",
+          "digest_id": "20261204T142859Z-c59bced4-2526f09863b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
       "intended_tier": "translation",
@@ -29596,6 +29613,7 @@
         "updated": "2026-12-01T08:35:50+00:00",
         "version_id": "2612.01269v1"
       },
+      "pending_digest": "20261204T142859Z-c59bced4-2526f09863b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -30552,6 +30570,7 @@
       ]
     },
     "2612.02382": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -30579,7 +30598,18 @@
           "仅依据标题与摘要判断，未读正文确认方法细节与消融。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261204T142859Z-c59bced4-2526f09863b7",
+      "events": [
+        {
+          "at": "2026-12-04T14:38:31.791754+00:00",
+          "digest_id": "20261204T142859Z-c59bced4-2526f09863b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
       "intended_tier": "translation",
@@ -30599,6 +30629,7 @@
         "updated": "2026-12-01T18:32:25+00:00",
         "version_id": "2612.02382v1"
       },
+      "pending_digest": "20261204T142859Z-c59bced4-2526f09863b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -31007,6 +31038,7 @@
       ]
     },
     "2612.02971": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -31033,7 +31065,18 @@
           "No evidence of medical image evaluation or transfer to medical reasoning segmentation is provided."
         ]
       },
-      "events": [],
+      "delivery_chain": "20261204T142859Z-c59bced4-2526f09863b7",
+      "events": [
+        {
+          "at": "2026-12-04T14:38:31.791754+00:00",
+          "digest_id": "20261204T142859Z-c59bced4-2526f09863b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
       "intended_tier": "translation",
@@ -31057,6 +31100,7 @@
         "updated": "2026-12-02T01:30:34+00:00",
         "version_id": "2612.02971v1"
       },
+      "pending_digest": "20261204T142859Z-c59bced4-2526f09863b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -31773,6 +31817,7 @@
       ]
     },
     "2612.04416": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -31801,7 +31846,18 @@
           "未确认推理分割任务上的提升有多少来自统一决策方法本身，而非骨干与数据。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261204T142859Z-c59bced4-2526f09863b7",
+      "events": [
+        {
+          "at": "2026-12-04T14:38:31.791754+00:00",
+          "digest_id": "20261204T142859Z-c59bced4-2526f09863b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
       "intended_tier": "translation",
@@ -31821,6 +31877,7 @@
         "updated": "2026-12-01T18:59:08+00:00",
         "version_id": "2612.04416v1"
       },
+      "pending_digest": "20261204T142859Z-c59bced4-2526f09863b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -32255,6 +32312,7 @@
       ]
     },
     "2612.05643": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -32281,7 +32339,18 @@
           "Whether the reinforcement learning objective, reward design, and optimization stability are theoretically justified is not specified in the abstract."
         ]
       },
-      "events": [],
+      "delivery_chain": "20261204T142859Z-c59bced4-2526f09863b7",
+      "events": [
+        {
+          "at": "2026-12-04T14:38:31.791754+00:00",
+          "digest_id": "20261204T142859Z-c59bced4-2526f09863b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
       "intended_tier": "translation",
@@ -32304,6 +32373,7 @@
         "updated": "2026-12-03T13:07:03+00:00",
         "version_id": "2612.05643v1"
       },
+      "pending_digest": "20261204T142859Z-c59bced4-2526f09863b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -32598,6 +32668,7 @@
       ]
     },
     "2612.05647": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -32624,7 +32695,18 @@
           "Medical evaluation is only described as out-of-distribution generalization; no medical-specific reasoning segmentation contribution is confirmed."
         ]
       },
-      "events": [],
+      "delivery_chain": "20261204T142859Z-c59bced4-2526f09863b7",
+      "events": [
+        {
+          "at": "2026-12-04T14:38:31.791754+00:00",
+          "digest_id": "20261204T142859Z-c59bced4-2526f09863b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
       "intended_tier": "translation",
@@ -32650,6 +32732,7 @@
         "updated": "2026-12-03T13:09:17+00:00",
         "version_id": "2612.05647v1"
       },
+      "pending_digest": "20261204T142859Z-c59bced4-2526f09863b7",
       "presentation_modules": [
         "title",
         "title_translation",
