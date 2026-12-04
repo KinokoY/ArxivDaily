@@ -29878,6 +29878,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-04T14:28:59.235654+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Pixel-level grounding enables multimodal large language models (MLLMs) to translate visual understanding into precise interactions for AI assistants and embodied agents. However, existing methods rely on costly specialist segmenters or segmentation-specific adaptations, increasing computation and risking degradation of general vision-language capabilities. Our key insight is that pretrained multimodal representations already contain substantial segmentation-relevant information, and the main challenge is accessing it effectively. We introduce Words to Masks (W2M), a lightweight interface where native visual features retrieve target cues from contextualized text states via spatially adaptive cross-attention, without external segmenters, dedicated SEG embeddings, or attention modifications. Remarkably, training only the decoder with a frozen MLLM achieves 70\\% cIoU on referring segmentation, rising to 80\\% with full adaptation. Controlled experiments confirm that text-state guidance outperforms SEG-state conditioning, while decoding from native visual features better preserves general vision-language capabilities. Across tasks, W2M matches or surpasses specialist-assisted methods with 83\\% fewer added parameters and 87\\% lower inference latency than a representative SAM-based baseline, highlighting the potential of pretrained representation readout for accurate, efficient segmentation. All code and model weights will be released to public.",
@@ -29898,6 +29899,17 @@
         "updated": "2026-12-02T01:30:34+00:00",
         "version_id": "2612.02971v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -29978,7 +29990,7 @@
         "source": "matched",
         "version_id": "2612.02971v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.02971v1"
       ]
@@ -30761,6 +30773,17 @@
         "updated": "2026-12-03T04:40:37+00:00",
         "version_id": "2612.04970v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -30888,6 +30911,17 @@
         "updated": "2026-12-03T04:57:37+00:00",
         "version_id": "2612.04991v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
