@@ -9808,6 +9808,442 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/11"
+      },
+      "2026-12-04": {
+        "created_at": "2026-12-04T14:38:20.803881+00:00",
+        "papers": {
+          "2612.01269": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "VLM",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "VLM"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.01269v1"
+            },
+            "title": "TARS: Transferable Assembly of Reusable Subtasks via Reinforcement Learning",
+            "title_zh": "TARS：通过强化学习实现可复用子任务的可迁移组装",
+            "url": "https://arxiv.org/abs/2612.01269v1",
+            "vote": "pending"
+          },
+          "2612.02382": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "visual grounding"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.02382v1"
+            },
+            "title": "Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call",
+            "title_zh": "通过一次视觉-语言模型调用在2D中解决集合值3D视觉定位",
+            "url": "https://arxiv.org/abs/2612.02382v1",
+            "vote": "pending"
+          },
+          "2612.02971": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "SAM"
+                  ],
+                  "keywords": {
+                    "SAM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "SAM"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "referring segmentation"
+                      }
+                    ]
+                  },
+                  "route": "transferable_objective"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.02971v1"
+            },
+            "title": "Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations",
+            "title_zh": "从词到掩码：通过读取预训练多模态大语言模型表征实现像素级定位",
+            "url": "https://arxiv.org/abs/2612.02971v1",
+            "vote": "pending"
+          },
+          "2612.04416": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.04416v1"
+            },
+            "title": "Objev: A Unified Object-Centric Decision Model",
+            "title_zh": "Objev：统一的以对象为中心的决策模型",
+            "url": "https://arxiv.org/abs/2612.04416v1",
+            "vote": "pending"
+          },
+          "2612.05643": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "referring image segmentation"
+                      }
+                    ],
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "referring segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "VLM",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "referring segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "VLM"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "referring image segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "referring segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.05643v1"
+            },
+            "title": "ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs",
+            "title_zh": "ReferClearly - 利用强化学习增强的VLM生成的表达实现专业领域指代分割",
+            "url": "https://arxiv.org/abs/2612.05643v1",
+            "vote": "pending"
+          },
+          "2612.05647": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "medical"
+                      }
+                    ],
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "medical"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "VLM"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.05647v1"
+            },
+            "title": "Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation",
+            "title_zh": "Seg-RSI：用于推理分割的工具-智能体协同演化",
+            "url": "https://arxiv.org/abs/2612.05647v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
