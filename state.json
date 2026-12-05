@@ -221,7 +221,7 @@
       "created_at": "2026-12-04T14:28:59.235654+00:00"
     },
     "20261205T151939Z-91b35929-2abbdbebb0b0": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-05T15:19:39.505349+00:00"
     }
   },
@@ -738,7 +738,7 @@
       "normal_digests": [],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -8110,6 +8110,8 @@
     "20261205T151939Z-91b35929-2abbdbebb0b0": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/05/20261205T151939Z-91b35929-2abbdbebb0b0.md",
+      "attempt_run": "20261205T151939Z-91b35929",
+      "attempt_started": "2026-12-05T15:24:42.376102+00:00",
       "chain_root": "20261205T151939Z-91b35929-2abbdbebb0b0",
       "chain_roots": [
         "20261205T151939Z-91b35929-2abbdbebb0b0"
@@ -8122,11 +8124,12 @@
       "feedback_url": null,
       "items": [],
       "notification_hash": "d307d469bd70fcfc11d44dae4440082fb2d5925cf32e217ecc58b939a7eafb19",
+      "quota_day": "2026-12-05",
       "recovery_of": [],
       "rendered": {},
       "run_id": "20261205T151939Z-91b35929",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
