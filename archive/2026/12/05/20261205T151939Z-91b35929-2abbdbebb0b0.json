@@ -1,0 +1,18 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/05/20261205T151939Z-91b35929-2abbdbebb0b0.md",
+  "chain_roots": [
+    "20261205T151939Z-91b35929-2abbdbebb0b0"
+  ],
+  "content_hash": "2abbdbebb0b066703b5a7a6a1655cd00b5e292b7192931166c266eb56e3bad29",
+  "day": "2026-12-05",
+  "digest_id": "20261205T151939Z-91b35929-2abbdbebb0b0",
+  "empty": true,
+  "feedback_url": null,
+  "items": [],
+  "notification_hash": "d307d469bd70fcfc11d44dae4440082fb2d5925cf32e217ecc58b939a7eafb19",
+  "recovery_of": [],
+  "rendered": {},
+  "run_id": "20261205T151939Z-91b35929",
+  "schema_version": 1
+}
