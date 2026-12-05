@@ -4,6 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-05 | GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation | 待翻译 | [arXiv 2612.05237v1](https://arxiv.org/abs/2612.05237v1) |
 | 2026-12-04 | Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation | Seg-RSI：用于推理分割的工具-智能体协同演化 | [arXiv 2612.05647v1](https://arxiv.org/abs/2612.05647v1) |
 | 2026-12-04 | ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs | ReferClearly - 利用强化学习增强的VLM生成的表达实现专业领域指代分割 | [arXiv 2612.05643v1](https://arxiv.org/abs/2612.05643v1) |
 | 2026-12-04 | SonoMeasure: Beyond Visual Recognition Toward Quantitative Ultrasound Understanding | SonoMeasure：超越视觉识别，迈向定量超声理解 | [arXiv 2612.04991v1](https://arxiv.org/abs/2612.04991v1) |
