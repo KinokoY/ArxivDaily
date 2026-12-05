@@ -32482,11 +32482,8 @@
         "version_id": "2612.05237v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-05T15:19:39.505349+00:00",
-        "run_id": "20261205T151939Z-91b35929",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "GMPP：用于免训练跨域单样本医学图像分割的几何感知多原型提示",
       "versions": [
         "2612.05237v1"
       ]
