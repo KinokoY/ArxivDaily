@@ -35623,6 +35623,13 @@
         "start": "2026-11-21T15:19:39.505349+00:00",
         "uncovered": []
       }
+    },
+    {
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "coverage_complete": false,
+      "day": "2026-12-06",
+      "run_id": "20261206T152250Z-a41d4a44",
+      "started_at": "2026-12-06T15:22:50.920081+00:00"
     }
   ],
   "schema_version": 1,
