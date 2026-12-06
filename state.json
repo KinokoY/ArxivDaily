@@ -227,7 +227,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-05T15:19:39.505349+00:00"
+    "last_complete_end": "2026-12-06T15:22:50.920081+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -32390,6 +32390,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-05T15:19:39.505349+00:00",
+      "latest_version": "2612.05237v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Cross-domain one-shot medical image segmentation aims to delineate anatomical structures in unseen target domains using one annotated support example. Existing methods commonly require medical source-domain training, whereas training-free approaches must overcome the natural-to-medical gap of foundation models, which can impair support representations and prompt selection. We propose Geometry-Aware Multi-Prototype Prompting (GMPP), integrating frozen DINOv2 and Segment Anything Model (SAM). GMPP fuses intermediate DINOv2 layers for transferable structural features. Adaptive regional prototypes are constructed by clustering support foreground tokens in a graph-diffused space and averaging the original features within each cluster. The resulting query prior guides two independent SAM prompts: a top-1 point for localization and a support-area-guided box for extent estimation. The smallest-area multimask candidate is retained for each prompt, and inside--outside DINO contrast selects the final mask without additional learned modules. Experiments on three public benchmarks demonstrate state-of-the-art performance without training, fine-tuning, or target-specific parameter selection. The source code is available at https://github.com/Mentholatum/GMPP",
@@ -35625,10 +35626,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-06",
+      "discovered_candidates": 32,
+      "discovered_papers": 32,
       "run_id": "20261206T152250Z-a41d4a44",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-06T15:22:00+00:00",
+          "seen": 6570,
+          "start": "2026-11-22T15:22:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-06T15:22:50.920081+00:00",
       "window": {
         "end": "2026-12-06T15:22:50.920081+00:00",
