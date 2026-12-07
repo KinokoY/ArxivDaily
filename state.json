@@ -33702,6 +33702,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Learning polyp segmentation from recording-level labels involves temporal ambiguity regarding lesion presence and spatial ambiguity regarding lesion location and extent. We propose VLPolypSeg, a weakly supervised framework that learns spatiotemporal lesion evidence from frozen MedSAM2 features through top-$k$ multiple-instance learning. Class-agnostic object proposals and polyp-free recordings provide auxiliary spatial supervision, while proposal-derived teacher masks guide mask decoder adaptation. During inference, evidence-guided seed selection, bidirectional temporal propagation, and evidence gating generate segmentation masks. Task-specific spatial annotations are excluded from parameter optimization but are used for checkpoint selection and evaluation, with some design choices informed by evaluation results. VLPolypSeg achieves Dice scores of 78.76\\% on the combined SUN-SEG validation and test sets, 68.68\\% on the test partition alone, and 83.03\\% on CVC-ClinicDB. Ablation studies examine component contributions and the trade-off introduced by evidence gating. These results support the feasibility of video polyp segmentation using recording-level supervision during training.",
@@ -33728,6 +33729,17 @@
         "updated": "2026-12-04T09:54:47+00:00",
         "version_id": "2612.07183v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -33798,7 +33810,7 @@
         "source": "matched",
         "version_id": "2612.07183v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.07183v1"
       ]
