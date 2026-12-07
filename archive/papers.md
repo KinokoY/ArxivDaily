@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-08 | Agent One Technical Report | Agent One 技术报告 | [arXiv 2612.07771v1](https://arxiv.org/abs/2612.07771v1) |
-| 2026-12-08 | VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos | 待翻译 | [arXiv 2612.07183v1](https://arxiv.org/abs/2612.07183v1) |
+| 2026-12-08 | VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos | VLPolypSeg：结肠镜视频中的视频级弱监督息肉分割 | [arXiv 2612.07183v1](https://arxiv.org/abs/2612.07183v1) |
 | 2026-12-08 | Prompts When You Need Them: Failure-Aware Prompting for Automatic Video Segmentation in the Wild | 待翻译 | [arXiv 2612.06839v1](https://arxiv.org/abs/2612.06839v1) |
 | 2026-12-08 | FAR-1: a robotics-native omni-model | 待翻译 | [arXiv 2612.06623v1](https://arxiv.org/abs/2612.06623v1) |
 | 2026-12-08 | Concept Bottleneck Multimodal LLM | 待翻译 | [arXiv 2612.06589v1](https://arxiv.org/abs/2612.06589v1) |
