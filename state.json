@@ -33534,7 +33534,9 @@
       ]
     },
     "2612.07771": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
@@ -33555,6 +33557,95 @@
         "published": "2026-12-04T16:37:01+00:00",
         "title": "Agent One Technical Report",
         "updated": "2026-12-04T16:37:01+00:00",
+        "version_id": "2612.07771v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiologist"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "lesion"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MRI"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "X-ray"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "mammography"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "volumetric"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.07771v1"
       },
       "rule_hits": [
@@ -33650,6 +33741,11 @@
         "version_id": "2612.07771v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-07T18:43:43.362353+00:00",
+        "run_id": "20261207T184343Z-046932a7",
+        "stage": "selection"
+      },
       "versions": [
         "2612.07771v1"
       ]
