@@ -33242,9 +33242,35 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We present CBMLLM, a concept bottleneck architecture for grounded captioning that ties the two together.",
+          "The model learns a concept token for each object it finds in the image and uses every token twice: a spatial decoder turns it into a box and a mask, and the caption for that object is written from the same token.",
+          "We evaluate CBMLLM on four tasks across six benchmarks, covering grounded conversation generation, multi-referring expression segmentation, region captioning and visual question answering, and it improves over prior grounded MLLMs on all of them",
+          "on grounded conversation generation it raises mask recall by 16.6 points over GLaMM at comparable caption quality."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文提出 CBMLLM，用概念瓶颈把对象级概念 token 同时用于空间解码（框/掩码）和区域描述生成，属于通用图像中带掩码定位的 grounded captioning/参考分割工作；摘要显示其在多个 grounded MLLM 任务上优于先前方法，并报告 mask recall 提升。但方法贡献不是 RL 或 DPO，也没有传统分割优化目标的理论或迁移证据；按规则，通用推理分割/定位工作若无 RL/DPO 贡献，仅保留为轻量清单。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 62,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未证明该概念瓶颈机制可推广到复杂空间/位置推理或医学推理分割。",
+          "未提供 RL 方法贡献证据。",
+          "未提供 DPO 方法贡献证据。",
+          "未提供优化目标的理论或迁移证据。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Multimodal LLMs can now ground their captions: every object they mention arrives with a segmentation mask showing where the model looked. What the model recognised stays hidden. The mask answers where and the words answer what, and nothing in these architectures requires the two to come from the same place. Concept Bottleneck Models make a prediction readable by routing it through inspectable concepts, but they have been confined to classification over a vocabulary fixed before training. We present CBMLLM, a concept bottleneck architecture for grounded captioning that ties the two together. The model learns a concept token for each object it finds in the image and uses every token twice: a spatial decoder turns it into a box and a mask, and the caption for that object is written from the same token. What locates an object is therefore what describes it, and each described object can be inspected, and intervened on, through the concept behind it. We evaluate CBMLLM on four tasks across six benchmarks, covering grounded conversation generation, multi-referring expression segmentation, region captioning and visual question answering, and it improves over prior grounded MLLMs on all of them; on grounded conversation generation it raises mask recall by 16.6 points over GLaMM at comparable caption quality. We further introduce VL-Assoc, an annotation-free metric using an MLLM judge to test whether a model's own links between the objects it segments and the words it writes hold up under independent inspection.",
         "authors": [
@@ -33300,6 +33326,7 @@
         "source": "matched",
         "version_id": "2612.06589v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -33341,12 +33368,7 @@
         "source": "matched",
         "version_id": "2612.06589v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-07T18:43:43.362353+00:00",
-        "run_id": "20261207T184343Z-046932a7",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.06589v1"
       ]
