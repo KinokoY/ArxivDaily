@@ -33239,7 +33239,9 @@
       ]
     },
     "2612.06589": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
@@ -33258,6 +33260,44 @@
         "published": "2026-12-03T22:18:40+00:00",
         "title": "Concept Bottleneck Multimodal LLM",
         "updated": "2026-12-03T22:18:40+00:00",
+        "version_id": "2612.06589v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring expression segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation mask"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.06589v1"
       },
       "rule_hits": [
@@ -33302,6 +33342,11 @@
         "version_id": "2612.06589v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-07T18:43:43.362353+00:00",
+        "run_id": "20261207T184343Z-046932a7",
+        "stage": "selection"
+      },
       "versions": [
         "2612.06589v1"
       ]
