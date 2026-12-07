@@ -33583,7 +33583,8 @@
     },
     "2612.06839": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "title_translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -33719,6 +33720,11 @@
         "version_id": "2612.06839v1"
       },
       "stage": "rejected",
+      "stage_started": {
+        "at": "2026-12-07T18:43:43.362353+00:00",
+        "run_id": "20261207T184343Z-046932a7",
+        "stage": "title_translation"
+      },
       "versions": [
         "2612.06839v1"
       ]
