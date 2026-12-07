@@ -8,7 +8,7 @@
 | 2026-12-08 | VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos | VLPolypSeg：结肠镜视频中的视频级弱监督息肉分割 | [arXiv 2612.07183v1](https://arxiv.org/abs/2612.07183v1) |
 | 2026-12-08 | Prompts When You Need Them: Failure-Aware Prompting for Automatic Video Segmentation in the Wild | 待翻译 | [arXiv 2612.06839v1](https://arxiv.org/abs/2612.06839v1) |
 | 2026-12-08 | FAR-1: a robotics-native omni-model | 待翻译 | [arXiv 2612.06623v1](https://arxiv.org/abs/2612.06623v1) |
-| 2026-12-08 | Concept Bottleneck Multimodal LLM | 待翻译 | [arXiv 2612.06589v1](https://arxiv.org/abs/2612.06589v1) |
+| 2026-12-08 | Concept Bottleneck Multimodal LLM | 概念瓶颈多模态大语言模型 | [arXiv 2612.06589v1](https://arxiv.org/abs/2612.06589v1) |
 | 2026-12-05 | GMPP: Geometry-Aware Multi-Prototype Prompting for Training-Free Cross-Domain One-Shot Medical Image Segmentation | GMPP：用于免训练跨域单样本医学图像分割的几何感知多原型提示 | [arXiv 2612.05237v1](https://arxiv.org/abs/2612.05237v1) |
 | 2026-12-04 | Seg-RSI: Harness-Tool Co-Evolution for Reasoning Segmentation | Seg-RSI：用于推理分割的工具-智能体协同演化 | [arXiv 2612.05647v1](https://arxiv.org/abs/2612.05647v1) |
 | 2026-12-04 | ReferClearly - Enabling Referring Segmentation on Specialized Domains with Expressions from Reinforcement Learning Enhanced VLMs | ReferClearly - 利用强化学习增强的VLM生成的表达实现专业领域指代分割 | [arXiv 2612.05643v1](https://arxiv.org/abs/2612.05643v1) |
