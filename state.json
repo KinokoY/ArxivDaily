@@ -33270,6 +33270,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Multimodal LLMs can now ground their captions: every object they mention arrives with a segmentation mask showing where the model looked. What the model recognised stays hidden. The mask answers where and the words answer what, and nothing in these architectures requires the two to come from the same place. Concept Bottleneck Models make a prediction readable by routing it through inspectable concepts, but they have been confined to classification over a vocabulary fixed before training. We present CBMLLM, a concept bottleneck architecture for grounded captioning that ties the two together. The model learns a concept token for each object it finds in the image and uses every token twice: a spatial decoder turns it into a box and a mask, and the caption for that object is written from the same token. What locates an object is therefore what describes it, and each described object can be inspected, and intervened on, through the concept behind it. We evaluate CBMLLM on four tasks across six benchmarks, covering grounded conversation generation, multi-referring expression segmentation, region captioning and visual question answering, and it improves over prior grounded MLLMs on all of them; on grounded conversation generation it raises mask recall by 16.6 points over GLaMM at comparable caption quality. We further introduce VL-Assoc, an annotation-free metric using an MLLM judge to test whether a model's own links between the objects it segments and the words it writes hold up under independent inspection.",
@@ -33288,6 +33289,17 @@
         "updated": "2026-12-03T22:18:40+00:00",
         "version_id": "2612.06589v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -33368,7 +33380,7 @@
         "source": "matched",
         "version_id": "2612.06589v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.06589v1"
       ]
@@ -33417,6 +33429,18 @@
         "updated": "2026-12-03T23:14:20+00:00",
         "version_id": "2612.06623v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective",
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -33585,6 +33609,17 @@
         "updated": "2026-12-04T04:16:19+00:00",
         "version_id": "2612.06839v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
