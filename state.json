@@ -227,6 +227,10 @@
     "20261206T152250Z-a41d4a44-d6c315f8cf15": {
       "attempts": 1,
       "created_at": "2026-12-06T15:22:50.920081+00:00"
+    },
+    "20261207T184343Z-046932a7-3b2950a5c7c2": {
+      "attempts": 0,
+      "created_at": "2026-12-07T18:43:43.362353+00:00"
     }
   },
   "collection": {
@@ -8188,6 +8192,313 @@
       "run_id": "20261206T152250Z-a41d4a44",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261207T184343Z-046932a7-3b2950a5c7c2": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/08/20261207T184343Z-046932a7-3b2950a5c7c2.md",
+      "chain_root": "20261207T184343Z-046932a7-3b2950a5c7c2",
+      "chain_roots": [
+        "20261207T184343Z-046932a7-3b2950a5c7c2"
+      ],
+      "content_hash": "3b2950a5c7c2e7222b10051f0e6746c0245187ecbb574aa0a67149c4acc8def1",
+      "created_at": "2026-12-07T18:43:43.362353+00:00",
+      "day": "2026-12-08",
+      "digest_id": "20261207T184343Z-046932a7-3b2950a5c7c2",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/13",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Agent One is an AI-native imaging platform that integrates a picture archiving and communication system (PACS), a radiology information system (RIS), and a DICOM viewer with embedded artificial intelligence (AI) tools. This technical report describes its three AI modules: Agent Mammo for digital screening mammography, Agent X-Ray for chest radiography, and Agent Neuro for volumetric brain MRI. Each module separates image analysis from report drafting. Deep learning models first detect, localize, segment, or quantify findings, and a second stage then drafts a structured report for the radiologist. In Agent X-Ray and Agent Neuro, this report is built from fixed templates by deterministic rules. In Agent Mammo, a vision-language model describes the study and deterministic safety rules decide whether that description is used: a report is drafted only for studies classified as negative or benign, and every other study receives a fixed report that defers interpretation to the radiologist. We evaluated the malignancy and breast density outputs of Agent Mammo on five cohorts that differ in geography, acquisition equipment, disease prevalence, and reference standard; Agent X-Ray in a multi-reader observer study of COVID-19 pneumonia and against three radiologists on 200 CheXpert studies; and Agent Neuro in studies of volumetric concordance, scanner robustness, lesion segmentation, atrophy prevalence, and clinical decision impact. Agent One is an assistive tool: every AI output and draft report must be reviewed, edited, and signed by a qualified physician. We describe the operating boundaries and limitations of each module.",
+            "authors": [
+              "Trinidad Monreal",
+              "Paula Riba",
+              "Hernán Chaves",
+              "Diego Fernández Slezak",
+              "Mauricio F. Farez"
+            ],
+            "categories": [
+              "cs.AI",
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07771v1",
+            "published": "2026-12-04T16:37:01+00:00",
+            "title": "Agent One Technical Report",
+            "updated": "2026-12-04T16:37:01+00:00",
+            "version_id": "2612.07771v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "clinical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "radiology"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "radiologist"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "lesion"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "MRI"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "X-ray"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "mammography"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "volumetric"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "vision-language model"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "vision language model"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.07771v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "Agent One 是一个 AI 原生影像平台，集成了图像存档与通信系统（PACS）、放射信息系统（RIS）以及内嵌人工智能（AI）工具的 DICOM 查看器。本技术报告描述其三个 AI 模块：用于数字筛查乳腺摄影的 Agent Mammo、用于胸部 X 线摄影的 Agent X-Ray，以及用于脑部容积 MRI 的 Agent Neuro。每个模块将图像分析与报告起草分离。深度学习模型首先检测、定位、分割或量化发现，随后第二阶段为放射科医生起草结构化报告。在 Agent X-Ray 和 Agent Neuro 中，该报告由固定模板通过确定性规则构建。在 Agent Mammo 中，视觉-语言模型描述检查，确定性安全规则决定是否使用该描述：仅对分类为阴性或良性的检查起草报告，其他所有检查均获得固定报告，将解读交由放射科医生处理。我们在五个在地域、采集设备、疾病患病率和参考标准方面不同的队列上评估了 Agent Mammo 的恶性和乳腺密度输出；在一项针对 COVID-19 肺炎的多读者观察者研究中评估了 Agent X-Ray，并在 200 项 CheXpert 检查上与三位放射科医生进行了对比；在关于体积一致性、扫描仪鲁棒性、病灶分割、萎缩患病率和临床决策影响的研究中评估了 Agent Neuro。Agent One 是一种辅助工具：每项 AI 输出和草稿报告都必须由合格医生审查、编辑并签署。我们描述了每个模块的操作边界和局限性。",
+            "title_zh": "Agent One 技术报告"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Learning polyp segmentation from recording-level labels involves temporal ambiguity regarding lesion presence and spatial ambiguity regarding lesion location and extent. We propose VLPolypSeg, a weakly supervised framework that learns spatiotemporal lesion evidence from frozen MedSAM2 features through top-$k$ multiple-instance learning. Class-agnostic object proposals and polyp-free recordings provide auxiliary spatial supervision, while proposal-derived teacher masks guide mask decoder adaptation. During inference, evidence-guided seed selection, bidirectional temporal propagation, and evidence gating generate segmentation masks. Task-specific spatial annotations are excluded from parameter optimization but are used for checkpoint selection and evaluation, with some design choices informed by evaluation results. VLPolypSeg achieves Dice scores of 78.76\\% on the combined SUN-SEG validation and test sets, 68.68\\% on the test partition alone, and 83.03\\% on CVC-ClinicDB. Ablation studies examine component contributions and the trade-off introduced by evidence gating. These results support the feasibility of video polyp segmentation using recording-level supervision during training.",
+            "authors": [
+              "Minjae Jo",
+              "Giseong Hwang",
+              "Yeonghyeon Park",
+              "Kyeonghun Kim",
+              "Donghoon Han",
+              "Seoyeon Han",
+              "Haneul Kim",
+              "Sumin Jang",
+              "Pa Hong",
+              "Ken Ying-Kai Liao",
+              "Hyuk-Jae Lee",
+              "Nam-Joon Kim"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.07183v1",
+            "published": "2026-12-04T09:54:47+00:00",
+            "title": "VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos",
+            "updated": "2026-12-04T09:54:47+00:00",
+            "version_id": "2612.07183v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "transferable_objective"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "MedSAM2"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.07183v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "从记录级标签学习息肉分割涉及病灶存在性的时间模糊性以及病灶位置和范围的空间模糊性。我们提出VLPolypSeg，一个弱监督框架，通过top-$k$多示例学习从冻结的MedSAM2特征中学习时空病灶证据。类别无关的目标提议和无息肉记录提供辅助空间监督，而提议衍生的教师掩码引导掩码解码器适配。在推理过程中，证据引导的种子选择、双向时间传播和证据门控生成分割掩码。任务特定的空间标注被排除在参数优化之外，但用于检查点选择和评估，部分设计选择依据评估结果确定。VLPolypSeg在合并的SUN-SEG验证集和测试集上达到78.76\\%的Dice分数，在仅测试分区上达到68.68\\%，在CVC-ClinicDB上达到83.03\\%。消融研究考察了各组成部分的贡献以及证据门控带来的权衡。这些结果支持在训练期间使用记录级监督进行视频息肉分割的可行性。",
+            "title_zh": "VLPolypSeg：结肠镜视频中的视频级弱监督息肉分割"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Multimodal LLMs can now ground their captions: every object they mention arrives with a segmentation mask showing where the model looked. What the model recognised stays hidden. The mask answers where and the words answer what, and nothing in these architectures requires the two to come from the same place. Concept Bottleneck Models make a prediction readable by routing it through inspectable concepts, but they have been confined to classification over a vocabulary fixed before training. We present CBMLLM, a concept bottleneck architecture for grounded captioning that ties the two together. The model learns a concept token for each object it finds in the image and uses every token twice: a spatial decoder turns it into a box and a mask, and the caption for that object is written from the same token. What locates an object is therefore what describes it, and each described object can be inspected, and intervened on, through the concept behind it. We evaluate CBMLLM on four tasks across six benchmarks, covering grounded conversation generation, multi-referring expression segmentation, region captioning and visual question answering, and it improves over prior grounded MLLMs on all of them; on grounded conversation generation it raises mask recall by 16.6 points over GLaMM at comparable caption quality. We further introduce VL-Assoc, an annotation-free metric using an MLLM judge to test whether a model's own links between the objects it segments and the words it writes hold up under independent inspection.",
+            "authors": [
+              "Balaji Darur",
+              "Kabir Jamadar",
+              "Sanjoy Chowdhury",
+              "Ponnurangam Kumaraguru"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.06589v1",
+            "published": "2026-12-03T22:18:40+00:00",
+            "title": "Concept Bottleneck Multimodal LLM",
+            "updated": "2026-12-03T22:18:40+00:00",
+            "version_id": "2612.06589v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "referring expression segmentation"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation mask"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.06589v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "多模态大语言模型现在能够为其描述提供依据：它们提到的每个对象都附带一个分割掩码，显示模型关注的位置。模型识别出的内容仍然隐藏。掩码回答“在哪里”，文字回答“是什么”，而这些架构中没有任何机制要求二者来自同一位置。概念瓶颈模型通过可检查的概念来路由预测，使预测具有可读性，但它们一直局限于在训练前固定的词汇表上进行分类。我们提出 CBMLLM，一种用于有依据描述的概念瓶颈架构，将二者联系起来。模型为图像中发现的每个对象学习一个概念 token，并两次使用每个 token：空间解码器将其转换为框和掩码，而该对象的描述由同一 token 生成。因此，定位对象的就是描述对象的内容，每个被描述的对象都可以通过其背后的概念进行检查和干预。我们在六个基准上对 CBMLLM 进行四项任务的评估，涵盖有依据对话生成、多指代表达分割、区域描述和视觉问答，它在所有这些任务上都优于先前的有依据 MLLM；在有依据对话生成上，在描述质量相当的情况下，它将掩码召回率比 GLaMM 提高了 16.6 个百分点。我们进一步引入 VL-Assoc，一种无需标注的指标，使用 MLLM 评判器来测试模型自身在其分割的对象与其写出的词语之间建立的联系能否经得起独立检查。",
+            "title_zh": "概念瓶颈多模态大语言模型"
+          }
+        }
+      ],
+      "notification_hash": "43caea1358c25ec790e7ff2c89c9980363eb1f057b4d25e56b816c04f165ace2",
+      "recovery_of": [],
+      "rendered": {
+        "2612.06589": "rendered_inline_translation",
+        "2612.07183": "rendered_inline_translation",
+        "2612.07771": "rendered_inline_translation"
+      },
+      "run_id": "20261207T184343Z-046932a7",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
