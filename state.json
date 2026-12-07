@@ -34108,11 +34108,13 @@
         "version_id": "2612.07771v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-07T18:43:43.362353+00:00",
-        "run_id": "20261207T184343Z-046932a7",
-        "stage": "translation"
+      "title_zh": "Agent One 技术报告",
+      "translation": {
+        "abstract_zh": "Agent One 是一个 AI 原生影像平台，集成了图像存档与通信系统（PACS）、放射信息系统（RIS）以及内嵌人工智能（AI）工具的 DICOM 查看器。本技术报告描述其三个 AI 模块：用于数字筛查乳腺摄影的 Agent Mammo、用于胸部 X 线摄影的 Agent X-Ray，以及用于脑部容积 MRI 的 Agent Neuro。每个模块将图像分析与报告起草分离。深度学习模型首先检测、定位、分割或量化发现，随后第二阶段为放射科医生起草结构化报告。在 Agent X-Ray 和 Agent Neuro 中，该报告由固定模板通过确定性规则构建。在 Agent Mammo 中，视觉-语言模型描述检查，确定性安全规则决定是否使用该描述：仅对分类为阴性或良性的检查起草报告，其他所有检查均获得固定报告，将解读交由放射科医生处理。我们在五个在地域、采集设备、疾病患病率和参考标准方面不同的队列上评估了 Agent Mammo 的恶性和乳腺密度输出；在一项针对 COVID-19 肺炎的多读者观察者研究中评估了 Agent X-Ray，并在 200 项 CheXpert 检查上与三位放射科医生进行了对比；在关于体积一致性、扫描仪鲁棒性、病灶分割、萎缩患病率和临床决策影响的研究中评估了 Agent Neuro。Agent One 是一种辅助工具：每项 AI 输出和草稿报告都必须由合格医生审查、编辑并签署。我们描述了每个模块的操作边界和局限性。",
+        "title_zh": "Agent One 技术报告"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2612.07771v1"
       ]
