@@ -35378,9 +35378,34 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we propose SAM2Seq, a training-free object-aware multi-path reasoning framework.",
+          "Object-aware Multi-path Construction preserves separate SAM2 memory paths for distinct object hypotheses instead of prematurely committing to one prediction.",
+          "Multimodal Large Language Model (MLLM)-guided Path Selection then resolves the resulting path-level ambiguity by comparing representative frames and identifying the hypothesis most consistent with the support-specified anatomy.",
+          "Finally, Distractor-aware Bidirectional Path Reconstruction propagates from reliable anchors while rejecting proposals aligned with competing paths, producing coherent sequence masks."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文任务为少样本医学图像分割，但方法核心并非传统损失优化，而是通过保留多个SAM2记忆路径形成对象假设，并利用MLLM比较代表性帧进行路径选择，再以干扰物感知的双向重建生成序列掩码。这属于医学分割中显式保留并推理候选解剖假设以消解歧义的机制，与医学影像推理分割相关；摘要未显示RL或DPO是方法贡献，rule_hits中的transferable_objective缺乏对应目标函数或迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 76,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未明确MLLM路径选择是否涉及空间/位置推理，还是主要做候选假设分类",
+          "摘要未给出多路径构建与双向重建的具体算法细节和消融",
+          "未确认该方法与指令式或隐含请求式推理分割的直接关系"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Few-shot medical image segmentation (FSMIS) aims to segment target structures using limited annotated support examples. In training-free 1-way 1-shot sequence segmentation, however, a single support image must guide an entire query volume despite cross-subject variation and similar anatomical structures. Although SAM2's memory mechanism naturally fits sequential segmentation by exploiting inter-slice continuity, under such an ambiguous situation, its greedy single-path propagation can be misled by anatomically distinct yet visually similar structures, resulting in distractor-dominated suppression and confused target representation. To address these limitations, we propose SAM2Seq, a training-free object-aware multi-path reasoning framework. Object-aware Multi-path Construction preserves separate SAM2 memory paths for distinct object hypotheses instead of prematurely committing to one prediction. Multimodal Large Language Model (MLLM)-guided Path Selection then resolves the resulting path-level ambiguity by comparing representative frames and identifying the hypothesis most consistent with the support-specified anatomy. Finally, Distractor-aware Bidirectional Path Reconstruction propagates from reliable anchors while rejecting proposals aligned with competing paths, producing coherent sequence masks. Experiments on eleven tasks across abdominal MRI, abdominal CT, and cardiac MRI datasets achieve an overall mean Dice of 83.74\\%. SAM2Seq outperforms the strongest training-based and training-free baselines by 5.21 and 12.46 percentage points, respectively, demonstrating robust training-free segmentation across anatomical structures and imaging modalities.",
         "authors": [
@@ -35502,6 +35527,7 @@
         "source": "matched",
         "version_id": "2612.10572v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning",
         "transferable_objective"
@@ -35611,12 +35637,7 @@
         "source": "matched",
         "version_id": "2612.10572v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-08T17:50:11.624190+00:00",
-        "run_id": "20261208T175011Z-096a0738",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.10572v1"
       ]
