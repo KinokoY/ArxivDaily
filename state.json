@@ -40974,11 +40974,20 @@
     },
     {
       "collection_errors": [],
+      "completed_at": "2026-12-08T18:00:24.105139+00:00",
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "coverage_complete": true,
       "day": "2026-12-09",
+      "delivery_day": "2026-12-09",
+      "delivery_kind": "digest",
+      "delivery_status": "confirmed",
+      "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
       "discovered_candidates": 44,
       "discovered_papers": 44,
+      "errors": [],
+      "full": 0,
+      "light": 0,
+      "recovery": 0,
       "run_id": "20261208T175011Z-096a0738",
       "shards": [
         {
@@ -40994,7 +41003,9 @@
           "status": "complete"
         }
       ],
+      "silent": false,
       "started_at": "2026-12-08T17:50:11.624190+00:00",
+      "translation": 7,
       "window": {
         "end": "2026-12-08T17:50:11.624190+00:00",
         "initial_floor": "2026-09-30T09:52:55.126385+00:00",
