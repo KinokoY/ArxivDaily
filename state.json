@@ -34984,9 +34984,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "The paper introduces SAMCAD for text-guided instance segmentation of architectural CAD drawings across raster and vector modalities.",
+          "A multi-source training scheme is developed to adapt SAM 3 to engineering symbols using low-rank updates and text prompts from heterogeneous datasets.",
+          "An application with an LLM agent illustrates SAMCAD's support in drawing question answering and editing."
+        ],
+        "dpo_is_method": false,
+        "reason": "The core contribution is adapting SAM 3 to architectural CAD symbols with low-rank updates and transferring recognition to vector primitives. It is domain-specific CAD text-guided instance segmentation, not medical reasoning segmentation, general reasoning segmentation with RL/DPO, or a theoretically grounded segmentation/SAM optimization objective. The transferable_objective rule hit is lexical: the abstract describes a vector recognition transfer method, not a transferable loss/optimization objective with theory evidence.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "CAD drawing interpretation supports design automation and robotic construction. Dataset-specific categories limit existing models' recognition coverage and flexibility across engineering tasks. Text prompts support multi-source learning and task-specific queries from users or large language models (LLMs). Engineering tasks call for image-level recognition for visual review and vector-level outputs that preserve geometry for computation and drawing modification. The paper introduces SAMCAD for text-guided instance segmentation of architectural CAD drawings across raster and vector modalities. A multi-source training scheme is developed to adapt SAM 3 to engineering symbols using low-rank updates and text prompts from heterogeneous datasets. A vector recognition transfer method is designed for primitive grouping through feature alignment and instance queries shared with the image-level decoder. Across five open source datasets, SAMCAD outperforms Mask2Former in raster panoptic quality, with gains of up to 15.4%, and retains comparable recognition after vector transfer. An application with an LLM agent illustrates SAMCAD's support in drawing question answering and editing.",
         "authors": [
@@ -35045,6 +35065,7 @@
         "source": "matched",
         "version_id": "2612.09474v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -35086,12 +35107,7 @@
         "source": "matched",
         "version_id": "2612.09474v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-08T17:50:11.624190+00:00",
-        "run_id": "20261208T175011Z-096a0738",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.09474v1"
       ]
