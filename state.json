@@ -8538,9 +8538,16 @@
       "content_hash": "280d3a447da5a5986cd48cf77f93d170ff55227c0868b651367767fffd5f7bac",
       "created_at": "2026-12-08T17:50:11.624190+00:00",
       "day": "2026-12-09",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "74042385",
+        "status": "confirmed"
+      },
       "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/14",
+      "finished_at": "2026-12-08T18:00:21.392825+00:00",
       "items": [
         {
           "modules": [
@@ -9364,7 +9371,7 @@
       },
       "run_id": "20261208T175011Z-096a0738",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -36751,7 +36758,6 @@
       ]
     },
     "2612.09594": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -36788,7 +36794,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -36815,7 +36821,6 @@
         "updated": "2026-12-06T10:25:37+00:00",
         "version_id": "2612.09594v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -36927,7 +36932,7 @@
         "source": "matched",
         "version_id": "2612.09594v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MedSegHarness：一个利用切片和相位上下文进行直接与交互式心脏分割的测试框架",
       "translation": {
         "abstract_zh": "心脏分割为指定的图像平面分配掩码，尽管有用的解剖学证据可能位于相邻切片或另一个心脏相位中。MedSegHarness（MSH）控制冻结的视觉-语言模型在指定的图像视图预算下如何获取这些证据，同时保持预测目标固定。该模型要么直接绘制轮廓，要么提示共享的冻结掩码解码器并审查其预测。我们比较了预设上下文、预先承诺的选择、顺序检查和索引重放。在50名ACDC和136名M&Ms测试患者中，固定的中心缩放和对侧相位视图改善了所有三个评估模型的直接分割。对于OpenAI GPT-6.1 Sol，Dice在ACDC上从0.690提高到0.750，在M&Ms上从0.519提高到0.616，在可见的收缩末期腔体上增益更大。在交互式分割中，固定的相邻切片和对侧相位视图使Dice在ACDC上从0.649提高到0.682，在M&Ms上从0.543提高到0.648。相对于固定配对，主动视图选择分别使Dice变化+0.005和-0.017。在所有包含编辑的4,061个主动会话中，该模型在放置其第一个框之前检查了两个上下文视图。这些结果区分了访问上下文的好处与顺序选择的效果，后者取决于控制器和队列。",
@@ -36940,7 +36945,6 @@
       ]
     },
     "2612.09842": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -36977,7 +36981,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -37003,7 +37007,6 @@
         "updated": "2026-12-06T16:07:10+00:00",
         "version_id": "2612.09842v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37269,7 +37272,7 @@
         "source": "matched",
         "version_id": "2612.09842v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "锚定基础先验：通过目标支撑正则化实现可信的低标注脑肿瘤分割",
       "translation": {
         "abstract_zh": "大型视觉基础模型（VFM），如Segment Anything Model（SAM），提供了卓越的零样本表征，但将其直接部署于临床磁共振成像（MRI）面临根本性挑战：零样本预测易产生结构性幻觉、边界泄漏，且无法适应任务特定的标注预算。现有适配框架依赖计算密集的适配器微调或交互式多提示蒸馏，削弱了在资源受限临床环境中的可及性。我们研究了零适配开销范式：利用开箱即用、严格冻结的SAM作为离线辅助监督先验，以训练轻量级、任务自适应的学生模型。为防止学生模型继承偏离目标的幻觉和假阳性分割，我们引入TS-DiceCE（目标支撑Dice与交叉熵），一种可微目标，在平衡目标连通分量间重叠的同时，惩罚目标支撑区域外的预测概率质量。在LGG脑MRI基准上采用严格的患者级划分以消除切片级数据泄漏进行评估，我们的框架仅用20个标注切片即达到平均Dice 0.898和HD95 12.4mm，优于监督基线和半监督方法。2×2因子分解揭示，冻结基础伪监督在极端标签稀缺下（1个切片时+0.221 Dice）带来重大跃升，而目标支撑正则化则防止误差传播并在所有预算下细化边界精度。在MSD Task 01上的跨数据集验证确认了一致的相对增益（+4.1% Dice），无需重新调参，为标注稀缺的生物医学成像建立了一种可复现、计算高效的范式。",
@@ -37282,7 +37285,6 @@
       ]
     },
     "2612.10489": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37319,7 +37321,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -37348,7 +37350,6 @@
         "updated": "2026-12-07T07:22:06+00:00",
         "version_id": "2612.10489v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37470,7 +37471,7 @@
         "source": "matched",
         "version_id": "2612.10489v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "重新思考连接组校订：一种证据收集的视觉语言智能体超越训练过的检测器",
       "translation": {
         "abstract_zh": "校订，即校正分割错误，对于从电子显微镜（EM）重建连接组、进而理解神经回路至关重要。现有方法使用在标注错误上训练的检测器对每个候选位点的固定视图进行分类，而专家校订员则会在EM图像体中导航并权衡他们找到的证据。因此，我们将校订表述为证据收集，并引入EM-Agent及其环境EM-Arena。EM-Agent是一个冻结的视觉语言模型（VLM），它在EM-Arena中选择自己对原始EM图像体的视图，并根据书面证据标准对它们进行评估。例如，分隔物体两部分的膜只有在连续EM切片中持续存在时，才可作为两个细胞的可采信证据。每个决策都以证据链的形式返回，每个主张都链接到它所引用的视图。在小鼠视觉皮层的合并错误上，EM-Agent的AUROC（$\\times100$）达到88.1，而五个训练过的检测器中最好的为82.7，同一VLM在给定该检测器固定视图时为69.1。它还在果蝇大脑、另一个小鼠皮层图像体以及分裂错误上超越了检测器。这些观察挑战了对在标注错误上训练的检测器的依赖，我们期望它们能鼓励重新思考将校订视为证据收集。EM-Arena可在https://github.com/fdu-farm/EM-Agent获取；从公共数据构建的测试集及其证据链将会发布。",
@@ -37483,7 +37484,6 @@
       ]
     },
     "2612.10572": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37520,7 +37520,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -37544,7 +37544,6 @@
         "updated": "2026-12-07T08:08:41+00:00",
         "version_id": "2612.10572v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37772,7 +37771,7 @@
         "source": "matched",
         "version_id": "2612.10572v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SAM2Seq：面向少样本医学图像分割的对象感知多路径推理",
       "translation": {
         "abstract_zh": "少样本医学图像分割（FSMIS）旨在利用有限的带标注支持样本分割目标结构。然而，在免训练的1-way 1-shot序列分割中，单张支持图像必须在存在跨受试者差异和相似解剖结构的情况下引导整个查询体数据。尽管SAM2的记忆机制通过利用层间连续性天然适合序列分割，但在这种模糊情况下，其贪心单路径传播可能被解剖上不同但视觉上相似的结构误导，导致干扰物主导的抑制和目标表征混淆。为解决这些局限，我们提出SAM2Seq，一种免训练的对象感知多路径推理框架。对象感知多路径构建为不同的对象假设保留独立的SAM2记忆路径，而非过早地确定单一预测。随后，多模态大语言模型（MLLM）引导的路径选择通过比较代表性帧并识别与支持样本指定解剖结构最一致的假设，来解决由此产生的路径级歧义。最后，干扰物感知的双向路径重建从可靠锚点传播，同时拒绝与竞争路径对齐的候选，生成连贯的序列掩码。在腹部MRI、腹部CT和心脏MRI数据集的十一个任务上，实验取得了83.74\\%的总体平均Dice。SAM2Seq分别比最强的基于训练和免训练的基线高出5.21和12.46个百分点，展示了跨解剖结构和成像模态的稳健免训练分割。",
@@ -37785,7 +37784,6 @@
       ]
     },
     "2612.10922": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37821,7 +37819,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -37846,7 +37844,6 @@
         "updated": "2026-12-07T12:13:59+00:00",
         "version_id": "2612.10922v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37948,7 +37945,7 @@
         "source": "matched",
         "version_id": "2612.10922v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "PR-Agent：一种基于提案到解决推理的协作多智能体系统用于少样本医学图像分割",
       "translation": {
         "abstract_zh": "少样本医学图像分割（FSMIS）旨在仅从少量标注示例中分割未见目标。现有的免训练方法主要依赖视觉对应来传递支持标注，使其易受外观变化和视觉相似干扰物影响。尽管多模态大语言模型（MLLMs）提供语义推理能力，直接将其应用于免训练FSMIS往往不稳定且易产生幻觉。为解决这些局限，我们提出PR-Agent，一个基于提案到解决推理的免训练协作多智能体框架。PR-Agent并非进行开放式空间预测，而是从支持引导的视觉证据构建紧凑的切片和点提案，并采用MLLMs通过约束推理解决它们。四个专门智能体在关键切片选择、目标定位、分割和验证上协作。验证驱动的反馈机制进一步评估分割质量和支持-查询语义一致性，使不可靠预测在错误传播前得以迭代纠正。在三个医学图像数据集上的十一个任务中进行的大量实验表明，PR-Agent在免训练FSMIS方法中实现了最先进的整体性能，并显著优于现有的基于MLLM的分割智能体。",
@@ -37961,7 +37958,6 @@
       ]
     },
     "2612.11265": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37996,7 +37992,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -38027,7 +38023,6 @@
         "updated": "2026-12-07T15:11:12+00:00",
         "version_id": "2612.11265v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -38287,7 +38282,7 @@
         "source": "matched",
         "version_id": "2612.11265v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MedGRES：CT 与 MRI 解剖结构的广义指代表达分割",
       "translation": {
         "abstract_zh": "文本提示的医学分割模型假设一条提示恰好指代图像中存在的一个结构。然而，解剖语言经常违反这一假设：“所有可见椎骨”指代多个结构，而当切片仅显示左侧锁骨时，“右侧锁骨”则指代零个结构。此外，诸如“左侧”之类的空间词既可按患者身体坐标系理解，也可按显示图像坐标系理解，而一旦切片发生旋转，这两个坐标系就会不一致。因此，我们引入医学广义指代表达分割（MedGRES）任务，其中一条表达选择一个可能为空的解剖结构集合，并且每个空间术语均在其所声明的坐标系中解析。针对该任务，我们构建了 gRefMED，据我们所知，这是首个面向 CT 与 MRI 解剖的广义指代分割基准。它包含 102K 张 TotalSegmentator 切片，每张切片以四种面内旋转呈现，以解耦两个坐标系，并包含八大类别的 6.9M 条表达，这些类别在如何指定目标上有所不同。所有表达均由基于掩码的确定性规则结合有来源支持的解剖知识库生成，且测试集的一半经过人工审核。我们对三个医学领域模型和三个通用领域模型进行了基准测试。在零样本设置下，只有 BiomedParse（22.0% gIoU）明显优于始终返回空掩码的预测器，后者仅凭无目标表达就得到 11.9%。在 gRefMED 上适配后，所有模型的 gIoU 提升至 48.3%（ReLA）到 75.2%（BiomedParse）之间，但上述两种困难对每个模型依然存在：锚定于患者解剖的表达仍然比锚定于图像的表达更难，即使对于同一张切片上的同一结构也是如此；而当缺失结构的对侧对应结构可见时，拒绝该缺失结构最为困难。这些结果表明，坐标系感知的空间推理与可靠弃权仍是开放问题，而 gRefMED 使这些问题变得可度量。",
@@ -38300,7 +38295,6 @@
       ]
     },
     "2612.11670": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -38339,7 +38333,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -38369,7 +38363,6 @@
         "updated": "2026-12-07T18:48:20+00:00",
         "version_id": "2612.11670v1"
       },
-      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -38453,7 +38446,7 @@
         "source": "matched",
         "version_id": "2612.11670v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "QuestSeg：通过自我进化学习提问与回答以实现推理分割",
       "translation": {
         "abstract_zh": "推理分割要求模型从隐式用户意图中推断目标并生成像素级掩码，但高质量标注的稀缺限制了模型改进和领域迁移。为应对这一挑战，我们提出 QuestSeg，一个仅使用无标注图像即可联合改进任务生成和目标定位的自我进化框架。提问器学习为同一目标生成直接描述和适度具有挑战性的推理问题，并由掩码一致性奖励引导，该奖励平衡定位可靠性和任务难度。求解器学习使用有代表性的描述侧掩码作为伪监督来分割所查询的目标。通过交替优化，提问器和求解器共同进化，逐步提升任务生成和分割性能。此外，我们观察到通过通用自我进化学习到的任务生成策略仍可能偏离目标领域的任务分布。因此，我们引入 QuestSeg-TTE，一种任务感知的测试时进化方法，它从目标领域图像-问题对中构建信息库。以该信息库为条件对提问器进行调节，能够实现领域相关的任务生成和更好对齐的伪监督，从而在无法访问真实掩码的情况下促进更有效的求解器进化。跨多种基准的大量实验表明，QuestSeg 取得了极具竞争力的性能，包括在不使用 ReasonSeg 训练数据的情况下在 ReasonSeg 测试集上达到 73.0% gIoU。QuestSeg-TTE 进一步提升了在专业领域中的性能。",
