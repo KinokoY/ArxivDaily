@@ -235,7 +235,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-07T18:43:43.362353+00:00"
+    "last_complete_end": "2026-12-08T17:50:11.624190+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -33805,6 +33805,7 @@
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.06589v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Multimodal LLMs can now ground their captions: every object they mention arrives with a segmentation mask showing where the model looked. What the model recognised stays hidden. The mask answers where and the words answer what, and nothing in these architectures requires the two to come from the same place. Concept Bottleneck Models make a prediction readable by routing it through inspectable concepts, but they have been confined to classification over a vocabulary fixed before training. We present CBMLLM, a concept bottleneck architecture for grounded captioning that ties the two together. The model learns a concept token for each object it finds in the image and uses every token twice: a spatial decoder turns it into a box and a mask, and the caption for that object is written from the same token. What locates an object is therefore what describes it, and each described object can be inspected, and intervened on, through the concept behind it. We evaluate CBMLLM on four tasks across six benchmarks, covering grounded conversation generation, multi-referring expression segmentation, region captioning and visual question answering, and it improves over prior grounded MLLMs on all of them; on grounded conversation generation it raises mask recall by 16.6 points over GLaMM at comparable caption quality. We further introduce VL-Assoc, an annotation-free metric using an MLLM judge to test whether a model's own links between the objects it segments and the words it writes hold up under independent inspection.",
@@ -34136,6 +34137,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
+      "latest_version": "2612.06839v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Automatic video segmentation with promptable foundation models such as SAM 2 has no user in the loop, so the system must decide on its own when to add or refresh prompts and what to inject. Existing methods update on fixed schedules or through learned queries, without checking whether propagation has failed, leading to missed objects, duplicate tracks, and degraded masks. We propose ReCue, a failure-aware prompting framework for automatic video segmentation that requires no video-level training. ReCue pairs a promptable video propagator, instantiated with SAM 2, with an off-the-shelf image segmenter, and decides when and what to re-cue (re-prompt). To decide when, it intervenes only on detected failure events, starting a new track when an entity is missing from the propagated masks and refreshing a track when its occlusion score drops. To decide what, it validates each proposal against the mask of a promptable image predictor and starts new tracks only from proposals that pass. To stress-test ReCue, we introduce FaceParse-Video, a synthetic video face parsing benchmark with 22 classes and rapid pose transitions that reveal unseen facial regions, and evaluate on it alongside six standard benchmarks. With the image segmenter and the propagator held fixed, proposal validation raises the VEQ of periodic updates from 49.7 to 53.9 on VIPEntitySeg and from 43.4 to 53.8 on FaceParse-Video. Replacing periodic updates with failure-aware prompting raises it further to 56.1 and 66.4. On occlusion-heavy OVIS, ReCue improves AP by 10.1 points over EntitySAM and by 3.6 points over DEVA with the same image segmenter and propagator. On FaceParse-Video, it improves fine-grained facial mIoU by 13.9 points over the strongest baseline.",
@@ -34297,6 +34299,7 @@
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.07183v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Learning polyp segmentation from recording-level labels involves temporal ambiguity regarding lesion presence and spatial ambiguity regarding lesion location and extent. We propose VLPolypSeg, a weakly supervised framework that learns spatiotemporal lesion evidence from frozen MedSAM2 features through top-$k$ multiple-instance learning. Class-agnostic object proposals and polyp-free recordings provide auxiliary spatial supervision, while proposal-derived teacher masks guide mask decoder adaptation. During inference, evidence-guided seed selection, bidirectional temporal propagation, and evidence gating generate segmentation masks. Task-specific spatial annotations are excluded from parameter optimization but are used for checkpoint selection and evaluation, with some design choices informed by evaluation results. VLPolypSeg achieves Dice scores of 78.76\\% on the combined SUN-SEG validation and test sets, 68.68\\% on the test partition alone, and 83.03\\% on CVC-ClinicDB. Ablation studies examine component contributions and the trade-off introduced by evidence gating. These results support the feasibility of video polyp segmentation using recording-level supervision during training.",
@@ -34686,6 +34689,1124 @@
       "translation_provider": "llm",
       "versions": [
         "2612.07771v1"
+      ]
+    },
+    "2612.08724": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Existing ultrasound artificial intelligence (AI) methods are typically organ- or task-specific, limiting generalizability across clinical settings. To advance generalist ultrasound AI, the Foundation Model Challenge for Ultrasound Image Analysis (FM-ULTRASOUND) was organized in conjunction with the IEEE International Symposium on Biomedical Imaging (ISBI). The benchmark comprises 68,988 internal images covering over 30 anatomical and pathological targets and 117 independent external test images. It defines 27 subtasks across segmentation (n = 12), classification (n = 9), detection (n = 3), and landmark-based regression (n = 3). Official rankings were based on 12 fully private subtasks to minimize data leakage. The challenge attracted 167 participants and 596 submissions, with 24 teams from 12 countries completing final testing. This paper analyzes 12 finalist teams, whose methods explored multi-task learning, pretrained foundation models, parameter-efficient adaptation, and task-aware feature routing. The winning method achieved a composite score of 0.9421, exceeding the official baseline (0.5187). The highest normalized category scores were 0.9819, 0.9718, 1.0000, and 0.9949 for segmentation, classification, detection, and regression, respectively. The second-ranked method (0.9282) employed an agentic framework in which a biomedical vision-language model orchestrated task-specific specialist models. External evaluation revealed greater performance variability in landmark regression than in segmentation. FM-ULTRASOUND demonstrates the value of pretrained representations and task-aware adaptation while highlighting negative transfer, computational efficiency, and cross-domain robustness as remaining challenges. It establishes a standardized benchmark for developing robust and clinically transferable generalist ultrasound AI.",
+        "authors": [
+          "Jieyun Bai",
+          "Wenli Zeng",
+          "Yitong Tang",
+          "Ruiling Yan",
+          "Jinyi Long",
+          "Saiqin Long",
+          "Bin Zhang",
+          "Shuixing Zhang",
+          "Bo Deng",
+          "Siqi Yang",
+          "Rongshun Yang",
+          "Jianning Chi",
+          "Zelan Li",
+          "Jie Gan",
+          "Weidong Cai",
+          "Qi Dou",
+          "Wei Hu",
+          "Wengfeng Zhang",
+          "Tao Jia",
+          "Qibing Qin",
+          "Fangyijie Wang",
+          "Kathleen M. Curran",
+          "Guénolé Silvestre",
+          "Tao Tan",
+          "Yixuan Zhang",
+          "Qing Xu",
+          "Yue Li",
+          "Xiangjian He",
+          "Zhen Chen",
+          "Chen Ma",
+          "Yunshu Li",
+          "Junhu Fu",
+          "Shuyu Liang",
+          "Yuanyuan Wang",
+          "Yi Guo",
+          "Hongshun Ling",
+          "Jinjing Wu",
+          "Shao Tong",
+          "Li Zhang",
+          "Zi Yang",
+          "Zengxing Li",
+          "Qingchen Liu",
+          "Kun Wang",
+          "Yu Fu",
+          "Hui Wan",
+          "Libin Lan",
+          "Hao Yang",
+          "Yue Qi",
+          "Zheng Li",
+          "Guoquan Ning",
+          "Jiuhong Jiang",
+          "Fang Bai",
+          "Zhichao Miao",
+          "Anshuman Swain",
+          "Gautham Krishna Priya",
+          "Aniketh Vijesh",
+          "Junjie Hu",
+          "Zhikai Yang",
+          "Rodrigo Moreno",
+          "Guangyuan Li",
+          "Felix Nieto Del Amor",
+          "Ufaq Khan",
+          "Mohammad Yaqub",
+          "Lekkala Sai Teja",
+          "Ayuba Shakiru",
+          "Yutong Xie",
+          "Muhammad Haris Khan",
+          "Muhammad Bilal",
+          "Wenpei Liu",
+          "Leshui Dong",
+          "Zhihan Zhang",
+          "Xiuyun Liu",
+          "Runnan He",
+          "Dong Ming",
+          "Zhenpeng Chen",
+          "Xingfang Zhang",
+          "Xinyu Yu",
+          "Yubo Tan",
+          "Yong-Jie Li",
+          "Xiao Zhang",
+          "Shiye Wang",
+          "Xuwen Qiu",
+          "Xi Chen",
+          "Xin Fang",
+          "Xuezhi Zhang",
+          "Dong Liang",
+          "Yiyao Zhu",
+          "Lyuyang Tong",
+          "Bo Du",
+          "Gregor Koehler",
+          "Rapheal Stock",
+          "Klaus Maier-Hein",
+          "Vien Ngoc Dang",
+          "Tanya Akumu",
+          "Ran Shi",
+          "Jianjun Yu",
+          "Haixia Huang",
+          "Stacy Atieno",
+          "Yuxin Huang",
+          "Jin Jin",
+          "Zheng Zheng",
+          "Li Wang",
+          "Yue Yu",
+          "Islem Reki",
+          "Dang Van Anh Kiet",
+          "Xin Yang",
+          "Hongyuan Zhang",
+          "Junjun He",
+          "Jing Ye",
+          "Karim Lekadir",
+          "Yaqi Wang",
+          "Lihua Li",
+          "Guang Yang",
+          "Jichao Zhao",
+          "Shuo Li",
+          "Shimao Zhu"
+        ],
+        "categories": [
+          "eess.IV",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.08724v1",
+        "published": "2026-12-05T09:25:04+00:00",
+        "title": "Foundation Model Challenge for Ultrasound Image Analysis",
+        "updated": "2026-12-05T09:25:04+00:00",
+        "version_id": "2612.08724v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "biomedical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "ultrasound"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "organ"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.08724v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.08724v1"
+      ]
+    },
+    "2612.08905": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Weakly supervised camouflaged object detection (WSCOD) reduces reliance on dense masks, but point, box, and scribble annotations do not provide both complete object extents and precise boundaries. The Segment Anything Model (SAM) can convert prompts derived from these annotations into dense masks, yet the domain gap with camouflage scenes may make masks generated solely from annotation-derived prompts unreliable. Offline SAM-assisted WSCOD methods generate pseudo-labels before detector training and keep them fixed, leaving the evolving detector's COD-specific spatial evidence unused. Although this evidence could help condition subsequent pseudo-label generation, the student predictions encoding it may contain segmentation errors and are therefore unreliable as direct training targets. We therefore propose SAMTeacher, an online framework centered on Student-Conditioned Online Pseudo-Label Regeneration (SCPR). After a warm-up using only annotation-derived prompts, each iteration first obtains the student logits. A detached copy of these logits is then passed to the frozen SAM as a mask prompt, together with the annotation-derived prompt. The resulting pseudo-label supervises the original logits from the same forward pass, so the student prediction conditions supervision without serving directly as its own target. PEG distills SAM's image embedding into student features, AFE refines uncertainty-aware decoding, and ADVL regularizes the shared student through a PEG-bypassed auxiliary view. SAM and the auxiliary view are removed at inference. Experiments on three WSCOD benchmarks demonstrate strong performance under point, box, and scribble supervision.",
+        "authors": [
+          "Xinglin Han",
+          "Qing Zhang",
+          "Luyang Tian",
+          "Jiayun Wu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.08905v1",
+        "published": "2026-12-05T13:51:00+00:00",
+        "title": "SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection",
+        "updated": "2026-12-05T13:51:00+00:00",
+        "version_id": "2612.08905v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.08905v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.08905v1"
+      ]
+    },
+    "2612.09474": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "CAD drawing interpretation supports design automation and robotic construction. Dataset-specific categories limit existing models' recognition coverage and flexibility across engineering tasks. Text prompts support multi-source learning and task-specific queries from users or large language models (LLMs). Engineering tasks call for image-level recognition for visual review and vector-level outputs that preserve geometry for computation and drawing modification. The paper introduces SAMCAD for text-guided instance segmentation of architectural CAD drawings across raster and vector modalities. A multi-source training scheme is developed to adapt SAM 3 to engineering symbols using low-rank updates and text prompts from heterogeneous datasets. A vector recognition transfer method is designed for primitive grouping through feature alignment and instance queries shared with the image-level decoder. Across five open source datasets, SAMCAD outperforms Mask2Former in raster panoptic quality, with gains of up to 15.4%, and retains comparable recognition after vector transfer. An application with an LLM agent illustrates SAMCAD's support in drawing question answering and editing.",
+        "authors": [
+          "Zhengjie Liu",
+          "Jianing Zhang",
+          "Li Wang",
+          "Jie Wang",
+          "Tianxiao Cheng",
+          "Ruifeng Luo",
+          "Xianzhong Zhao"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.09474v1",
+        "published": "2026-12-06T07:36:56+00:00",
+        "title": "SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities",
+        "updated": "2026-12-06T07:36:56+00:00",
+        "version_id": "2612.09474v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "instance segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.09474v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.09474v1"
+      ]
+    },
+    "2612.09594": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Cardiac segmentation assigns a mask to a specified image plane, although useful anatomical evidence may lie in neighboring slices or another cardiac phase. MedSegHarness (MSH) controls how a frozen vision-language model acquires this evidence under specified image-view budgets while keeping the prediction target fixed. The model either draws a contour directly or prompts a shared frozen mask decoder and reviews its predictions. We compare prescribed context, precommitted selection, sequential inspection and indexed replay. Across 50 ACDC and 136 M&Ms test patients, a fixed central zoom and opposite-phase view improved direct segmentation for all three evaluated models. For OpenAI GPT-6.1 Sol, Dice increased from 0.690 to 0.750 on ACDC and from 0.519 to 0.616 on M&Ms, with larger gains on visible end-systolic cavities. In interactive segmentation, a fixed neighboring slice and opposite-phase view increased Dice from 0.649 to 0.682 on ACDC and from 0.543 to 0.648 on M&Ms. Active view selection changed Dice by +0.005 and -0.017, respectively, relative to the fixed pair. In all 4,061 active sessions that included an edit, this model inspected both context views before placing its first box. These results distinguish the benefit of access to context from the effects of sequential selection, which depend on the controller and cohort.",
+        "authors": [
+          "Tongxu Zhang",
+          "Peng Wang",
+          "Songze Zhang",
+          "Jingyi Lyu",
+          "Caizhi Liao",
+          "Hongjian Shi"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.09594v1",
+        "published": "2026-12-06T10:25:37+00:00",
+        "title": "MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context",
+        "updated": "2026-12-06T10:25:37+00:00",
+        "version_id": "2612.09594v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.09594v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.09594v1"
+      ]
+    },
+    "2612.09842": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Large Vision Foundation Models (VFMs) such as the Segment Anything Model (SAM) offer remarkable zero-shot representations, yet deploying them directly for clinical magnetic resonance imaging (MRI) poses fundamental challenges: zero-shot predictions are prone to structural hallucinations, boundary leakage, and lack adaptation to task-specific annotation budgets. Existing adaptation frameworks rely on compute-intensive adapter fine-tuning or interactive multi-prompt distillation, undermining accessibility in resource-constrained clinical settings. We investigate the zero-adaptation overhead regime: leveraging an out-of-the-box, strictly frozen SAM as an offline auxiliary supervision prior to train a lightweight, task-adaptive student model. To prevent the student from inheriting off-target hallucinations and false-positive segmentations, we introduce TS-DiceCE (Target-Support Dice and Cross-Entropy), a differentiable objective that balances overlap across target connected components while penalizing predicted probability mass outside target support regions. Evaluated under strict patient-wise partitions on the LGG brain MRI benchmark to eliminate slice-level data leakage, our framework achieves a mean Dice of 0.898 and an HD95 of 12.4mm with only 20 labeled slices, outperforming supervised baselines and semi-supervised methods. A 2 x 2 factorial decomposition reveals that frozen foundation pseudo-supervision yields a major leap under extreme label scarcity (+0.221 Dice at 1 slice), while target-support regularization prevents error propagation and refines boundary accuracy across all budgets. Cross-dataset validation on MSD Task 01 confirms consistent relative gains (+4.1% Dice) without hyperparameter retuning, establishing a reproducible, compute-efficient paradigm for annotation-scarce biomedical imaging.",
+        "authors": [
+          "Manisha Saha",
+          "Soupik Chowdhury",
+          "Kalpita Dutta"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.09842v1",
+        "published": "2026-12-06T16:07:10+00:00",
+        "title": "Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization",
+        "updated": "2026-12-06T16:07:10+00:00",
+        "version_id": "2612.09842v1"
+      },
+      "rule_hits": [
+        "medical_objective",
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "SAM",
+              "OBJECTIVE"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "biomedical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "tumour"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MRI"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "magnetic resonance imaging"
+                }
+              ],
+              "OBJECTIVE": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "regularization"
+                }
+              ],
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "medical_objective"
+          },
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.09842v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.09842v1"
+      ]
+    },
+    "2612.10489": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Proofreading, the correction of segmentation errors, is essential for reconstructing connectomes from electron microscopy (EM) and thus for understanding neural circuits. Existing methods classify fixed views of each candidate site with detectors trained on annotated errors, whereas expert proofreaders navigate the EM volume and weigh the evidence they find. We therefore formulate proofreading as evidence gathering and introduce EM-Agent and its environment EM-Arena. EM-Agent is a frozen vision-language model (VLM) that selects its own views of the raw EM volume in EM-Arena and assesses them against written evidence criteria. For example, a membrane separating two parts of an object is admissible evidence of two cells only if it persists across consecutive EM sections. Each decision is returned as an evidence chain, with every claim linked to the views it cites. On merge errors in mouse visual cortex, EM-Agent achieves an AUROC ($\\times100$) of 88.1, compared with 82.7 for the best of five trained detectors and 69.1 for the same VLM given that detector's fixed views. It also surpasses the detectors on a fly brain, on another mouse-cortex volume and on split errors. These observations challenge the reliance on detectors trained on annotated errors, and we expect them to encourage a rethinking of proofreading as evidence gathering. EM-Arena is available at https://github.com/fdu-farm/EM-Agent; the test sets built from public data and their evidence chains will be released.",
+        "authors": [
+          "Weidong Guo",
+          "Jiaheng Dai",
+          "Hantao Zhang",
+          "Yi Guo",
+          "Yuanyuan Wang",
+          "Ruobing Zhang",
+          "Zeju Li"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.10489v1",
+        "published": "2026-12-07T07:22:06+00:00",
+        "title": "Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors",
+        "updated": "2026-12-07T07:22:06+00:00",
+        "version_id": "2612.10489v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "microscopy"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.10489v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.10489v1"
+      ]
+    },
+    "2612.10572": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Few-shot medical image segmentation (FSMIS) aims to segment target structures using limited annotated support examples. In training-free 1-way 1-shot sequence segmentation, however, a single support image must guide an entire query volume despite cross-subject variation and similar anatomical structures. Although SAM2's memory mechanism naturally fits sequential segmentation by exploiting inter-slice continuity, under such an ambiguous situation, its greedy single-path propagation can be misled by anatomically distinct yet visually similar structures, resulting in distractor-dominated suppression and confused target representation. To address these limitations, we propose SAM2Seq, a training-free object-aware multi-path reasoning framework. Object-aware Multi-path Construction preserves separate SAM2 memory paths for distinct object hypotheses instead of prematurely committing to one prediction. Multimodal Large Language Model (MLLM)-guided Path Selection then resolves the resulting path-level ambiguity by comparing representative frames and identifying the hypothesis most consistent with the support-specified anatomy. Finally, Distractor-aware Bidirectional Path Reconstruction propagates from reliable anchors while rejecting proposals aligned with competing paths, producing coherent sequence masks. Experiments on eleven tasks across abdominal MRI, abdominal CT, and cardiac MRI datasets achieve an overall mean Dice of 83.74\\%. SAM2Seq outperforms the strongest training-based and training-free baselines by 5.21 and 12.46 percentage points, respectively, demonstrating robust training-free segmentation across anatomical structures and imaging modalities.",
+        "authors": [
+          "Zijie Shen",
+          "Aiwen Liu",
+          "Chengguang Zhu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.10572v1",
+        "published": "2026-12-07T08:08:41+00:00",
+        "title": "SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation",
+        "updated": "2026-12-07T08:08:41+00:00",
+        "version_id": "2612.10572v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomy"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MRI"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "multimodal large language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MLLM"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.10572v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.10572v1"
+      ]
+    },
+    "2612.10922": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Few-shot medical image segmentation (FSMIS) aims to segment unseen targets from only a few annotated examples. Existing training-free methods primarily rely on visual correspondence to transfer support annotations, making them vulnerable to appearance variations and visually similar distractors. Although multimodal large language models (MLLMs) provide semantic reasoning capabilities, directly applying them to training-free FSMIS is often unstable and susceptible to hallucinations. To address these limitations, we propose PR-Agent, a training-free collaborative multi-agent framework based on proposal-to-resolution reasoning. Rather than making open-ended spatial predictions, PR-Agent constructs compact slice and point proposals from support-guided visual evidence and employs MLLMs to resolve them through constrained reasoning. Four specialized agents collaborate on key-slice selection, target localization, segmentation, and verification. A verification-driven feedback mechanism further evaluates segmentation quality and support--query semantic consistency, enabling unreliable predictions to be iteratively corrected before error propagation. Extensive experiments on eleven tasks across three medical image datasets demonstrate that PR-Agent achieves state-of-the-art overall performance among training-free FSMIS methods and substantially outperforms existing MLLM-based segmentation agents.",
+        "authors": [
+          "Zijie Shen",
+          "Aiwen Liu",
+          "Ahmad Muhammad",
+          "Chengguang Zhu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.10922v1",
+        "published": "2026-12-07T12:13:59+00:00",
+        "title": "PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation",
+        "updated": "2026-12-07T12:13:59+00:00",
+        "version_id": "2612.10922v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MLLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.10922v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.10922v1"
+      ]
+    },
+    "2612.11265": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Text-promptable medical segmentation models assume that a prompt names exactly one structure present in the image. Anatomical language, however, routinely violates this: \"all visible vertebrae\" refers to several structures, whereas \"the right clavicle\" to none when the slice shows only the left one. Moreover, a spatial word such as \"left\" can be read either in the patient's body or in the displayed image, two frames that diverge once the slice is rotated. We therefore introduce Medical Generalized Referring Expression Segmentation (MedGRES), a task in which an expression selects a possibly empty set of anatomical structures and each spatial term is resolved in the frame it states. For this task, we build gRefMED, to our knowledge the first generalized referring segmentation benchmark for CT and MRI anatomy. It comprises 102K TotalSegmentator slices, each shown at four in-plane rotations to decouple the two frames, and 6.9M expressions in eight categories, which differ in how they specify the target. All expressions are generated by deterministic rules over the masks with a source-backed anatomical knowledge base, and half of the test set is manually reviewed. We benchmark three medical-domain and three general-domain models. Zero-shot, only BiomedParse (22.0% gIoU) clearly beats a predictor that always returns an empty mask, which scores 11.9% from no-target expressions alone. Adaptation on gRefMED raises all models to between 48.3% (ReLA) and 75.2% (BiomedParse) gIoU, but both difficulties outlined above persist for every model: expressions anchored to the patient's anatomy remain harder than those anchored to the image, even for the same structure on the same slice, and rejecting an absent structure is hardest when its contralateral counterpart is visible. These results show that frame-aware spatial reasoning and reliable abstention remain open problems, which gRefMED makes measurable.",
+        "authors": [
+          "Chiara Albisani",
+          "Giulia Manno",
+          "Martina Tuccio",
+          "Francesco Correnti",
+          "Marco Mistretta",
+          "Emanuele Vivoli",
+          "Pietro Pala",
+          "Andrew David Bagdanov",
+          "Niccolò Biondi"
+        ],
+        "categories": [
+          "eess.IV",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11265v1",
+        "published": "2026-12-07T15:11:12+00:00",
+        "title": "MedGRES: Generalized Referring Expression Segmentation of Anatomy in CT and MRI",
+        "updated": "2026-12-07T15:11:12+00:00",
+        "version_id": "2612.11265v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "anatomy"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "MRI"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "CT"
+                }
+              ],
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring expression segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "spatial reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring expression segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "spatial reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.11265v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.11265v1"
+      ]
+    },
+    "2612.11670": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "paper": {
+        "abstract": "Reasoning segmentation requires models to infer targets from implicit user intent and generate pixel-level masks, but the scarcity of high-quality annotations limits model improvement and domain transfer. To address this challenge, we propose QuestSeg, a self-evolving framework that jointly improves task generation and target localization using only unlabeled images. The Questioner learns to generate direct descriptions and moderately challenging reasoning questions for the same target, guided by a mask-consensus reward that balances localization reliability and task difficulty. The Solver learns to segment the queried targets using representative description-side masks as pseudo-supervision. Through alternating optimization, the Questioner and Solver co-evolve, progressively improving task generation and segmentation performance. Furthermore, we observe that the task generation strategy learned through general self-evolution may still deviate from the task distribution of the target domain. We therefore introduce QuestSeg-TTE, a task-aware test-time evolution method that constructs an information bank from target-domain image-question pairs. Conditioning the Questioner on this bank enables domain-relevant task generation and better-aligned pseudo-supervision, thereby facilitating more effective Solver evolution without access to ground-truth masks. Extensive experiments across diverse benchmarks demonstrate that QuestSeg achieves highly competitive performance, including 73.0% gIoU on the ReasonSeg test set without using ReasonSeg training data. QuestSeg-TTE further improves performance in specialized domains.",
+        "authors": [
+          "Yueyang Li",
+          "Lingyu Lyu",
+          "Deyi Ji",
+          "Tianrun Chen",
+          "Qi Zhu",
+          "Zhenshan Tan",
+          "Cheng Chen",
+          "Yan Wang",
+          "Lanyun Zhu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.11670v1",
+        "published": "2026-12-07T18:48:20+00:00",
+        "title": "QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution",
+        "updated": "2026-12-07T18:48:20+00:00",
+        "version_id": "2612.11670v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.11670v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.11670v1"
       ]
     }
   },
@@ -37203,10 +38324,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-09",
+      "discovered_candidates": 44,
+      "discovered_papers": 44,
       "run_id": "20261208T175011Z-096a0738",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-08T17:50:00+00:00",
+          "seen": 7199,
+          "start": "2026-11-24T17:50:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-08T17:50:11.624190+00:00",
       "window": {
         "end": "2026-12-08T17:50:11.624190+00:00",

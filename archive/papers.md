@@ -4,6 +4,16 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-09 | QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution | 待翻译 | [arXiv 2612.11670v1](https://arxiv.org/abs/2612.11670v1) |
+| 2026-12-09 | MedGRES: Generalized Referring Expression Segmentation of Anatomy in CT and MRI | 待翻译 | [arXiv 2612.11265v1](https://arxiv.org/abs/2612.11265v1) |
+| 2026-12-09 | PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation | 待翻译 | [arXiv 2612.10922v1](https://arxiv.org/abs/2612.10922v1) |
+| 2026-12-09 | SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation | 待翻译 | [arXiv 2612.10572v1](https://arxiv.org/abs/2612.10572v1) |
+| 2026-12-09 | Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors | 待翻译 | [arXiv 2612.10489v1](https://arxiv.org/abs/2612.10489v1) |
+| 2026-12-09 | Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization | 待翻译 | [arXiv 2612.09842v1](https://arxiv.org/abs/2612.09842v1) |
+| 2026-12-09 | MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context | 待翻译 | [arXiv 2612.09594v1](https://arxiv.org/abs/2612.09594v1) |
+| 2026-12-09 | SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities | 待翻译 | [arXiv 2612.09474v1](https://arxiv.org/abs/2612.09474v1) |
+| 2026-12-09 | SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection | 待翻译 | [arXiv 2612.08905v1](https://arxiv.org/abs/2612.08905v1) |
+| 2026-12-09 | Foundation Model Challenge for Ultrasound Image Analysis | 待翻译 | [arXiv 2612.08724v1](https://arxiv.org/abs/2612.08724v1) |
 | 2026-12-08 | Agent One Technical Report | Agent One 技术报告 | [arXiv 2612.07771v1](https://arxiv.org/abs/2612.07771v1) |
 | 2026-12-08 | VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos | VLPolypSeg：结肠镜视频中的视频级弱监督息肉分割 | [arXiv 2612.07183v1](https://arxiv.org/abs/2612.07183v1) |
 | 2026-12-08 | Prompts When You Need Them: Failure-Aware Prompting for Automatic Video Segmentation in the Wild | 按需提示：面向野外自动视频分割的故障感知提示 | [arXiv 2612.06839v1](https://arxiv.org/abs/2612.06839v1) |
