@@ -35770,6 +35770,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Proofreading, the correction of segmentation errors, is essential for reconstructing connectomes from electron microscopy (EM) and thus for understanding neural circuits. Existing methods classify fixed views of each candidate site with detectors trained on annotated errors, whereas expert proofreaders navigate the EM volume and weigh the evidence they find. We therefore formulate proofreading as evidence gathering and introduce EM-Agent and its environment EM-Arena. EM-Agent is a frozen vision-language model (VLM) that selects its own views of the raw EM volume in EM-Arena and assesses them against written evidence criteria. For example, a membrane separating two parts of an object is admissible evidence of two cells only if it persists across consecutive EM sections. Each decision is returned as an evidence chain, with every claim linked to the views it cites. On merge errors in mouse visual cortex, EM-Agent achieves an AUROC ($\\times100$) of 88.1, compared with 82.7 for the best of five trained detectors and 69.1 for the same VLM given that detector's fixed views. It also surpasses the detectors on a fly brain, on another mouse-cortex volume and on split errors. These observations challenge the reliance on detectors trained on annotated errors, and we expect them to encourage a rethinking of proofreading as evidence gathering. EM-Arena is available at https://github.com/fdu-farm/EM-Agent; the test sets built from public data and their evidence chains will be released.",
@@ -35792,6 +35793,17 @@
         "updated": "2026-12-07T07:22:06+00:00",
         "version_id": "2612.10489v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -35902,7 +35914,7 @@
         "source": "matched",
         "version_id": "2612.10489v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.10489v1"
       ]
