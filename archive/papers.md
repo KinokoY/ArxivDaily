@@ -11,7 +11,7 @@
 | 2026-12-09 | Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors | 重新思考连接组校订：一种证据收集的视觉语言智能体超越训练过的检测器 | [arXiv 2612.10489v1](https://arxiv.org/abs/2612.10489v1) |
 | 2026-12-09 | Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization | 锚定基础先验：通过目标支撑正则化实现可信的低标注脑肿瘤分割 | [arXiv 2612.09842v1](https://arxiv.org/abs/2612.09842v1) |
 | 2026-12-09 | MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context | MedSegHarness：一个利用切片和相位上下文进行直接与交互式心脏分割的测试框架 | [arXiv 2612.09594v1](https://arxiv.org/abs/2612.09594v1) |
-| 2026-12-09 | SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities | 待翻译 | [arXiv 2612.09474v1](https://arxiv.org/abs/2612.09474v1) |
+| 2026-12-09 | SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities | SAMCAD：跨栅格与矢量模态的CAD图纸文本引导理解 | [arXiv 2612.09474v1](https://arxiv.org/abs/2612.09474v1) |
 | 2026-12-09 | SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection | 待翻译 | [arXiv 2612.08905v1](https://arxiv.org/abs/2612.08905v1) |
 | 2026-12-09 | Foundation Model Challenge for Ultrasound Image Analysis | 待翻译 | [arXiv 2612.08724v1](https://arxiv.org/abs/2612.08724v1) |
 | 2026-12-08 | Agent One Technical Report | Agent One 技术报告 | [arXiv 2612.07771v1](https://arxiv.org/abs/2612.07771v1) |

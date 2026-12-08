@@ -35313,11 +35313,8 @@
         "version_id": "2612.09474v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-08T17:50:11.624190+00:00",
-        "run_id": "20261208T175011Z-096a0738",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "SAMCAD：跨栅格与矢量模态的CAD图纸文本引导理解",
       "versions": [
         "2612.09474v1"
       ]
