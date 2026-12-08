@@ -35052,7 +35052,9 @@
       ]
     },
     "2612.09594": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
@@ -35073,6 +35075,54 @@
         "published": "2026-12-06T10:25:37+00:00",
         "title": "MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context",
         "updated": "2026-12-06T10:25:37+00:00",
+        "version_id": "2612.09594v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.09594v1"
       },
       "rule_hits": [
@@ -35127,6 +35177,11 @@
         "version_id": "2612.09594v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-08T17:50:11.624190+00:00",
+        "run_id": "20261208T175011Z-096a0738",
+        "stage": "selection"
+      },
       "versions": [
         "2612.09594v1"
       ]
