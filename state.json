@@ -35306,6 +35306,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Cardiac segmentation assigns a mask to a specified image plane, although useful anatomical evidence may lie in neighboring slices or another cardiac phase. MedSegHarness (MSH) controls how a frozen vision-language model acquires this evidence under specified image-view budgets while keeping the prediction target fixed. The model either draws a contour directly or prompts a shared frozen mask decoder and reviews its predictions. We compare prescribed context, precommitted selection, sequential inspection and indexed replay. Across 50 ACDC and 136 M&Ms test patients, a fixed central zoom and opposite-phase view improved direct segmentation for all three evaluated models. For OpenAI GPT-6.1 Sol, Dice increased from 0.690 to 0.750 on ACDC and from 0.519 to 0.616 on M&Ms, with larger gains on visible end-systolic cavities. In interactive segmentation, a fixed neighboring slice and opposite-phase view increased Dice from 0.649 to 0.682 on ACDC and from 0.543 to 0.648 on M&Ms. Active view selection changed Dice by +0.005 and -0.017, respectively, relative to the fixed pair. In all 4,061 active sessions that included an edit, this model inspected both context views before placing its first box. These results distinguish the benefit of access to context from the effects of sequential selection, which depend on the controller and cohort.",
@@ -35326,6 +35327,17 @@
         "updated": "2026-12-06T10:25:37+00:00",
         "version_id": "2612.09594v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -35426,7 +35438,7 @@
         "source": "matched",
         "version_id": "2612.09594v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.09594v1"
       ]
