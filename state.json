@@ -765,6 +765,14 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-09": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -34850,6 +34858,17 @@
         "updated": "2026-12-05T09:25:04+00:00",
         "version_id": "2612.08724v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -35046,6 +35065,17 @@
         "updated": "2026-12-05T13:51:00+00:00",
         "version_id": "2612.08905v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -35190,6 +35220,17 @@
         "updated": "2026-12-06T07:36:56+00:00",
         "version_id": "2612.09474v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -36700,7 +36741,8 @@
     },
     "2612.11670": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -36839,6 +36881,11 @@
         "version_id": "2612.11670v1"
       },
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-08T17:50:11.624190+00:00",
+        "run_id": "20261208T175011Z-096a0738",
+        "stage": "translation"
+      },
       "versions": [
         "2612.11670v1"
       ]
