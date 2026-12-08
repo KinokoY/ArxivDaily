@@ -35513,9 +35513,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Rather than making open-ended spatial predictions, PR-Agent constructs compact slice and point proposals from support-guided visual evidence and employs MLLMs to resolve them through constrained reasoning.",
+          "Four specialized agents collaborate on key-slice selection, target localization, segmentation, and verification.",
+          "A verification-driven feedback mechanism further evaluates segmentation quality and support--query semantic consistency, enabling unreliable predictions to be iteratively corrected before error propagation."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文提出面向少样本医学图像分割的训练无关协作多智能体框架，将支撑引导的切片/点提议交由 MLLM 进行约束推理，并用验证反馈迭代修正分割，属于医学影像中 MLLM 推理到像素掩码的方法贡献；非 RL/DPO 方法。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 78,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "尚未读取正文，无法确认约束推理是否明确涉及隐式请求或空间/位置推理到像素掩码的机制。",
+          "未确认各智能体的具体推理流程、提议生成方式及验证反馈的实现细节。",
+          "未核验实验指标、统计显著性及与 MLLM 基线的完整比较。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Few-shot medical image segmentation (FSMIS) aims to segment unseen targets from only a few annotated examples. Existing training-free methods primarily rely on visual correspondence to transfer support annotations, making them vulnerable to appearance variations and visually similar distractors. Although multimodal large language models (MLLMs) provide semantic reasoning capabilities, directly applying them to training-free FSMIS is often unstable and susceptible to hallucinations. To address these limitations, we propose PR-Agent, a training-free collaborative multi-agent framework based on proposal-to-resolution reasoning. Rather than making open-ended spatial predictions, PR-Agent constructs compact slice and point proposals from support-guided visual evidence and employs MLLMs to resolve them through constrained reasoning. Four specialized agents collaborate on key-slice selection, target localization, segmentation, and verification. A verification-driven feedback mechanism further evaluates segmentation quality and support--query semantic consistency, enabling unreliable predictions to be iteratively corrected before error propagation. Extensive experiments on eleven tasks across three medical image datasets demonstrate that PR-Agent achieves state-of-the-art overall performance among training-free FSMIS methods and substantially outperforms existing MLLM-based segmentation agents.",
         "authors": [
@@ -35576,6 +35600,7 @@
         "source": "matched",
         "version_id": "2612.10922v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -35622,12 +35647,7 @@
         "source": "matched",
         "version_id": "2612.10922v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-08T17:50:11.624190+00:00",
-        "run_id": "20261208T175011Z-096a0738",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.10922v1"
       ]
