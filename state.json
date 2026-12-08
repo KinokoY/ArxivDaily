@@ -35135,9 +35135,34 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We investigate the zero-adaptation overhead regime: leveraging an out-of-the-box, strictly frozen SAM as an offline auxiliary supervision prior to train a lightweight, task-adaptive student model.",
+          "To prevent the student from inheriting off-target hallucinations and false-positive segmentations, we introduce TS-DiceCE (Target-Support Dice and Cross-Entropy), a differentiable objective that balances overlap across target connected components while penalizing predicted probability mass outside target support regions.",
+          "Cross-dataset validation on MSD Task 01 confirms consistent relative gains (+4.1% Dice) without hyperparameter retuning"
+        ],
+        "dpo_is_method": false,
+        "reason": "该文面向低标注脑肿瘤 MRI 分割，核心方法是冻结 SAM 伪监督下训练轻量学生模型，并提出 TS-DiceCE 目标：在目标连通分量上平衡重叠，并惩罚目标支撑域外的概率质量。这属于医学分割中的结构/支撑域感知优化目标，与医学分割目标兴趣相关；但摘要未给出理论依据，也未证明该目标可迁移到医学推理分割、隐含请求或空间/位置推理到像素掩码的任务。摘要中的跨数据集验证仅说明医学数据集间迁移，不足以支撑 transferable_objective 入选。未涉及 RL 或 DPO。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_objective",
+        "score": 58,
+        "status": "uncertain",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": true,
+        "uncertainty": [
+          "摘要未提供 TS-DiceCE 的理论依据，例如收敛性、泛化界或结构约束的性质。",
+          "未证明或展示该目标可迁移到医学推理分割、隐含请求或空间/位置推理到像素掩码的任务。",
+          "未确认 target-support 与 connected-component 正则是否与拓扑/结构目标有实质理论联系，而非仅经验性损失设计。",
+          "摘要未提及 RL 或 DPO，不能将其标记为方法贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Large Vision Foundation Models (VFMs) such as the Segment Anything Model (SAM) offer remarkable zero-shot representations, yet deploying them directly for clinical magnetic resonance imaging (MRI) poses fundamental challenges: zero-shot predictions are prone to structural hallucinations, boundary leakage, and lack adaptation to task-specific annotation budgets. Existing adaptation frameworks rely on compute-intensive adapter fine-tuning or interactive multi-prompt distillation, undermining accessibility in resource-constrained clinical settings. We investigate the zero-adaptation overhead regime: leveraging an out-of-the-box, strictly frozen SAM as an offline auxiliary supervision prior to train a lightweight, task-adaptive student model. To prevent the student from inheriting off-target hallucinations and false-positive segmentations, we introduce TS-DiceCE (Target-Support Dice and Cross-Entropy), a differentiable objective that balances overlap across target connected components while penalizing predicted probability mass outside target support regions. Evaluated under strict patient-wise partitions on the LGG brain MRI benchmark to eliminate slice-level data leakage, our framework achieves a mean Dice of 0.898 and an HD95 of 12.4mm with only 20 labeled slices, outperforming supervised baselines and semi-supervised methods. A 2 x 2 factorial decomposition reveals that frozen foundation pseudo-supervision yields a major leap under extreme label scarcity (+0.221 Dice at 1 slice), while target-support regularization prevents error propagation and refines boundary accuracy across all budgets. Cross-dataset validation on MSD Task 01 confirms consistent relative gains (+4.1% Dice) without hyperparameter retuning, establishing a reproducible, compute-efficient paradigm for annotation-scarce biomedical imaging.",
         "authors": [
@@ -35280,6 +35305,7 @@
         "source": "matched",
         "version_id": "2612.09842v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_objective",
         "transferable_objective"
@@ -35408,12 +35434,7 @@
         "source": "matched",
         "version_id": "2612.09842v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-08T17:50:11.624190+00:00",
-        "run_id": "20261208T175011Z-096a0738",
-        "stage": "selection"
-      },
+      "stage": "uncertain",
       "versions": [
         "2612.09842v1"
       ]
