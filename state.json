@@ -233,7 +233,7 @@
       "created_at": "2026-12-07T18:43:43.362353+00:00"
     },
     "20261208T175011Z-096a0738-280d3a447da5": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-08T17:50:11.624190+00:00"
     }
   },
@@ -773,10 +773,12 @@
     "2026-12-09": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261208T175011Z-096a0738-280d3a447da5"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -8527,6 +8529,8 @@
     "20261208T175011Z-096a0738-280d3a447da5": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/09/20261208T175011Z-096a0738-280d3a447da5.md",
+      "attempt_run": "20261208T175011Z-096a0738",
+      "attempt_started": "2026-12-08T18:00:16.121374+00:00",
       "chain_root": "20261208T175011Z-096a0738-280d3a447da5",
       "chain_roots": [
         "20261208T175011Z-096a0738-280d3a447da5"
@@ -9347,6 +9351,7 @@
         }
       ],
       "notification_hash": "70dd64bfa9d1c0c970cb150320c2ff60a19582268662649228b4e40db31354c9",
+      "quota_day": "2026-12-09",
       "recovery_of": [],
       "rendered": {
         "2612.09594": "rendered_inline_translation",
@@ -9359,7 +9364,7 @@
       },
       "run_id": "20261208T175011Z-096a0738",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -36746,6 +36751,7 @@
       ]
     },
     "2612.09594": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -36774,7 +36780,18 @@
           "未确认全文是否包含 RL、DPO 或理论分析。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -36798,6 +36815,7 @@
         "updated": "2026-12-06T10:25:37+00:00",
         "version_id": "2612.09594v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -36922,6 +36940,7 @@
       ]
     },
     "2612.09842": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -36950,7 +36969,18 @@
           "摘要未提及 RL 或 DPO，不能将其标记为方法贡献。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -36973,6 +37003,7 @@
         "updated": "2026-12-06T16:07:10+00:00",
         "version_id": "2612.09842v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37251,6 +37282,7 @@
       ]
     },
     "2612.10489": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37279,7 +37311,18 @@
           "摘要未确认该方法是否输出像素掩码，还是只输出候选位点决策与证据链。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -37305,6 +37348,7 @@
         "updated": "2026-12-07T07:22:06+00:00",
         "version_id": "2612.10489v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37439,6 +37483,7 @@
       ]
     },
     "2612.10572": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37467,7 +37512,18 @@
           "未确认该方法与指令式或隐含请求式推理分割的直接关系"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -37488,6 +37544,7 @@
         "updated": "2026-12-07T08:08:41+00:00",
         "version_id": "2612.10572v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37728,6 +37785,7 @@
       ]
     },
     "2612.10922": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37755,7 +37813,18 @@
           "未核验实验指标、统计显著性及与 MLLM 基线的完整比较。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -37777,6 +37846,7 @@
         "updated": "2026-12-07T12:13:59+00:00",
         "version_id": "2612.10922v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37891,6 +37961,7 @@
       ]
     },
     "2612.11265": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37917,7 +37988,18 @@
           "未确认全文是否包含 RL、DPO 或传统优化目标的理论分析；摘要未体现这些贡献。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -37945,6 +38027,7 @@
         "updated": "2026-12-07T15:11:12+00:00",
         "version_id": "2612.11265v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -38217,6 +38300,7 @@
       ]
     },
     "2612.11670": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -38247,7 +38331,18 @@
           "未提供理论依据或向医学推理分割任务迁移的实质证据。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261208T175011Z-096a0738-280d3a447da5",
+      "events": [
+        {
+          "at": "2026-12-08T18:00:16.121374+00:00",
+          "digest_id": "20261208T175011Z-096a0738-280d3a447da5",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
       "intended_tier": "translation",
@@ -38274,6 +38369,7 @@
         "updated": "2026-12-07T18:48:20+00:00",
         "version_id": "2612.11670v1"
       },
+      "pending_digest": "20261208T175011Z-096a0738-280d3a447da5",
       "presentation_modules": [
         "title",
         "title_translation",
