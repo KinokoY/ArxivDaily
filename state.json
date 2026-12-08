@@ -35288,7 +35288,9 @@
       ]
     },
     "2612.10489": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
@@ -35311,6 +35313,59 @@
         "published": "2026-12-07T07:22:06+00:00",
         "title": "Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors",
         "updated": "2026-12-07T07:22:06+00:00",
+        "version_id": "2612.10489v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "microscopy"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.10489v1"
       },
       "rule_hits": [
@@ -35370,6 +35425,11 @@
         "version_id": "2612.10489v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-08T17:50:11.624190+00:00",
+        "run_id": "20261208T175011Z-096a0738",
+        "stage": "selection"
+      },
       "versions": [
         "2612.10489v1"
       ]
