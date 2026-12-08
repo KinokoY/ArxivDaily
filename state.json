@@ -35510,7 +35510,9 @@
       ]
     },
     "2612.10922": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-08T17:50:11.624190+00:00",
@@ -35529,6 +35531,49 @@
         "published": "2026-12-07T12:13:59+00:00",
         "title": "PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation",
         "updated": "2026-12-07T12:13:59+00:00",
+        "version_id": "2612.10922v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MLLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.10922v1"
       },
       "rule_hits": [
@@ -35578,6 +35623,11 @@
         "version_id": "2612.10922v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-08T17:50:11.624190+00:00",
+        "run_id": "20261208T175011Z-096a0738",
+        "stage": "selection"
+      },
       "versions": [
         "2612.10922v1"
       ]
