@@ -9,7 +9,7 @@
 | 2026-12-09 | PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation | PR-Agent：一种基于提案到解决推理的协作多智能体系统用于少样本医学图像分割 | [arXiv 2612.10922v1](https://arxiv.org/abs/2612.10922v1) |
 | 2026-12-09 | SAM2Seq: Object-Aware Multi-Path Reasoning for Few-Shot Medical Image Segmentation | SAM2Seq：面向少样本医学图像分割的对象感知多路径推理 | [arXiv 2612.10572v1](https://arxiv.org/abs/2612.10572v1) |
 | 2026-12-09 | Rethinking Connectome Proofreading: An Evidence-Gathering Vision-Language Agent Surpasses Trained Detectors | 重新思考连接组校订：一种证据收集的视觉语言智能体超越训练过的检测器 | [arXiv 2612.10489v1](https://arxiv.org/abs/2612.10489v1) |
-| 2026-12-09 | Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization | 待翻译 | [arXiv 2612.09842v1](https://arxiv.org/abs/2612.09842v1) |
+| 2026-12-09 | Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization | 锚定基础先验：通过目标支撑正则化实现可信的低标注脑肿瘤分割 | [arXiv 2612.09842v1](https://arxiv.org/abs/2612.09842v1) |
 | 2026-12-09 | MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context | 待翻译 | [arXiv 2612.09594v1](https://arxiv.org/abs/2612.09594v1) |
 | 2026-12-09 | SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities | 待翻译 | [arXiv 2612.09474v1](https://arxiv.org/abs/2612.09474v1) |
 | 2026-12-09 | SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection | 待翻译 | [arXiv 2612.08905v1](https://arxiv.org/abs/2612.08905v1) |
