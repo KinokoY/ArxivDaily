@@ -13,7 +13,7 @@
 | 2026-12-09 | MedSegHarness: A Harness for Direct and Interactive Cardiac Segmentation with Slice and Phase Context | MedSegHarness：一个利用切片和相位上下文进行直接与交互式心脏分割的测试框架 | [arXiv 2612.09594v1](https://arxiv.org/abs/2612.09594v1) |
 | 2026-12-09 | SAMCAD: Text-guided understanding of CAD Drawings across raster and vector modalities | SAMCAD：跨栅格与矢量模态的CAD图纸文本引导理解 | [arXiv 2612.09474v1](https://arxiv.org/abs/2612.09474v1) |
 | 2026-12-09 | SAMTeacher: Student-Conditioned Online Pseudo-Label Regeneration for Weakly Supervised Camouflaged Object Detection | SAMTeacher：面向弱监督伪装目标检测的学生条件在线伪标签再生成 | [arXiv 2612.08905v1](https://arxiv.org/abs/2612.08905v1) |
-| 2026-12-09 | Foundation Model Challenge for Ultrasound Image Analysis | 待翻译 | [arXiv 2612.08724v1](https://arxiv.org/abs/2612.08724v1) |
+| 2026-12-09 | Foundation Model Challenge for Ultrasound Image Analysis | 超声图像分析的基础模型挑战 | [arXiv 2612.08724v1](https://arxiv.org/abs/2612.08724v1) |
 | 2026-12-08 | Agent One Technical Report | Agent One 技术报告 | [arXiv 2612.07771v1](https://arxiv.org/abs/2612.07771v1) |
 | 2026-12-08 | VLPolypSeg: Video-Level Weakly Supervised Polyp Segmentation in Colonoscopy Videos | VLPolypSeg：结肠镜视频中的视频级弱监督息肉分割 | [arXiv 2612.07183v1](https://arxiv.org/abs/2612.07183v1) |
 | 2026-12-08 | Prompts When You Need Them: Failure-Aware Prompting for Automatic Video Segmentation in the Wild | 按需提示：面向野外自动视频分割的故障感知提示 | [arXiv 2612.06839v1](https://arxiv.org/abs/2612.06839v1) |
