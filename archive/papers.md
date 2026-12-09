@@ -4,6 +4,9 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-10 | 3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation | 待翻译 | [arXiv 2612.13244v1](https://arxiv.org/abs/2612.13244v1) |
+| 2026-12-10 | TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation | 待翻译 | [arXiv 2612.12627v1](https://arxiv.org/abs/2612.12627v1) |
+| 2026-12-10 | SurgReasoner: Surgical Reasoning Segmentation with Dynamic Difficulty-Aware Reinforcement Learning | 待翻译 | [arXiv 2612.09724v1](https://arxiv.org/abs/2612.09724v1) |
 | 2026-12-09 | QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution | QuestSeg：通过自我进化学习提问与回答以实现推理分割 | [arXiv 2612.11670v1](https://arxiv.org/abs/2612.11670v1) |
 | 2026-12-09 | MedGRES: Generalized Referring Expression Segmentation of Anatomy in CT and MRI | MedGRES：CT 与 MRI 解剖结构的广义指代表达分割 | [arXiv 2612.11265v1](https://arxiv.org/abs/2612.11265v1) |
 | 2026-12-09 | PR-Agent: A Collaborative Multi-Agent System with Proposal-to-Resolution Reasoning for Few-Shot Medical Image Segmentation | PR-Agent：一种基于提案到解决推理的协作多智能体系统用于少样本医学图像分割 | [arXiv 2612.10922v1](https://arxiv.org/abs/2612.10922v1) |
