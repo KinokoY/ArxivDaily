@@ -9399,9 +9399,16 @@
       "content_hash": "3107f0d4889ff4ff4e3a5415df08ba41e97116e56682c5e732616e6b5b524a89",
       "created_at": "2026-12-09T20:10:08.175530+00:00",
       "day": "2026-12-10",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "74315631",
+        "status": "confirmed"
+      },
       "digest_id": "20261209T201008Z-14a9926a-3107f0d4889f",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/15",
+      "finished_at": "2026-12-09T20:16:27.255605+00:00",
       "items": [
         {
           "modules": [
@@ -9701,7 +9708,7 @@
       },
       "run_id": "20261209T201008Z-14a9926a",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -37515,7 +37522,6 @@
       ]
     },
     "2612.09724": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37549,7 +37555,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -37572,7 +37578,6 @@
         "updated": "2026-12-06T13:39:02+00:00",
         "version_id": "2612.09724v1"
       },
-      "pending_digest": "20261209T201008Z-14a9926a-3107f0d4889f",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -37904,7 +37909,7 @@
         "source": "matched",
         "version_id": "2612.09724v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "SurgReasoner：基于动态难度感知强化学习的手术推理分割",
       "translation": {
         "abstract_zh": "手术推理分割要求模型从隐含的临床查询中推断目标器械或解剖结构，并生成像素级掩码。这一设定远比类别级手术分割更具挑战性，因为目标是由功能角色、空间关系或解剖交互来指定的，而非显式类别名称。它也暴露了现有基于强化学习的视觉定位方法的一个关键局限：标准奖励归一化往往对临床重要的困难样本（如小器械、被遮挡器官）优化不足。为解决这一问题，我们提出了SurgSeg-14K，一个手术推理分割基准，包含跨七个手术场景和30个细粒度类别的超过14K图像-掩码对。每个样本将隐含临床查询与二值掩码、空间标注和推理轨迹相关联。我们进一步提出了SurgReasoner，将任务分解为两个阶段：用于空间提示生成的临床查询解释，以及使用冻结分割模型基于提示的掩码生成。为改进空间推理的强化学习，我们引入了一种动态难度感知重加权策略，结合内在目标难度与rollout正确性，使训练能够聚焦于具有挑战性的目标。在SurgSeg-14K上的实验表明，SurgReasoner大幅优于最强的定位基线，尤其在困难样本上取得了一致性增益，这为通向推理驱动的手术视觉感知提供了一条切实路径。",
@@ -39436,7 +39441,6 @@
       ]
     },
     "2612.12627": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -39474,7 +39478,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -39502,7 +39506,6 @@
         "updated": "2026-12-08T07:30:01+00:00",
         "version_id": "2612.12627v1"
       },
-      "pending_digest": "20261209T201008Z-14a9926a-3107f0d4889f",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -39628,7 +39631,7 @@
         "source": "matched",
         "version_id": "2612.12627v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "TopoPath-Zero：面向无标签组织病理学组织分割的拓扑约束多视觉-语言推理",
       "translation": {
         "abstract_zh": "零样本组织病理学组织分割降低了对昂贵像素级标注的依赖，使其对可扩展的计算病理学具有重要价值。然而，现有基于VLM的方法难以应对形态学和染色变异，常产生碎片化掩码、混淆相似组织并遗漏肿瘤相关间质。为应对这些挑战，我们提出TopoPath-Zero，一种用于无标签组织病理学组织分割的免训练多VLM推理框架。具体而言，多VLM语义仲裁通过固定类别感知路由整合来自病理学VLM的互补零样本预测，在无目标监督的情况下减少模型特定的语义偏差。为恢复形态学上合理的组织结构，染色-拓扑精炼结合H\\&E染色线索、图像自适应类别原型和多尺度超像素，以保守方式校正局部不一致区域。最后，源感知双DINO救援利用冻结的DINO特征空间，通过源依赖转换规则和病理学合理性门控恢复遗漏的间质区域，随后进行类别感知拓扑清理。在LUAD-HistoSeg和GCSS-WSSS上的实验表明，TopoPath-Zero优于现有零样本分割方法。",
