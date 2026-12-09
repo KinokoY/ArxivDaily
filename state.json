@@ -39191,11 +39191,8 @@
         "version_id": "2612.13244v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-09T20:10:08.175530+00:00",
-        "run_id": "20261209T201008Z-14a9926a",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "基于最小上下文标注的3D少样本医学图像分割",
       "versions": [
         "2612.13244v1"
       ]

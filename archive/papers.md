@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-10 | 3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation | 待翻译 | [arXiv 2612.13244v1](https://arxiv.org/abs/2612.13244v1) |
+| 2026-12-10 | 3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation | 基于最小上下文标注的3D少样本医学图像分割 | [arXiv 2612.13244v1](https://arxiv.org/abs/2612.13244v1) |
 | 2026-12-10 | TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation | TopoPath-Zero：面向无标签组织病理学组织分割的拓扑约束多视觉-语言推理 | [arXiv 2612.12627v1](https://arxiv.org/abs/2612.12627v1) |
 | 2026-12-10 | SurgReasoner: Surgical Reasoning Segmentation with Dynamic Difficulty-Aware Reinforcement Learning | SurgReasoner：基于动态难度感知强化学习的手术推理分割 | [arXiv 2612.09724v1](https://arxiv.org/abs/2612.09724v1) |
 | 2026-12-09 | QuestSeg: Learning to Ask and Answer for Reasoning Segmentation Through Self-Evolution | QuestSeg：通过自我进化学习提问与回答以实现推理分割 | [arXiv 2612.11670v1](https://arxiv.org/abs/2612.11670v1) |
