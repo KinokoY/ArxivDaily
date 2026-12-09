@@ -12979,6 +12979,8 @@
       },
       "2026-12-10": {
         "created_at": "2026-12-09T20:16:13.964009+00:00",
+        "node_id": "I_kwDOU5T3Lc8AAAABm5Bn2Q",
+        "number": 15,
         "papers": {
           "2612.09724": {
             "rule_trace": {
@@ -13204,7 +13206,8 @@
             "vote": "pending"
           }
         },
-        "status": "open"
+        "status": "open",
+        "url": "https://github.com/KinokoY/ArxivDaily/issues/15"
       }
     },
     "repository": "KinokoY/ArxivDaily"
