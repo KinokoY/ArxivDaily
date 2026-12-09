@@ -12976,6 +12976,235 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/14"
+      },
+      "2026-12-10": {
+        "created_at": "2026-12-09T20:16:13.964009+00:00",
+        "papers": {
+          "2612.09724": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "clinical"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "anatomical"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "surgical"
+                      }
+                    ],
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "visual grounding"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "spatial reasoning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "visual grounding"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "spatial reasoning"
+                      }
+                    ],
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "visual grounding"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "spatial reasoning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.09724v1"
+            },
+            "title": "SurgReasoner: Surgical Reasoning Segmentation with Dynamic Difficulty-Aware Reinforcement Learning",
+            "title_zh": "SurgReasoner：基于动态难度感知强化学习的手术推理分割",
+            "url": "https://arxiv.org/abs/2612.09724v1",
+            "vote": "pending"
+          },
+          "2612.12627": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "pathology"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "tumor"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "histopathology"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "VLM"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.12627v1"
+            },
+            "title": "TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation",
+            "title_zh": "TopoPath-Zero：面向无标签组织病理学组织分割的拓扑约束多视觉-语言推理",
+            "url": "https://arxiv.org/abs/2612.12627v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
