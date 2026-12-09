@@ -237,7 +237,7 @@
       "created_at": "2026-12-08T17:50:11.624190+00:00"
     },
     "20261209T201008Z-14a9926a-3107f0d4889f": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-09T20:10:08.175530+00:00"
     }
   },
@@ -787,10 +787,12 @@
     "2026-12-10": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261209T201008Z-14a9926a-3107f0d4889f"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -9388,6 +9390,8 @@
     "20261209T201008Z-14a9926a-3107f0d4889f": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/10/20261209T201008Z-14a9926a-3107f0d4889f.md",
+      "attempt_run": "20261209T201008Z-14a9926a",
+      "attempt_started": "2026-12-09T20:16:22.595410+00:00",
       "chain_root": "20261209T201008Z-14a9926a-3107f0d4889f",
       "chain_roots": [
         "20261209T201008Z-14a9926a-3107f0d4889f"
@@ -9689,6 +9693,7 @@
         }
       ],
       "notification_hash": "3c03e0996722777d1bc293c6adeea89d64b75e038b3a75ce8a45b66b71268e0b",
+      "quota_day": "2026-12-10",
       "recovery_of": [],
       "rendered": {
         "2612.09724": "rendered_inline_translation",
@@ -9696,7 +9701,7 @@
       },
       "run_id": "20261209T201008Z-14a9926a",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -37510,6 +37515,7 @@
       ]
     },
     "2612.09724": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -37535,7 +37541,18 @@
           "摘要未提供理论分析或跨任务迁移证据，仅报告在SurgSeg-14K上的实验增益"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261209T201008Z-14a9926a-3107f0d4889f",
+      "events": [
+        {
+          "at": "2026-12-09T20:16:22.595410+00:00",
+          "digest_id": "20261209T201008Z-14a9926a-3107f0d4889f",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-09T20:10:08.175530+00:00",
       "intended_tier": "translation",
@@ -37555,6 +37572,7 @@
         "updated": "2026-12-06T13:39:02+00:00",
         "version_id": "2612.09724v1"
       },
+      "pending_digest": "20261209T201008Z-14a9926a-3107f0d4889f",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -39418,6 +39436,7 @@
       ]
     },
     "2612.12627": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -39447,7 +39466,18 @@
           "未确认该方法与语言指令/隐含请求式推理分割任务的直接关系。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261209T201008Z-14a9926a-3107f0d4889f",
+      "events": [
+        {
+          "at": "2026-12-09T20:16:22.595410+00:00",
+          "digest_id": "20261209T201008Z-14a9926a-3107f0d4889f",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-09T20:10:08.175530+00:00",
       "intended_tier": "translation",
@@ -39472,6 +39502,7 @@
         "updated": "2026-12-08T07:30:01+00:00",
         "version_id": "2612.12627v1"
       },
+      "pending_digest": "20261209T201008Z-14a9926a-3107f0d4889f",
       "presentation_modules": [
         "title",
         "title_translation",
