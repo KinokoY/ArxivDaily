@@ -1,0 +1,310 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/10/20261209T201008Z-14a9926a-3107f0d4889f.md",
+  "chain_roots": [
+    "20261209T201008Z-14a9926a-3107f0d4889f"
+  ],
+  "content_hash": "3107f0d4889ff4ff4e3a5415df08ba41e97116e56682c5e732616e6b5b524a89",
+  "day": "2026-12-10",
+  "digest_id": "20261209T201008Z-14a9926a-3107f0d4889f",
+  "empty": false,
+  "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/15",
+  "items": [
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Zero-shot histopathology tissue segmentation reduces dependence on costly pixel-level annotations, making it valuable for scalable computational pathology. However, existing VLM-based methods struggle with morphological and staining variations, often producing fragmented masks, confusing similar tissues, and missing tumor-associated stroma. To address these challenges, we propose TopoPath-Zero, a training-free multi-VLM reasoning framework for label-free histopathology tissue segmentation. Specifically, Multi-VLM Semantic Arbitration integrates complementary zero-shot predictions from pathology VLMs through fixed class-aware routing, reducing model-specific semantic bias without target supervision. To restore morphologically plausible tissue structures, Stain-Topology Refinement combines H\\&E stain cues, image-adaptive class prototypes, and multi-scale superpixels to conservatively correct locally inconsistent regions. Finally, Source-Aware Dual-DINO Rescue exploits frozen DINO feature spaces to recover missed stromal regions using source-dependent conversion rules and pathology plausibility gates, followed by class-aware topology cleanup. Experiments on LUAD-HistoSeg and GCSS-WSSS demonstrate that TopoPath-Zero outperforms existing zero-shot segmentation methods.",
+        "authors": [
+          "Guodong Pan",
+          "Hualong Zhang",
+          "Zihan Huan",
+          "Siyang Feng",
+          "Yang Zheng",
+          "Rushi Lan",
+          "Xipeng Pan"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.12627v1",
+        "published": "2026-12-08T07:30:01+00:00",
+        "title": "TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation",
+        "updated": "2026-12-08T07:30:01+00:00",
+        "version_id": "2612.12627v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "pathology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "histopathology"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.12627v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "零样本组织病理学组织分割降低了对昂贵像素级标注的依赖，使其对可扩展的计算病理学具有重要价值。然而，现有基于VLM的方法难以应对形态学和染色变异，常产生碎片化掩码、混淆相似组织并遗漏肿瘤相关间质。为应对这些挑战，我们提出TopoPath-Zero，一种用于无标签组织病理学组织分割的免训练多VLM推理框架。具体而言，多VLM语义仲裁通过固定类别感知路由整合来自病理学VLM的互补零样本预测，在无目标监督的情况下减少模型特定的语义偏差。为恢复形态学上合理的组织结构，染色-拓扑精炼结合H\\&E染色线索、图像自适应类别原型和多尺度超像素，以保守方式校正局部不一致区域。最后，源感知双DINO救援利用冻结的DINO特征空间，通过源依赖转换规则和病理学合理性门控恢复遗漏的间质区域，随后进行类别感知拓扑清理。在LUAD-HistoSeg和GCSS-WSSS上的实验表明，TopoPath-Zero优于现有零样本分割方法。",
+        "title_zh": "TopoPath-Zero：面向无标签组织病理学组织分割的拓扑约束多视觉-语言推理"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Surgical reasoning segmentation requires a model to infer the target instrument or anatomical structure from an implicit clinical query and produce a pixel-level mask. This setting is far more challenging than category-level surgical segmentation, as targets are specified by functional role, spatial relation, or anatomical interaction rather than explicit class names. It also exposes a key limitation of existing reinforcement learning-based visual grounding methods: standard reward normalization tends to under-optimize clinically important hard samples, such as small instruments, occluded organs. To address this, we introduce SurgSeg-14K, a surgical reasoning segmentation benchmark with over 14K image-mask pairs across seven surgical scenarios and 30 fine-grained categories. Each sample links an implicit clinical query to a binary mask, spatial annotations, and a reasoning trajectory. We further propose SurgReasoner, which decomposes the task into two stages: clinical query interpretation for spatial prompt generation, and prompt-based mask generation with a frozen segmentation model. To improve reinforcement learning for spatial reasoning, we introduce a dynamic difficulty-aware reweighting strategy that combines intrinsic target difficulty with rollout correctness, enabling training to focus on challenging targets. Experiments on SurgSeg-14K show that SurgReasoner outperforms the strongest grounding baseline by large margins, with consistent gains especially on hard samples, suggesting a practical path toward reasoning-driven surgical visual perception.",
+        "authors": [
+          "Dong Zhang",
+          "Cheng Xue"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.09724v1",
+        "published": "2026-12-06T13:39:02+00:00",
+        "title": "SurgReasoner: Surgical Reasoning Segmentation with Dynamic Difficulty-Aware Reinforcement Learning",
+        "updated": "2026-12-06T13:39:02+00:00",
+        "version_id": "2612.09724v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "medical_reasoning",
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "surgical"
+                }
+              ],
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "spatial reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "spatial reasoning"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "spatial reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.09724v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "手术推理分割要求模型从隐含的临床查询中推断目标器械或解剖结构，并生成像素级掩码。这一设定远比类别级手术分割更具挑战性，因为目标是由功能角色、空间关系或解剖交互来指定的，而非显式类别名称。它也暴露了现有基于强化学习的视觉定位方法的一个关键局限：标准奖励归一化往往对临床重要的困难样本（如小器械、被遮挡器官）优化不足。为解决这一问题，我们提出了SurgSeg-14K，一个手术推理分割基准，包含跨七个手术场景和30个细粒度类别的超过14K图像-掩码对。每个样本将隐含临床查询与二值掩码、空间标注和推理轨迹相关联。我们进一步提出了SurgReasoner，将任务分解为两个阶段：用于空间提示生成的临床查询解释，以及使用冻结分割模型基于提示的掩码生成。为改进空间推理的强化学习，我们引入了一种动态难度感知重加权策略，结合内在目标难度与rollout正确性，使训练能够聚焦于具有挑战性的目标。在SurgSeg-14K上的实验表明，SurgReasoner大幅优于最强的定位基线，尤其在困难样本上取得了一致性增益，这为通向推理驱动的手术视觉感知提供了一条切实路径。",
+        "title_zh": "SurgReasoner：基于动态难度感知强化学习的手术推理分割"
+      }
+    }
+  ],
+  "notification_hash": "3c03e0996722777d1bc293c6adeea89d64b75e038b3a75ce8a45b66b71268e0b",
+  "recovery_of": [],
+  "rendered": {
+    "2612.09724": "rendered_inline_translation",
+    "2612.12627": "rendered_inline_translation"
+  },
+  "run_id": "20261209T201008Z-14a9926a",
+  "schema_version": 1
+}
