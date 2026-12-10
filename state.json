@@ -40062,7 +40062,9 @@
       ]
     },
     "2612.14147": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
@@ -40080,6 +40082,46 @@
         "published": "2026-12-09T01:17:17+00:00",
         "title": "Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization",
         "updated": "2026-12-09T01:17:17+00:00",
+        "version_id": "2612.14147v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM 2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.14147v1"
       },
       "rule_hits": [
@@ -40126,6 +40168,11 @@
         "version_id": "2612.14147v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-10T22:07:08.608694+00:00",
+        "run_id": "20261210T220708Z-91059c75",
+        "stage": "selection"
+      },
       "versions": [
         "2612.14147v1"
       ]
