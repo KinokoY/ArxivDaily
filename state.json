@@ -39939,6 +39939,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Segmenting pulmonary infections from chest radiographs is challenging due to the graded and spatially heterogeneous nature of tissue involvement. We propose Radial Fuzzy (RaF) Network, a multimodal text-guided segmentation method that incorporates fuzzy reasoning to model uncertainty during cross-modal fusion. The architecture introduces a Deep State Space Token Mixer that adapts clinical text embeddings to each decoder resolution using stacked selective state space layers, enabling resolution-aware semantic alignment. To capture spatially varying infection patterns, we design Fuzzy Radial Routing Attention, which estimates token-level graded regional memberships via learnable radial basis functions and softly routes features between global linear attention and local depthwise convolution. These components are integrated within a Multimodal Fuzzy Fusion block to facilitate uncertainty-aware cross-modal interaction throughout decoding. Multiscale visual features are extracted using a self-supervised pretrained ConvNeXt backbone, and spatial resolution is progressively restored through transposed convolution and subpixel rearrangement. Extensive experiments on benchmark chest X-ray datasets demonstrate that RaF Network consistently outperforms competitive text-guided and deterministic baselines, achieving State-of-the-Art (SoTA) performance across standard segmentation metrics.",
@@ -39958,6 +39959,17 @@
         "updated": "2026-12-08T21:17:14+00:00",
         "version_id": "2612.13987v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -40072,7 +40084,7 @@
         "source": "matched",
         "version_id": "2612.13987v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.13987v1"
       ]
@@ -40131,6 +40143,18 @@
         "updated": "2026-12-08T22:26:59+00:00",
         "version_id": "2612.14050v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning",
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -40360,6 +40384,17 @@
         "updated": "2026-12-09T01:17:17+00:00",
         "version_id": "2612.14147v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
