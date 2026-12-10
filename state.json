@@ -241,7 +241,7 @@
       "created_at": "2026-12-09T20:10:08.175530+00:00"
     },
     "20261210T220708Z-91059c75-77c7d0744ef2": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-10T22:07:08.608694+00:00"
     }
   },
@@ -801,10 +801,12 @@
     "2026-12-11": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261210T220708Z-91059c75-77c7d0744ef2"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -9725,6 +9727,8 @@
     "20261210T220708Z-91059c75-77c7d0744ef2": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/11/20261210T220708Z-91059c75-77c7d0744ef2.md",
+      "attempt_run": "20261210T220708Z-91059c75",
+      "attempt_started": "2026-12-10T22:14:42.137710+00:00",
       "chain_root": "20261210T220708Z-91059c75-77c7d0744ef2",
       "chain_roots": [
         "20261210T220708Z-91059c75-77c7d0744ef2"
@@ -10326,6 +10330,7 @@
         }
       ],
       "notification_hash": "2b516db300ac8dc2a727e4f8a788246047bc0f8980f9a0414c8594f5c6356cc9",
+      "quota_day": "2026-12-11",
       "recovery_of": [],
       "rendered": {
         "2612.13964": "rendered_inline_translation",
@@ -10337,7 +10342,7 @@
       },
       "run_id": "20261210T220708Z-91059c75",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -40825,6 +40830,7 @@
       ]
     },
     "2612.13964": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -40851,7 +40857,18 @@
           "未发现 RL 或 DPO 作为方法贡献的证据。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261210T220708Z-91059c75-77c7d0744ef2",
+      "events": [
+        {
+          "at": "2026-12-10T22:14:42.137710+00:00",
+          "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
@@ -40871,6 +40888,7 @@
         "updated": "2026-12-08T20:52:05+00:00",
         "version_id": "2612.13964v1"
       },
+      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -40965,6 +40983,7 @@
       ]
     },
     "2612.13987": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -40992,7 +41011,18 @@
           "Are there reasoning-specific supervision, evaluation, or interpretability analyses beyond standard segmentation metrics?"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261210T220708Z-91059c75-77c7d0744ef2",
+      "events": [
+        {
+          "at": "2026-12-10T22:14:42.137710+00:00",
+          "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
@@ -41015,6 +41045,7 @@
         "updated": "2026-12-08T21:17:14+00:00",
         "version_id": "2612.13987v1"
       },
+      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -41554,6 +41585,7 @@
       ]
     },
     "2612.14475": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -41583,7 +41615,18 @@
           "摘要未说明是否与病理学家标注或临床工作流进行系统评估。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261210T220708Z-91059c75-77c7d0744ef2",
+      "events": [
+        {
+          "at": "2026-12-10T22:14:42.137710+00:00",
+          "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
@@ -41606,6 +41649,7 @@
         "updated": "2026-12-09T07:15:47+00:00",
         "version_id": "2612.14475v1"
       },
+      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -41896,6 +41940,7 @@
       ]
     },
     "2612.14557": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -41925,7 +41970,18 @@
           "No theoretical justification for the optimization objective is provided in the abstract."
         ]
       },
-      "events": [],
+      "delivery_chain": "20261210T220708Z-91059c75-77c7d0744ef2",
+      "events": [
+        {
+          "at": "2026-12-10T22:14:42.137710+00:00",
+          "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
@@ -41948,6 +42004,7 @@
         "updated": "2026-12-09T08:28:42+00:00",
         "version_id": "2612.14557v1"
       },
+      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -42108,6 +42165,7 @@
       ]
     },
     "2612.14575": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -42135,7 +42193,18 @@
           "未确认该方法迁移到医学影像推理分割的可行性"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261210T220708Z-91059c75-77c7d0744ef2",
+      "events": [
+        {
+          "at": "2026-12-10T22:14:42.137710+00:00",
+          "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
@@ -42159,6 +42228,7 @@
         "updated": "2026-12-09T08:42:01+00:00",
         "version_id": "2612.14575v1"
       },
+      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -42251,6 +42321,7 @@
       ]
     },
     "2612.14860": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -42277,7 +42348,18 @@
           "摘要未确认该指令条件定位流程能否迁移到医学推理分割。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261210T220708Z-91059c75-77c7d0744ef2",
+      "events": [
+        {
+          "at": "2026-12-10T22:14:42.137710+00:00",
+          "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
@@ -42300,6 +42382,7 @@
         "updated": "2026-12-09T12:07:50+00:00",
         "version_id": "2612.14860v1"
       },
+      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
