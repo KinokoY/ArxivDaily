@@ -39793,9 +39793,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Tool-calling agents depend on visual predictions for downstream reasoning and action, yet language-grounded segmenters can return confidently incorrect masks, including masks of the wrong object.",
+          "We introduce an independent multimodal large language model (MLLM)-based auditor that estimates mask IoU from the image, referring expression, and candidate mask alone, without generator-specific information."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文研究通用图像中语言接地分割的掩码验证，提出独立 MLLM 审计器估计候选掩码 IoU，以检测置信但错误的掩码并改善下游智能体任务。其贡献不涉及医学影像、RL/DPO 或可迁移的传统分割优化目标理论；与通用语言接地/推理分割相关，但仅适合作为轻量清单条目。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 56,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未明确该任务属于复杂推理分割，还是主要面向指代表达分割的掩码验证。",
+          "未确认审计器是否包含除 IoU 估计外的显式空间或组合推理机制。",
+          "未发现 RL 或 DPO 作为方法贡献的证据。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Tool-calling agents depend on visual predictions for downstream reasoning and action, yet language-grounded segmenters can return confidently incorrect masks, including masks of the wrong object. This creates a verification problem at deployment: determine whether a candidate mask accurately covers the intended object without access to ground truth. We introduce an independent multimodal large language model (MLLM)-based auditor that estimates mask IoU from the image, referring expression, and candidate mask alone, without generator-specific information. On actual segmentation-model outputs, our task-trained 7B auditor outperforms native confidence scores, learned baselines, and general-purpose MLLMs used as zero-shot IoU judges. We further show that explicitly supplying a grounding signal derived from the original backbone's language-conditioned attention improves verification beyond fine-tuning alone. Trained on masks from a single segmentation model, the auditor also generalizes without retraining to unseen generators and datasets with more complex referring expressions. To evaluate its impact on downstream tasks, we use the auditor to check segmentation masks produced by SpatialClaw, rejecting unreliable masks and prompting the agent to try again. After additional fine-tuning on VISOR training data, the auditor improves hand-object contact task success from 39.8% to 47.4%, without retraining the agent. These results demonstrate that independent, language-aware mask verification can improve both the reliability of segmentation outputs and their use in downstream agentic tasks. Code: https://github.com/ParsaKhani/beyond-mask-confidence",
         "authors": [
@@ -39844,6 +39867,7 @@
         "source": "matched",
         "version_id": "2612.13964v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -39880,12 +39904,7 @@
         "source": "matched",
         "version_id": "2612.13964v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-10T22:07:08.608694+00:00",
-        "run_id": "20261210T220708Z-91059c75",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.13964v1"
       ]
