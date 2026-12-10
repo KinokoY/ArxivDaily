@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-11 | MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization | MoSMaVL：基于运动感知视觉-语言定位的运动目标分割 | [arXiv 2612.14860v1](https://arxiv.org/abs/2612.14860v1) |
-| 2026-12-11 | Code-Native Visual Intelligence | 待翻译 | [arXiv 2612.14575v1](https://arxiv.org/abs/2612.14575v1) |
+| 2026-12-11 | Code-Native Visual Intelligence | 代码原生视觉智能 | [arXiv 2612.14575v1](https://arxiv.org/abs/2612.14575v1) |
 | 2026-12-11 | PathClick: Segmenting Every Instance in Pathology Images by Learning Where to Click | 待翻译 | [arXiv 2612.14557v1](https://arxiv.org/abs/2612.14557v1) |
 | 2026-12-11 | FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs | 待翻译 | [arXiv 2612.14475v1](https://arxiv.org/abs/2612.14475v1) |
 | 2026-12-11 | Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization | 待翻译 | [arXiv 2612.14147v1](https://arxiv.org/abs/2612.14147v1) |
