@@ -40454,7 +40454,9 @@
       ]
     },
     "2612.14860": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
@@ -40474,6 +40476,51 @@
         "published": "2026-12-09T12:07:50+00:00",
         "title": "MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization",
         "updated": "2026-12-09T12:07:50+00:00",
+        "version_id": "2612.14860v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.14860v1"
       },
       "rule_hits": [
@@ -40525,6 +40572,11 @@
         "version_id": "2612.14860v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-10T22:07:08.608694+00:00",
+        "run_id": "20261210T220708Z-91059c75",
+        "stage": "selection"
+      },
       "versions": [
         "2612.14860v1"
       ]
