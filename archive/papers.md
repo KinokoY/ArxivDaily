@@ -10,7 +10,7 @@
 | 2026-12-11 | FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs | FociAgent：一种以像素落地程序回答全切片请求的视觉语言智能体 | [arXiv 2612.14475v1](https://arxiv.org/abs/2612.14475v1) |
 | 2026-12-11 | Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization | 待翻译 | [arXiv 2612.14147v1](https://arxiv.org/abs/2612.14147v1) |
 | 2026-12-11 | GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion | 待翻译 | [arXiv 2612.14050v1](https://arxiv.org/abs/2612.14050v1) |
-| 2026-12-11 | Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation | 待翻译 | [arXiv 2612.13987v1](https://arxiv.org/abs/2612.13987v1) |
+| 2026-12-11 | Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation | 基于模糊径向集的路由学习用于文本引导分割 | [arXiv 2612.13987v1](https://arxiv.org/abs/2612.13987v1) |
 | 2026-12-11 | Beyond Mask Confidence: Independent Multimodal Verification for Language-Grounded Segmentation | 待翻译 | [arXiv 2612.13964v1](https://arxiv.org/abs/2612.13964v1) |
 | 2026-12-10 | 3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation | 基于最小上下文标注的3D少样本医学图像分割 | [arXiv 2612.13244v1](https://arxiv.org/abs/2612.13244v1) |
 | 2026-12-10 | TopoPath-Zero: Topology-Constrained Multi-Vision-Language Reasoning for Label-Free Histopathology Tissue Segmentation | TopoPath-Zero：面向无标签组织病理学组织分割的拓扑约束多视觉-语言推理 | [arXiv 2612.12627v1](https://arxiv.org/abs/2612.12627v1) |
