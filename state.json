@@ -40390,7 +40390,9 @@
       ]
     },
     "2612.14575": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
@@ -40411,6 +40413,38 @@
         "published": "2026-12-09T08:42:01+00:00",
         "title": "Code-Native Visual Intelligence",
         "updated": "2026-12-09T08:42:01+00:00",
+        "version_id": "2612.14575v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.14575v1"
       },
       "rule_hits": [
@@ -40449,6 +40483,11 @@
         "version_id": "2612.14575v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-10T22:07:08.608694+00:00",
+        "run_id": "20261210T220708Z-91059c75",
+        "stage": "selection"
+      },
       "versions": [
         "2612.14575v1"
       ]
