@@ -39937,7 +39937,9 @@
       ]
     },
     "2612.14050": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
@@ -39963,6 +39965,93 @@
         "published": "2026-12-08T22:26:59+00:00",
         "title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
         "updated": "2026-12-08T22:26:59+00:00",
+        "version_id": "2612.14050v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "text-guided segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MedSAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.14050v1"
       },
       "rule_hits": [
@@ -40057,6 +40146,11 @@
         "version_id": "2612.14050v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-10T22:07:08.608694+00:00",
+        "run_id": "20261210T220708Z-91059c75",
+        "stage": "selection"
+      },
       "versions": [
         "2612.14050v1"
       ]
