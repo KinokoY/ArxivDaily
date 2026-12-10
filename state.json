@@ -39851,7 +39851,9 @@
       ]
     },
     "2612.13987": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
@@ -39871,6 +39873,61 @@
         "published": "2026-12-08T21:17:14+00:00",
         "title": "Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation",
         "updated": "2026-12-08T21:17:14+00:00",
+        "version_id": "2612.13987v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "X-ray"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "text-guided segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.13987v1"
       },
       "rule_hits": [
@@ -39932,6 +39989,11 @@
         "version_id": "2612.13987v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-10T22:07:08.608694+00:00",
+        "run_id": "20261210T220708Z-91059c75",
+        "stage": "selection"
+      },
       "versions": [
         "2612.13987v1"
       ]
