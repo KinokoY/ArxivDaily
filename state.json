@@ -793,6 +793,14 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-11": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -41171,7 +41179,8 @@
     },
     "2612.14860": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -41324,6 +41333,11 @@
         "version_id": "2612.14860v1"
       },
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-10T22:07:08.608694+00:00",
+        "run_id": "20261210T220708Z-91059c75",
+        "stage": "translation"
+      },
       "versions": [
         "2612.14860v1"
       ]
