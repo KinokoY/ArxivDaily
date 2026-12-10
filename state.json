@@ -13549,6 +13549,409 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/15"
+      },
+      "2026-12-11": {
+        "created_at": "2026-12-10T22:14:33.779105+00:00",
+        "papers": {
+          "2612.13964": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "title"
+                        ],
+                        "keyword": "grounded segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.13964v1"
+            },
+            "title": "Beyond Mask Confidence: Independent Multimodal Verification for Language-Grounded Segmentation",
+            "title_zh": "超越掩码置信度：用于语言引导分割的独立多模态验证",
+            "url": "https://arxiv.org/abs/2612.13964v1",
+            "vote": "pending"
+          },
+          "2612.13987": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "clinical"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "X-ray"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmenting"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "text-guided segmentation"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.13987v1"
+            },
+            "title": "Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation",
+            "title_zh": "基于模糊径向集的路由学习用于文本引导分割",
+            "url": "https://arxiv.org/abs/2612.13987v1",
+            "vote": "pending"
+          },
+          "2612.14475": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "whole slide image"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "whole-slide image"
+                      }
+                    ],
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "visual reasoning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation mask"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "whole slide image"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "whole-slide image"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation mask"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "visual reasoning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation mask"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.14475v1"
+            },
+            "title": "FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs",
+            "title_zh": "FociAgent：一种以像素落地程序回答全切片请求的视觉语言智能体",
+            "url": "https://arxiv.org/abs/2612.14475v1",
+            "vote": "pending"
+          },
+          "2612.14557": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "pathology"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "title"
+                        ],
+                        "keyword": "segmenting"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "instance segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "VLM"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.14557v1"
+            },
+            "title": "PathClick: Segmenting Every Instance in Pathology Images by Learning Where to Click",
+            "title_zh": "PathClick：通过学习点击位置分割病理图像中的每个实例",
+            "url": "https://arxiv.org/abs/2612.14557v1",
+            "vote": "pending"
+          },
+          "2612.14575": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "reasoning segmentation"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.14575v1"
+            },
+            "title": "Code-Native Visual Intelligence",
+            "title_zh": "代码原生视觉智能",
+            "url": "https://arxiv.org/abs/2612.14575v1",
+            "vote": "pending"
+          },
+          "2612.14860": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "SAM"
+                  ],
+                  "keywords": {
+                    "SAM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segment anything"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segment anything model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "SAM2"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "transferable_objective"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.14860v1"
+            },
+            "title": "MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization",
+            "title_zh": "MoSMaVL：基于运动感知视觉-语言定位的运动目标分割",
+            "url": "https://arxiv.org/abs/2612.14860v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
