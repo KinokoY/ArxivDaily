@@ -9736,9 +9736,16 @@
       "content_hash": "77c7d0744ef2d6d5374ab1e4072c96478b1291d7f7ecc8a92f84d9761a0fed4a",
       "created_at": "2026-12-10T22:07:08.608694+00:00",
       "day": "2026-12-11",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "74586048",
+        "status": "confirmed"
+      },
       "digest_id": "20261210T220708Z-91059c75-77c7d0744ef2",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/16",
+      "finished_at": "2026-12-10T22:14:46.642084+00:00",
       "items": [
         {
           "modules": [
@@ -10342,7 +10349,7 @@
       },
       "run_id": "20261210T220708Z-91059c75",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -40830,7 +40837,6 @@
       ]
     },
     "2612.13964": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -40865,7 +40871,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -40888,7 +40894,6 @@
         "updated": "2026-12-08T20:52:05+00:00",
         "version_id": "2612.13964v1"
       },
-      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -40970,7 +40975,7 @@
         "source": "matched",
         "version_id": "2612.13964v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "超越掩码置信度：用于语言引导分割的独立多模态验证",
       "translation": {
         "abstract_zh": "工具调用智能体依赖视觉预测进行下游推理和行动，然而语言引导的分割器可能返回自信但错误的掩码，包括错误对象的掩码。这在部署时产生了一个验证问题：在无法访问真实标签的情况下，确定候选掩码是否准确覆盖了预期对象。我们引入了一个独立的基于多模态大语言模型（MLLM）的审计器，仅根据图像、指称表达和候选掩码来估计掩码IoU，而不使用生成器特定信息。在实际分割模型输出上，我们经过任务训练的7B审计器优于原生置信度分数、学习基线以及用作零样本IoU评判器的通用MLLM。我们进一步表明，显式提供源自原始骨干网络语言条件注意力的定位信号，可以比仅微调进一步提升验证性能。该审计器在来自单一分割模型的掩码上训练，无需重新训练即可泛化到未见过的生成器和具有更复杂指称表达的数据集。为了评估其对下游任务的影响，我们使用该审计器检查SpatialClaw产生的分割掩码，拒绝不可靠的掩码并提示智能体重试。在VISOR训练数据上进一步微调后，审计器将手-物体接触任务的成功率从39.8%提升至47.4%，而无需重新训练智能体。这些结果表明，独立的、语言感知的掩码验证可以提高分割输出的可靠性及其在下游智能体任务中的使用效果。代码：https://github.com/ParsaKhani/beyond-mask-confidence",
@@ -40983,7 +40988,6 @@
       ]
     },
     "2612.13987": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -41019,7 +41023,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -41045,7 +41049,6 @@
         "updated": "2026-12-08T21:17:14+00:00",
         "version_id": "2612.13987v1"
       },
-      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -41171,7 +41174,7 @@
         "source": "matched",
         "version_id": "2612.13987v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "基于模糊径向集的路由学习用于文本引导分割",
       "translation": {
         "abstract_zh": "从胸部X光片中分割肺部感染具有挑战性，因为组织受累具有分级和空间异质性特征。我们提出径向模糊（RaF）网络，一种多模态文本引导分割方法，引入模糊推理以在跨模态融合过程中建模不确定性。该架构引入深度状态空间令牌混合器，利用堆叠的选择性状态空间层将临床文本嵌入适配到每个解码器分辨率，从而实现分辨率感知的语义对齐。为捕捉空间变化的感染模式，我们设计模糊径向路由注意力，通过可学习的径向基函数估计令牌级分级区域隶属度，并在全局线性注意力和局部深度卷积之间软路由特征。这些组件集成在多模态模糊融合模块中，以在整个解码过程中促进不确定性感知的跨模态交互。多尺度视觉特征使用自监督预训练的ConvNeXt骨干网络提取，并通过转置卷积和亚像素重排逐步恢复空间分辨率。在基准胸部X射线数据集上的大量实验表明，RaF网络始终优于具有竞争力的文本引导和确定性基线，在标准分割指标上达到最先进（SoTA）性能。",
@@ -41585,7 +41588,6 @@
       ]
     },
     "2612.14475": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -41623,7 +41625,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -41649,7 +41651,6 @@
         "updated": "2026-12-09T07:15:47+00:00",
         "version_id": "2612.14475v1"
       },
-      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -41927,7 +41928,7 @@
         "source": "matched",
         "version_id": "2612.14475v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "FociAgent：一种以像素落地程序回答全切片请求的视觉语言智能体",
       "translation": {
         "abstract_zh": "在全切片图像分析中，用户通常需要根据自然语言请求定位、测量和分析目标区域，并获得每个答案背后的像素级证据。然而，在数十亿像素的图像中，目标区域可能只有几百微米宽：视觉语言模型难以定位和测量此类区域，而分割模型无法灵活响应请求。因此，我们提出一种全切片视觉推理范式，将自然语言请求转化为可执行程序，并在经过验证的像素级证据上运行该程序。我们的智能体FociAgent由一个视觉语言规划器和一个智能体执行框架组成，后者的运行时组件可以替换。规划器解释请求并编写程序；执行框架调用视觉工具寻找候选区域，依据信息价值优先检查信息量最大的区域，通过证据验证和决策优化使分割更可靠，最后执行程序返回答案及其分割掩码。为评估这一范式，我们引入了NodeGround，一个基于像素级标注构建的全切片问答基准，对答案及其视觉证据均进行评分。在NodeGround上，FociAgent优于现有的视觉语言模型以及使用相同视觉工具的智能体，并提升了不同分割模型的性能。它还能泛化到未见过的表述和请求类型，并且在规划器保持冻结的情况下，通过适配其视觉工具迁移到其他器官。",
@@ -41940,7 +41941,6 @@
       ]
     },
     "2612.14557": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -41978,7 +41978,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -42004,7 +42004,6 @@
         "updated": "2026-12-09T08:28:42+00:00",
         "version_id": "2612.14557v1"
       },
-      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -42152,7 +42151,7 @@
         "source": "matched",
         "version_id": "2612.14557v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "PathClick：通过学习点击位置分割病理图像中的每个实例",
       "translation": {
         "abstract_zh": "实例分割是病理图像中细胞测量的基础，而用户越来越希望用自然语言说明要分割哪些对象。当前模型无法同时做到这两点：语言驱动的分割器只返回一个或少数几个掩码，或只返回某个固定名词的所有实例，而实例分割器则完全忽略该请求。我们提出 PathClick，它将基于语言的分割视为实例集的逐步构建与修正。视觉语言模型（VLM）读取请求，检查目前绘制在图像上的实例，并调用一个冻结的可提示分割器来添加缺失的实例、修复或删除错误的实例，并决定何时停止。三个组件使这一过程可学习：覆盖优先的专家轨迹，提供一致的动作标签；对智能体自身轨迹的覆盖感知策略改进；以及错误类型化验证，在局部裁剪上检查每个实例。在三个细胞核分割基准上，以用户实际表述方式给出的请求下，PathClick 是最准确的语言驱动方法，并且它能改进其训练期间从未见过的分割器的输出。它还能迁移到未见过的组织、染色、器官、细胞类型和请求措辞。",
@@ -42165,7 +42164,6 @@
       ]
     },
     "2612.14575": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -42201,7 +42199,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -42228,7 +42226,6 @@
         "updated": "2026-12-09T08:42:01+00:00",
         "version_id": "2612.14575v1"
       },
-      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -42308,7 +42305,7 @@
         "source": "matched",
         "version_id": "2612.14575v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "代码原生视觉智能",
       "translation": {
         "abstract_zh": "AI 中的视觉输出通常来自训练好的神经解码器或调用外部视觉工具的脚本。我们引入代码原生视觉智能（Code-Native Visual Intelligence, CVI），这是第三种范式：多模态 LLM 直接编写独立程序，在固定画布上对像素进行计算与绘制，无需外部视觉模型来求解视觉任务。通过可执行代码研究视觉揭示出视觉知识与视觉能力是彼此不同的：感知、推理与编程分别调动语义知识、算法知识与隐式视觉先验。在十二个 LLM 与涵盖九项任务的 420 个案例中，性能取决于知识需求而非输出密度。GPT-6 Astra 超过指代分割与推理分割专家（81.38% cIoU，75.70% mIoU），GPT-6.2 Sol 在光流上达到帧级匹配（1.928 px EPE），而单目几何与照片级外观仍然落后。给定目标的参考程序达到 97.41% 掩码 IoU、0.0136 深度 AbsRel、0.094 px 光流 EPE 与 40.29 dB 照片级 PSNR。然而模型在文本中判断深度比在其自己绘制的图中更准确（83.6% 对 78.5%）：在三模型干预中，候选轮廓缩小了 Claude Fable 5.2 的掩码差距，稀疏匹配将 GPT-6.2 Sol 的光流误差降至 1.233 px（而规定的匹配器损害了 GPT 模型却挽救了 Fable），区域斜率使 GPT-6.2 Astra 进入专家范围（0.103 AbsRel）。最后，迭代编码智能体在视觉可验证编辑上获得 21.8–28.5 归一化点，在几何与生成对齐上增益有限，代价是基础 token 数的 24–75 倍。",
@@ -42321,7 +42318,6 @@
       ]
     },
     "2612.14860": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -42356,7 +42352,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -42382,7 +42378,6 @@
         "updated": "2026-12-09T12:07:50+00:00",
         "version_id": "2612.14860v1"
       },
-      "pending_digest": "20261210T220708Z-91059c75-77c7d0744ef2",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -42488,7 +42483,7 @@
         "source": "matched",
         "version_id": "2612.14860v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "MoSMaVL：基于运动感知视觉-语言定位的运动目标分割",
       "translation": {
         "abstract_zh": "运动目标分割（MOS）旨在对相机传感器捕获的视频序列中表现出可观察物理运动的目标进行分割。现有的基于运动或几何的方法能够捕捉时序变化，但往往缺乏目标级语义约束，导致对阴影、倒影、水流及其他动态非目标模式产生错误响应。尽管语义线索可以缓解这些错误，但传统的语义过滤通常依赖于预定义的类别集合。本文提出MoSMaVL（基于运动感知视觉-语言定位的运动目标分割），一个将MOS分解为稀疏关键帧上的指令条件运动目标定位和全视频上的稠密掩码传播的框架。一个经任务适配的视觉-语言模型接收选定的关键帧，并预测运动目标的结构化定位，包括目标标识符、类别标签和归一化边界框。这些预测被转换为Segment Anything Model 2（SAM2）的提示，SAM2在全视频中双向传播实例掩码。为支持这一形式化，我们构建了MOS-Instruct，一个由合成、渲染和真实世界视频源构建的指令数据集，提供运动目标的标注。在五个MOS基准上的实验表明，MoSMaVL在分组评估和逐目标区分评估中均有效。在YouTubeVOS-moving上的分组MOS中，区域相似度与边界F度量均值（J&F）达到83.6%；在DAVIS2017-moving上的逐目标区分MOS中达到83.3%。",
