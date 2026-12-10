@@ -40802,6 +40802,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Instance segmentation underlies the measurement of cells in pathology images, and users increasingly want to say in plain language which objects to segment. Current models cannot do both at once: language-driven segmenters return one or a few masks, or every instance of one fixed noun, while instance segmenters ignore the request altogether. We present PathClick, which treats segmentation from language as the gradual construction and correction of an instance set. A vision-language model (VLM) reads the request, inspects the instances drawn on the image so far, and calls a frozen promptable segmenter to add missing instances, repair or delete wrong ones, and decide when to stop. Three components make this process learnable: coverage-first expert trajectories that give consistent action labels, coverage-aware policy improvement on the agent's own rollouts, and error-typed verification, which checks every instance on a local crop. On three nucleus segmentation benchmarks, with requests phrased as a user would phrase them, PathClick is the most accurate language-driven method, and it improves the output of segmenters it never saw during training. It also transfers to unseen tissues, stains, organs, cell types and request wordings.",
@@ -40821,6 +40822,17 @@
         "updated": "2026-12-09T08:28:42+00:00",
         "version_id": "2612.14557v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -40957,7 +40969,7 @@
         "source": "matched",
         "version_id": "2612.14557v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.14557v1"
       ]
