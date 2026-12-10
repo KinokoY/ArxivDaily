@@ -9,7 +9,7 @@
 | 2026-12-11 | PathClick: Segmenting Every Instance in Pathology Images by Learning Where to Click | PathClick：通过学习点击位置分割病理图像中的每个实例 | [arXiv 2612.14557v1](https://arxiv.org/abs/2612.14557v1) |
 | 2026-12-11 | FociAgent: A Vision-Language Agent that Answers Whole-Slide Requests with Pixel-Grounded Programs | FociAgent：一种以像素落地程序回答全切片请求的视觉语言智能体 | [arXiv 2612.14475v1](https://arxiv.org/abs/2612.14475v1) |
 | 2026-12-11 | Layer-Wise Analysis of SAM 2.1 Hiera-B+ Visual Encoder Representations for Flow-Based Anomaly Localization | SAM 2.1 Hiera-B+ 视觉编码器表示用于基于流的异常定位的逐层分析 | [arXiv 2612.14147v1](https://arxiv.org/abs/2612.14147v1) |
-| 2026-12-11 | GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion | 待翻译 | [arXiv 2612.14050v1](https://arxiv.org/abs/2612.14050v1) |
+| 2026-12-11 | GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion | GroupMedSAM：基于组融合的轻量级文本引导医学图像分割 | [arXiv 2612.14050v1](https://arxiv.org/abs/2612.14050v1) |
 | 2026-12-11 | Learning to Route with Fuzzy Radial Sets for Text-Guided Segmentation | 基于模糊径向集的路由学习用于文本引导分割 | [arXiv 2612.13987v1](https://arxiv.org/abs/2612.13987v1) |
 | 2026-12-11 | Beyond Mask Confidence: Independent Multimodal Verification for Language-Grounded Segmentation | 超越掩码置信度：用于语言引导分割的独立多模态验证 | [arXiv 2612.13964v1](https://arxiv.org/abs/2612.13964v1) |
 | 2026-12-10 | 3D Few-Shot Medical Image Segmentation via Minimal-Context Annotation | 基于最小上下文标注的3D少样本医学图像分割 | [arXiv 2612.13244v1](https://arxiv.org/abs/2612.13244v1) |
