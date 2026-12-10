@@ -40457,9 +40457,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "This paper presents MoSMaVL (moving object segmentation via motion-aware vision-language localization), a framework that decomposes MOS into instruction-conditioned moving-object localization on sparse key-frames and dense mask propagation over the full video.",
+          "A task-adapted vision-language model receives selected key-frames and predicts structured localizations of moving objects, including object identifiers, category labels, and normalized bounding boxes. These predictions are converted into prompts for the Segment Anything Model 2 (SAM2), which propagates instance masks bidirectionally across the full video."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是通用视频运动目标分割，方法核心为指令条件下的视觉语言定位加 SAM2 掩码传播，属于通用视觉语言/推理分割流程；但未提出 RL 或 DPO 方法贡献，也不是医学影像任务，因此仅作为轻量清单保留。摘要未体现 SAM2 损失或优化目标的理论与迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 62,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未说明是否使用 RL 或 DPO 训练。",
+          "摘要未提供 SAM2 提示转换或损失优化的理论依据。",
+          "摘要未确认该指令条件定位流程能否迁移到医学推理分割。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Moving object segmentation (MOS) aims to segment objects that exhibit observable physical motion in video sequences captured by camera sensors. Existing motion- or geometry-based methods can capture temporal changes but often lack object-level semantic constraints, causing false responses to shadows, reflections, water flow, and other dynamic non-object patterns. Although semantic cues can mitigate these errors, conventional semantic filtering typically relies on predefined category sets. This paper presents MoSMaVL (moving object segmentation via motion-aware vision-language localization), a framework that decomposes MOS into instruction-conditioned moving-object localization on sparse key-frames and dense mask propagation over the full video. A task-adapted vision-language model receives selected key-frames and predicts structured localizations of moving objects, including object identifiers, category labels, and normalized bounding boxes. These predictions are converted into prompts for the Segment Anything Model 2 (SAM2), which propagates instance masks bidirectionally across the full video. To support this formulation, we constructed MOS-Instruct, an instruction dataset built from synthetic, rendered, and real-world video sources that provides annotations of moving objects. Experiments on five MOS benchmarks demonstrated that MoSMaVL was effective for both grouped and object-distinguished evaluation. The mean of region similarity and boundary F-measure (J&F) reached 83.6% for grouped MOS on YouTubeVOS-moving and 83.3% for object-distinguished MOS on DAVIS2017-moving.",
         "authors": [
@@ -40523,6 +40546,7 @@
         "source": "matched",
         "version_id": "2612.14860v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -40571,12 +40595,7 @@
         "source": "matched",
         "version_id": "2612.14860v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-10T22:07:08.608694+00:00",
-        "run_id": "20261210T220708Z-91059c75",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.14860v1"
       ]
