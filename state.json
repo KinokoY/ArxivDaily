@@ -41114,6 +41114,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Moving object segmentation (MOS) aims to segment objects that exhibit observable physical motion in video sequences captured by camera sensors. Existing motion- or geometry-based methods can capture temporal changes but often lack object-level semantic constraints, causing false responses to shadows, reflections, water flow, and other dynamic non-object patterns. Although semantic cues can mitigate these errors, conventional semantic filtering typically relies on predefined category sets. This paper presents MoSMaVL (moving object segmentation via motion-aware vision-language localization), a framework that decomposes MOS into instruction-conditioned moving-object localization on sparse key-frames and dense mask propagation over the full video. A task-adapted vision-language model receives selected key-frames and predicts structured localizations of moving objects, including object identifiers, category labels, and normalized bounding boxes. These predictions are converted into prompts for the Segment Anything Model 2 (SAM2), which propagates instance masks bidirectionally across the full video. To support this formulation, we constructed MOS-Instruct, an instruction dataset built from synthetic, rendered, and real-world video sources that provides annotations of moving objects. Experiments on five MOS benchmarks demonstrated that MoSMaVL was effective for both grouped and object-distinguished evaluation. The mean of region similarity and boundary F-measure (J&F) reached 83.6% for grouped MOS on YouTubeVOS-moving and 83.3% for object-distinguished MOS on DAVIS2017-moving.",
@@ -41133,6 +41134,17 @@
         "updated": "2026-12-09T12:07:50+00:00",
         "version_id": "2612.14860v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -41227,7 +41239,7 @@
         "source": "matched",
         "version_id": "2612.14860v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.14860v1"
       ]
