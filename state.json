@@ -255,6 +255,10 @@
     "20261213T210159Z-da9b70f8-alert-32607d4194d3": {
       "attempts": 1,
       "created_at": "2026-12-13T21:01:59.368422+00:00"
+    },
+    "20261215T005258Z-1c929edc-32d6e229069c": {
+      "attempts": 0,
+      "created_at": "2026-12-15T00:52:58.095779+00:00"
     }
   },
   "collection": {
@@ -10489,6 +10493,265 @@
       "run_id": "20261213T210159Z-da9b70f8",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261215T005258Z-1c929edc-32d6e229069c": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/15/20261215T005258Z-1c929edc-32d6e229069c.md",
+      "chain_root": "20261215T005258Z-1c929edc-32d6e229069c",
+      "chain_roots": [
+        "20261215T005258Z-1c929edc-32d6e229069c"
+      ],
+      "content_hash": "32d6e229069caa4cf40a79843019e4df213760367eb7ee49fad6a295f692db3e",
+      "created_at": "2026-12-15T00:52:58.095779+00:00",
+      "day": "2026-12-15",
+      "digest_id": "20261215T005258Z-1c929edc-32d6e229069c",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/17",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at https://github.com/raidium-med/LesionCompass.",
+            "authors": [
+              "Théo Danielou",
+              "Antoine Saporta",
+              "Pierre Manceron",
+              "Corentin Dancette"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18862v1",
+            "published": "2026-12-11T17:15:46+00:00",
+            "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+            "updated": "2026-12-11T17:15:46+00:00",
+            "version_id": "2612.18862v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "medical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "lesion"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "CT"
+                    },
+                    {
+                      "fields": [
+                        "title"
+                      ],
+                      "keyword": "3D medical"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "vision-language models"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.18862v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "在医学影像中，文本提示的3D分割模型和3D视觉-语言模型（VLM）有望为放射科医生提供自然语言交互，但其基准测试要么命名器官或病灶类别，要么使用完整报告，因此这些模型是否利用了类别名称之外的任何信息仍未得到检验。我们通过仅在其所述位置上存在差异的提示对此进行测试，这些提示遵循放射学惯例。LesionCompass将病灶分割数据集转换为提示和问题，其构建方式使每个提示和问题都恰好指代其目标病灶，从而惩罚忽略位置的模型。将其应用于AbdomenAtlas 3.0和LIDC-IDRI，产生了LesionLoc-BodyCT：4,257次CT扫描、跨五个胸部和腹部器官的14,737个病灶、60,877个文本-掩码对和37,167个问题。在零样本设置下，我们测试的大多数专用模型未能利用所述位置，而前沿LLM智能体则能够做到，在LesionLoc-BodyCT上进行训练可部分弥合这一差距。LesionCompass的代码和LesionLoc-BodyCT的数据已在https://github.com/raidium-med/LesionCompass公开提供。",
+            "title_zh": "LesionCompass：探究文本提示3D医学模型中的位置理解"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Camouflaged object detection (COD) requires segmenting objects that closely resemble their surroundings. Although point prompts can localize a camouflaged object, the resulting mask may still omit foreground regions or include nearby background. This motivates learning corrective point prompts conditioned on the current mask. We propose CamoPoint, a framework that trains a multimodal large language model (MLLM) to generate initial and mask-aware corrective point prompts for a frozen SAM2 segmenter. In inference, initial points guide SAM2 to produce a mask. The MLLM then inspects the image and mask, choosing to stop or generate corrective points for refinement by SAM2. For training, we construct CamoPoint5K by filtering teacher-generated point prompts according to the segmentation quality of their induced masks. Supervised fine-tuning (SFT) initializes discovery, followed by two reinforcement learning (RL) stages: (1) the first stage optimizes the discovery policy to generate more effective initial prompts; (2) the second stage optimizes the mask-aware inspection policy that observes the original image and the current mask to generate corrective prompts. The inspection objective combines signed IoU improvement with rewards for placing positive points in missed foreground and negative points in falsely included background. Experiments on three COD benchmarks show that CamoPoint outperforms the evaluated MLLM-SAM baselines and most of the compared dedicated COD networks, while ECSSD and VIAC evaluations demonstrate transfer to salient object detection and visible-infrared COD without additional training.",
+            "authors": [
+              "Yanfeng Liu",
+              "Qiwei Ma",
+              "Quanlin Chen",
+              "Xichuan Zhang",
+              "Ke Yang",
+              "Puhong Duan",
+              "Xudong Kang"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.18055v1",
+            "published": "2026-12-11T06:55:29+00:00",
+            "title": "CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection",
+            "updated": "2026-12-11T06:55:29+00:00",
+            "version_id": "2612.18055v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_rl",
+            "transferable_objective"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "VLM",
+                  "RL_PREF"
+                ],
+                "keywords": {
+                  "RL_PREF": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "reinforcement learning"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmenting"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "multimodal large language model"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "MLLM"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "large language model"
+                    }
+                  ]
+                },
+                "route": "general_rl"
+              },
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM2"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmenting"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.18055v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "伪装目标检测（COD）需要分割与周围环境高度相似的目标。尽管点提示可以定位伪装目标，但由此生成的掩码仍可能遗漏前景区域或包含邻近背景。这促使我们学习以当前掩码为条件的纠正点提示。我们提出 CamoPoint，一个训练多模态大语言模型（MLLM）为冻结的 SAM2 分割器生成初始点和掩码感知纠正点提示的框架。在推理时，初始点引导 SAM2 生成掩码。随后 MLLM 检查图像和掩码，选择停止或生成纠正点以供 SAM2 进一步精化。在训练方面，我们根据教师生成点提示所诱导掩码的分割质量进行筛选，构建了 CamoPoint5K。监督微调（SFT）对发现能力进行初始化，随后进行两个强化学习（RL）阶段：（1）第一阶段优化发现策略，以生成更有效的初始提示；（2）第二阶段优化掩码感知检查策略，该策略观察原始图像和当前掩码以生成纠正提示。检查目标将带符号 IoU 提升与以下奖励相结合：将正点置于遗漏前景中，将负点置于误包含背景中。在三个 COD 基准上的实验表明，CamoPoint 优于所评估的 MLLM-SAM 基线以及大多数对比的专用 COD 网络，而 ECSSD 和 VIAC 评估则证明其无需额外训练即可迁移至显著目标检测和可见光-红外 COD。",
+            "title_zh": "CamoPoint：学习面向伪装目标检测的掩码感知纠正点提示"
+          }
+        }
+      ],
+      "notification_hash": "091c77586f7f0feeee7adef669a874871c9e00dbfb055a724da3a4683e666051",
+      "recovery_of": [],
+      "rendered": {
+        "2612.18055": "rendered_inline_translation",
+        "2612.18862": "rendered_inline_translation"
+      },
+      "run_id": "20261215T005258Z-1c929edc",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
