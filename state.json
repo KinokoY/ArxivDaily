@@ -43196,11 +43196,8 @@
         "version_id": "2612.18635v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-15T00:52:58.095779+00:00",
-        "run_id": "20261215T005258Z-1c929edc",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "GUTooth：通过几何展开实现3D牙齿分割",
       "versions": [
         "2612.18635v1"
       ]
