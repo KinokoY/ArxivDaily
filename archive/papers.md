@@ -4,6 +4,10 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | 待翻译 | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
+| 2026-12-15 | GUTooth: 3D Teeth Segmentation via Geometric Unwrapping | 待翻译 | [arXiv 2612.18635v1](https://arxiv.org/abs/2612.18635v1) |
+| 2026-12-15 | CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection | 待翻译 | [arXiv 2612.18055v1](https://arxiv.org/abs/2612.18055v1) |
+| 2026-12-15 | EmbroiderAnything: Machine-Ready Embroidery Patterns from Images in the Wild | 待翻译 | [arXiv 2612.17744v1](https://arxiv.org/abs/2612.17744v1) |
 | 2026-12-11 | MoSMaVL: Moving Object Segmentation via Motion-Aware Vision-Language Localization | MoSMaVL：基于运动感知视觉-语言定位的运动目标分割 | [arXiv 2612.14860v1](https://arxiv.org/abs/2612.14860v1) |
 | 2026-12-11 | Code-Native Visual Intelligence | 代码原生视觉智能 | [arXiv 2612.14575v1](https://arxiv.org/abs/2612.14575v1) |
 | 2026-12-11 | PathClick: Segmenting Every Instance in Pathology Images by Learning Where to Click | PathClick：通过学习点击位置分割病理图像中的每个实例 | [arXiv 2612.14557v1](https://arxiv.org/abs/2612.14557v1) |
