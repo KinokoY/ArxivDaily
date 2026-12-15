@@ -10508,9 +10508,16 @@
       "content_hash": "32d6e229069caa4cf40a79843019e4df213760367eb7ee49fad6a295f692db3e",
       "created_at": "2026-12-15T00:52:58.095779+00:00",
       "day": "2026-12-15",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "75492220",
+        "status": "confirmed"
+      },
       "digest_id": "20261215T005258Z-1c929edc-32d6e229069c",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/17",
+      "finished_at": "2026-12-15T00:58:59.249274+00:00",
       "items": [
         {
           "modules": [
@@ -10756,7 +10763,7 @@
       },
       "run_id": "20261215T005258Z-1c929edc",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -43239,7 +43246,6 @@
       ]
     },
     "2612.18055": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -43274,7 +43280,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -43302,7 +43308,6 @@
         "updated": "2026-12-11T06:55:29+00:00",
         "version_id": "2612.18055v1"
       },
-      "pending_digest": "20261215T005258Z-1c929edc-32d6e229069c",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -43512,7 +43517,7 @@
         "source": "matched",
         "version_id": "2612.18055v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "CamoPoint：学习面向伪装目标检测的掩码感知纠正点提示",
       "translation": {
         "abstract_zh": "伪装目标检测（COD）需要分割与周围环境高度相似的目标。尽管点提示可以定位伪装目标，但由此生成的掩码仍可能遗漏前景区域或包含邻近背景。这促使我们学习以当前掩码为条件的纠正点提示。我们提出 CamoPoint，一个训练多模态大语言模型（MLLM）为冻结的 SAM2 分割器生成初始点和掩码感知纠正点提示的框架。在推理时，初始点引导 SAM2 生成掩码。随后 MLLM 检查图像和掩码，选择停止或生成纠正点以供 SAM2 进一步精化。在训练方面，我们根据教师生成点提示所诱导掩码的分割质量进行筛选，构建了 CamoPoint5K。监督微调（SFT）对发现能力进行初始化，随后进行两个强化学习（RL）阶段：（1）第一阶段优化发现策略，以生成更有效的初始提示；（2）第二阶段优化掩码感知检查策略，该策略观察原始图像和当前掩码以生成纠正提示。检查目标将带符号 IoU 提升与以下奖励相结合：将正点置于遗漏前景中，将负点置于误包含背景中。在三个 COD 基准上的实验表明，CamoPoint 优于所评估的 MLLM-SAM 基线以及大多数对比的专用 COD 网络，而 ECSSD 和 VIAC 评估则证明其无需额外训练即可迁移至显著目标检测和可见光-红外 COD。",
@@ -43664,7 +43669,6 @@
       ]
     },
     "2612.18862": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -43699,7 +43703,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -43724,7 +43728,6 @@
         "updated": "2026-12-11T17:15:46+00:00",
         "version_id": "2612.18862v1"
       },
-      "pending_digest": "20261215T005258Z-1c929edc-32d6e229069c",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -43860,7 +43863,7 @@
         "source": "matched",
         "version_id": "2612.18862v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "LesionCompass：探究文本提示3D医学模型中的位置理解",
       "translation": {
         "abstract_zh": "在医学影像中，文本提示的3D分割模型和3D视觉-语言模型（VLM）有望为放射科医生提供自然语言交互，但其基准测试要么命名器官或病灶类别，要么使用完整报告，因此这些模型是否利用了类别名称之外的任何信息仍未得到检验。我们通过仅在其所述位置上存在差异的提示对此进行测试，这些提示遵循放射学惯例。LesionCompass将病灶分割数据集转换为提示和问题，其构建方式使每个提示和问题都恰好指代其目标病灶，从而惩罚忽略位置的模型。将其应用于AbdomenAtlas 3.0和LIDC-IDRI，产生了LesionLoc-BodyCT：4,257次CT扫描、跨五个胸部和腹部器官的14,737个病灶、60,877个文本-掩码对和37,167个问题。在零样本设置下，我们测试的大多数专用模型未能利用所述位置，而前沿LLM智能体则能够做到，在LesionLoc-BodyCT上进行训练可部分弥合这一差距。LesionCompass的代码和LesionLoc-BodyCT的数据已在https://github.com/raidium-med/LesionCompass公开提供。",
