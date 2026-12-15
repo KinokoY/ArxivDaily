@@ -257,7 +257,7 @@
       "created_at": "2026-12-13T21:01:59.368422+00:00"
     },
     "20261215T005258Z-1c929edc-32d6e229069c": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-15T00:52:58.095779+00:00"
     }
   },
@@ -853,10 +853,12 @@
     "2026-12-15": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261215T005258Z-1c929edc-32d6e229069c"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -10497,6 +10499,8 @@
     "20261215T005258Z-1c929edc-32d6e229069c": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/15/20261215T005258Z-1c929edc-32d6e229069c.md",
+      "attempt_run": "20261215T005258Z-1c929edc",
+      "attempt_started": "2026-12-15T00:58:54.482146+00:00",
       "chain_root": "20261215T005258Z-1c929edc-32d6e229069c",
       "chain_roots": [
         "20261215T005258Z-1c929edc-32d6e229069c"
@@ -10744,6 +10748,7 @@
         }
       ],
       "notification_hash": "091c77586f7f0feeee7adef669a874871c9e00dbfb055a724da3a4683e666051",
+      "quota_day": "2026-12-15",
       "recovery_of": [],
       "rendered": {
         "2612.18055": "rendered_inline_translation",
@@ -10751,7 +10756,7 @@
       },
       "run_id": "20261215T005258Z-1c929edc",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -43234,6 +43239,7 @@
       ]
     },
     "2612.18055": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -43260,7 +43266,18 @@
           "迁移证据仅覆盖显著目标检测和可见光-红外 COD，未验证医学影像任务。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261215T005258Z-1c929edc-32d6e229069c",
+      "events": [
+        {
+          "at": "2026-12-15T00:58:54.482146+00:00",
+          "digest_id": "20261215T005258Z-1c929edc-32d6e229069c",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
       "intended_tier": "translation",
@@ -43285,6 +43302,7 @@
         "updated": "2026-12-11T06:55:29+00:00",
         "version_id": "2612.18055v1"
       },
+      "pending_digest": "20261215T005258Z-1c929edc-32d6e229069c",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -43646,6 +43664,7 @@
       ]
     },
     "2612.18862": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -43672,7 +43691,18 @@
           "摘要中的“training on LesionLoc-BodyCT partly closes this gap”未说明训练方法、损失函数或是否涉及 RL/DPO。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261215T005258Z-1c929edc-32d6e229069c",
+      "events": [
+        {
+          "at": "2026-12-15T00:58:54.482146+00:00",
+          "digest_id": "20261215T005258Z-1c929edc-32d6e229069c",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
       "intended_tier": "translation",
@@ -43694,6 +43724,7 @@
         "updated": "2026-12-11T17:15:46+00:00",
         "version_id": "2612.18862v1"
       },
+      "pending_digest": "20261215T005258Z-1c929edc-32d6e229069c",
       "presentation_modules": [
         "title",
         "title_translation",
