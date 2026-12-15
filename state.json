@@ -42845,9 +42845,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Built on SAM2, the network automatically predicts tooth instances and identities from the normal map.",
+          "The resulting correspondences further support instance matching and mask supervision at sampled original vertices, reducing the influence of local compression on training.",
+          "Experiments show that GUTooth outperforms the evaluated methods on Teeth3DS and transfers effectively to 3D-IOSSeg without target-dataset training."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文是牙科3D分割方法，依托SAM2与几何展开/法线图及原始表面监督，不属于医学影像推理分割、隐含请求到掩码的机制，也未提出RL或DPO方法贡献。其对应关系与采样顶点掩码监督属于传统分割/监督设计，摘要未给出足以支持理论依据或向目标任务实质迁移的证据；对3D-IOSSeg的迁移只是数据集泛化，不足以构成本研究所需的目标迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_objective",
+        "score": 15,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未说明BRGE或原始表面监督是否具有可形式化的一般优化理论依据。",
+          "摘要未证明该监督目标可实质迁移到推理分割或拓扑/结构目标等关注任务。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Accurate 3D tooth segmentation can support orthodontic assessment and digital treatment planning. However, balancing full-arch context, fine boundary details, and computational cost remains challenging for direct 3D and multi-view methods. To address these challenges, we propose GUTooth, which combines single-image prediction with supervision on the original dental surface. Specifically, we introduce Boundary-Relaxed Geometric Encoding (BRGE) to construct a low-distortion normal map of the full arch together with original-surface correspondences. The resulting correspondences further support instance matching and mask supervision at sampled original vertices, reducing the influence of local compression on training. Built on SAM2, the network automatically predicts tooth instances and identities from the normal map. Experiments show that GUTooth outperforms the evaluated methods on Teeth3DS and transfers effectively to 3D-IOSSeg without target-dataset training.",
         "authors": [
@@ -42901,6 +42924,7 @@
         "source": "matched",
         "version_id": "2612.18635v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -42937,12 +42961,7 @@
         "source": "matched",
         "version_id": "2612.18635v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-15T00:52:58.095779+00:00",
-        "run_id": "20261215T005258Z-1c929edc",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.18635v1"
       ]
