@@ -42908,7 +42908,9 @@
       ]
     },
     "2612.18862": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
@@ -42927,6 +42929,66 @@
         "published": "2026-12-11T17:15:46+00:00",
         "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
         "updated": "2026-12-11T17:15:46+00:00",
+        "version_id": "2612.18862v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "lesion"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                },
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "3D medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.18862v1"
       },
       "rule_hits": [
@@ -42993,6 +43055,11 @@
         "version_id": "2612.18862v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-15T00:52:58.095779+00:00",
+        "run_id": "20261215T005258Z-1c929edc",
+        "stage": "selection"
+      },
       "versions": [
         "2612.18862v1"
       ]
