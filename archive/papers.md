@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | 待翻译 | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
+| 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | LesionCompass：探究文本提示3D医学模型中的位置理解 | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
 | 2026-12-15 | GUTooth: 3D Teeth Segmentation via Geometric Unwrapping | 待翻译 | [arXiv 2612.18635v1](https://arxiv.org/abs/2612.18635v1) |
 | 2026-12-15 | CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection | 待翻译 | [arXiv 2612.18055v1](https://arxiv.org/abs/2612.18055v1) |
 | 2026-12-15 | EmbroiderAnything: Machine-Ready Embroidery Patterns from Images in the Wild | 待翻译 | [arXiv 2612.17744v1](https://arxiv.org/abs/2612.17744v1) |
