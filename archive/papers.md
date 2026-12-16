@@ -14,7 +14,7 @@
 | 2026-12-16 | Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning | 面向3D医学视觉-语言学习的解剖引导分词 | [arXiv 2612.19862v1](https://arxiv.org/abs/2612.19862v1) |
 | 2026-12-16 | Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution | 面向基于多模态大语言模型分割的可追溯推理：通过稀疏电路归因 | [arXiv 2612.19760v1](https://arxiv.org/abs/2612.19760v1) |
 | 2026-12-16 | Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation | 读取空间，学习区域：面向医学推理分割的定位与策略优化 | [arXiv 2612.19652v1](https://arxiv.org/abs/2612.19652v1) |
-| 2026-12-16 | Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning | 待翻译 | [arXiv 2612.19398v1](https://arxiv.org/abs/2612.19398v1) |
+| 2026-12-16 | Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning | 利用分割候选与主动学习的黏虫板害虫图像人机协同实例数据集构建 | [arXiv 2612.19398v1](https://arxiv.org/abs/2612.19398v1) |
 | 2026-12-16 | REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation | 待翻译 | [arXiv 2612.19192v1](https://arxiv.org/abs/2612.19192v1) |
 | 2026-12-16 | Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study | 待翻译 | [arXiv 2612.19190v1](https://arxiv.org/abs/2612.19190v1) |
 | 2026-12-16 | Omni Referring Expression Segmentation for Earth Observation | 面向地球观测的全模态指代表达分割 | [arXiv 2612.19142v1](https://arxiv.org/abs/2612.19142v1) |
