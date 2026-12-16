@@ -10,7 +10,7 @@
 | 2026-12-16 | Lost in Translation: Bridging What and Where in Reasoning Segmentation | 翻译中迷失：在推理分割中弥合“是什么”与“在哪里” | [arXiv 2612.21425v1](https://arxiv.org/abs/2612.21425v1) |
 | 2026-12-16 | GeoBanana: Unified Generative Learning for Remote Sensing Perception | GeoBanana：面向遥感感知的统一生成式学习 | [arXiv 2612.20380v1](https://arxiv.org/abs/2612.20380v1) |
 | 2026-12-16 | Brain Tumor Detection using intraoperative Ultrasound (ioUS) | 使用术中超声（ioUS）进行脑肿瘤检测 | [arXiv 2612.20243v1](https://arxiv.org/abs/2612.20243v1) |
-| 2026-12-16 | ToothFairy-VQA: Ontology-Driven Visual Question Answering on 3D Maxillofacial CBCT | 待翻译 | [arXiv 2612.20110v1](https://arxiv.org/abs/2612.20110v1) |
+| 2026-12-16 | ToothFairy-VQA: Ontology-Driven Visual Question Answering on 3D Maxillofacial CBCT | ToothFairy-VQA：面向3D颌面CBCT的本体驱动视觉问答 | [arXiv 2612.20110v1](https://arxiv.org/abs/2612.20110v1) |
 | 2026-12-16 | Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning | 待翻译 | [arXiv 2612.19862v1](https://arxiv.org/abs/2612.19862v1) |
 | 2026-12-16 | Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution | 面向基于多模态大语言模型分割的可追溯推理：通过稀疏电路归因 | [arXiv 2612.19760v1](https://arxiv.org/abs/2612.19760v1) |
 | 2026-12-16 | Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation | 读取空间，学习区域：面向医学推理分割的定位与策略优化 | [arXiv 2612.19652v1](https://arxiv.org/abs/2612.19652v1) |
