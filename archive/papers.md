@@ -13,7 +13,7 @@
 | 2026-12-16 | ToothFairy-VQA: Ontology-Driven Visual Question Answering on 3D Maxillofacial CBCT | 待翻译 | [arXiv 2612.20110v1](https://arxiv.org/abs/2612.20110v1) |
 | 2026-12-16 | Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning | 待翻译 | [arXiv 2612.19862v1](https://arxiv.org/abs/2612.19862v1) |
 | 2026-12-16 | Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution | 面向基于多模态大语言模型分割的可追溯推理：通过稀疏电路归因 | [arXiv 2612.19760v1](https://arxiv.org/abs/2612.19760v1) |
-| 2026-12-16 | Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation | 待翻译 | [arXiv 2612.19652v1](https://arxiv.org/abs/2612.19652v1) |
+| 2026-12-16 | Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation | 读取空间，学习区域：面向医学推理分割的定位与策略优化 | [arXiv 2612.19652v1](https://arxiv.org/abs/2612.19652v1) |
 | 2026-12-16 | Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning | 待翻译 | [arXiv 2612.19398v1](https://arxiv.org/abs/2612.19398v1) |
 | 2026-12-16 | REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation | 待翻译 | [arXiv 2612.19192v1](https://arxiv.org/abs/2612.19192v1) |
 | 2026-12-16 | Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study | 待翻译 | [arXiv 2612.19190v1](https://arxiv.org/abs/2612.19190v1) |

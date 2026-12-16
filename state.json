@@ -44866,11 +44866,13 @@
         "version_id": "2612.19652v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-16T02:00:00.551863+00:00",
-        "run_id": "20261216T020000Z-5dbb5dfe",
-        "stage": "translation"
+      "title_zh": "读取空间，学习区域：面向医学推理分割的定位与策略优化",
+      "translation": {
+        "abstract_zh": "医学推理分割需要解读临床查询并勾画对应的图像区域。我们的分析揭示了分割 token 表示对空间属性的线性可解码性有限，并表明连续损失可能下降而不改变离散空间决策。我们提出 AFFIRM-Seg，将亲和力引导的定位与反事实空间策略优化（Counterfactual Spatial Policy Optimization, CSPO）相结合。AffiConn 通过学习到的亲和力将上下文答案表示和分割 token 表示与图像特征对齐，在粗掩码监督下生成稀疏语义提示和稠密空间提示。CSPO 将掩码生成建模为条件伯努利策略，在保持其他采样动作固定的情况下，于每个位置比较前景和背景 Hard Dice 奖励。这些反事实差异引导对 AffiConn 和分割解码器的位置特定更新，补充组相对语言策略优化，且无需额外评估分割网络。我们进一步引入 ComLesion++-24K，包含来自 26 个公共数据集的 24,017 个样本，扩展了对具有挑战性的病变和解剖结构的覆盖。AFFIRM-Seg 在 ComLesion++-24K 上取得 47.17% Dice，在 U-MRG-14K 上取得 51.46%，分别比各数据集上最强的竞争基线高出 7.36 和 1.29 个百分点。消融实验支持空间定位与策略优化的互补贡献。",
+        "title_zh": "读取空间，学习区域：面向医学推理分割的定位与策略优化"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2612.19652v1"
       ]
