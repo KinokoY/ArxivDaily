@@ -44371,9 +44371,30 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We propose Spark-Seg, a traceable reasoning framework that discovers task-aware sparse circuits across selected MLLM layers.",
+          "Spark-Seg further uses circuit-tracing reinforcement learning to encourage task-relevant internal pathways beyond CoT-format supervision, jointly with segmentation losses for mask prediction."
+        ],
+        "dpo_is_method": false,
+        "reason": "该工作面向通用图像中的MLLM推理分割，核心方法贡献包括稀疏电路归因与circuit-tracing强化学习，并将RL与分割损失联合用于掩码预测；RL是本研究的方法贡献而非仅背景或基线，契合“通用图像推理分割且RL/DPO为方法贡献优先保留”的规则。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "general_rl",
+        "score": 86,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未读正文，尚不能确认所发现稀疏电路与推理/空间定位之间的因果机制以及RL奖励设计的完整细节。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware sparse circuits across selected MLLM layers. Sparse autoencoders decompose hidden states into high-dimensional sparse features, while activation-gradient attribution and gradient-weighted attention identify pathways associated with reasoning and reference-token grounding. Spark-Seg further uses circuit-tracing reinforcement learning to encourage task-relevant internal pathways beyond CoT-format supervision, jointly with segmentation losses for mask prediction. Across five benchmarks, Spark-Seg consistently matches or surpasses established methods with comparable inference cost. Controlled ablations, circuit interventions, and feature-activation and sparsification analyses, together with qualitative and efficiency analyses, support its robust performance and the functional relevance of the discovered circuits. Code is at https://github.com/ZhenyuLU-Heliodore/Spark-Seg",
         "authors": [
@@ -44499,6 +44520,7 @@
         "source": "matched",
         "version_id": "2612.19760v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_rl",
         "general_reasoning"
@@ -44607,12 +44629,7 @@
         "source": "matched",
         "version_id": "2612.19760v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-16T02:00:00.551863+00:00",
-        "run_id": "20261216T020000Z-5dbb5dfe",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.19760v1"
       ]
