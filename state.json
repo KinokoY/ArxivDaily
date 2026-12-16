@@ -44048,9 +44048,34 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We introduce REFORM, a read-only segmentation framework that operates exclusively outside pretrained medical VLMs.",
+          "A lightweight trainable plug-in transforms frozen visual and textual representations into regional segmentation predictions and pixel-wise error estimates.",
+          "At inference, overlapping image regions are encoded, and their predictions are fused into a global segmentation map through reliability-weighted, regularised inverse reconstruction.",
+          "These results demonstrate the effectiveness of reliability-weighted multi-patch reconstruction for achieving competitive text-guided medical image segmentation without learned internal modifications to pretrained VLM backbones."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文提出的是面向冻结医学视觉语言模型的只读分割插件与多区域可靠性加权融合框架，核心是传统文本引导分割中的推理期重建与融合，不涉及推理分割、隐含请求/空间位置推理到像素掩码的机制，也没有 RL/DPO、拓扑目标或具备明确理论与迁移证据的优化目标贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_objective",
+        "score": 28,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未体现该任务涉及隐含请求、空间/位置推理或推理分割到像素掩码的机制。",
+          "摘要未说明“regularised inverse reconstruction”具有可迁移的理论保证或与拓扑/结构目标的关系。",
+          "摘要未提供 RL 或 DPO 作为方法贡献的证据。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "The growing adoption of internally hosted large language models (LLMs) and vision-language models (VLMs) by healthcare institutions points towards a future in which institutionally maintained foundation models become standard clinical AI infrastructure. In this setting, to preserve data privacy, operational stability, and the integrity of validated clinical workflows, any downstream application must be able to extend existing models without fine-tuning, retraining, or modification. However, existing medical image segmentation methods rely predominantly on backbone fine-tuning or internal adaptation, limiting their applicability under such constraints. We introduce REFORM, a read-only segmentation framework that operates exclusively outside pretrained medical VLMs. A lightweight trainable plug-in transforms frozen visual and textual representations into regional segmentation predictions and pixel-wise error estimates. At inference, overlapping image regions are encoded, and their predictions are fused into a global segmentation map through reliability-weighted, regularised inverse reconstruction.Evaluated under a single-source domain generalisation protocol spanning four medical imaging modalities and 14 datasets, our four-VLM ensemble achieves mean Dice scores of 79.74% across ten target datasets and 82.33% across all datasets, non-inferior within 2 Dice points, in a paired comparison on the same test images, to the state-of-the-art MedCLIPSeg (CVPR 2026), which relies on internal backbone adaptation and achieves 79.02% and 81.90%, respectively. These results demonstrate the effectiveness of reliability-weighted multi-patch reconstruction for achieving competitive text-guided medical image segmentation without learned internal modifications to pretrained VLM backbones.",
         "authors": [
@@ -44125,6 +44150,7 @@
         "source": "matched",
         "version_id": "2612.19192v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -44183,12 +44209,7 @@
         "source": "matched",
         "version_id": "2612.19192v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-16T02:00:00.551863+00:00",
-        "run_id": "20261216T020000Z-5dbb5dfe",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.19192v1"
       ]
