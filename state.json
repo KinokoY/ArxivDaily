@@ -263,7 +263,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-15T00:52:58.095779+00:00"
+    "last_complete_end": "2026-12-16T02:00:00.551863+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -37615,7 +37615,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-07T18:43:43.362353+00:00",
-      "latest_version": "2612.06623v1",
+      "latest_version": "2612.06623v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "We introduce FAR-1, a state-of-the-art foundation model for robotics and physical intelligence. FAR-1 is an autoregressive any-to-any model that natively supports text, images, depth maps, segmentation masks, and robot actions. It achieves state-of-the-art performance across many perception and understanding capabilities critical to robotics, and across a range of compute settings, from real-time to multimodal reasoning. Among perception tasks, FAR-1 outperforms specialist models like SAM 3 and DepthAnything3, and is competitive with frontier models like GPT-6 Astra, Gemini 4 Carbon, and Claude Fable 5.2 at a lower compute budget. On visual understanding, embodied reasoning and visual grounding, FAR-1 significantly outperforms the VLM backbones of popular robot manipulation and navigation policies, and also outperforms open-weight VLMs with similar per-token compute. We also demonstrate that FAR-1 can perform visual generation for world modeling applications without hurting its perception or understanding capabilities. We motivate FAR-1's design and showcase it as a powerful base model for a wide range of robotic capabilities, to be explored in future work.",
@@ -37768,7 +37768,8 @@
       "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
       "title_zh": "FAR-1：一种机器人原生全模态模型",
       "versions": [
-        "2612.06623v1"
+        "2612.06623v1",
+        "2612.06623v2"
       ]
     },
     "2612.06839": {
@@ -42810,7 +42811,7 @@
       "failures": {},
       "first_discovered": "2026-12-10T22:07:08.608694+00:00",
       "intended_tier": "translation",
-      "latest_version": "2612.14575v1",
+      "latest_version": "2612.14575v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Visual outputs in AI typically come from trained neural decoders or scripts that call external vision tools. We introduce Code-Native Visual Intelligence (CVI), a third paradigm in which a multimodal LLM solves vision tasks directly by writing standalone programs that compute over pixels and draw on a fixed canvas, without external vision models. Studying vision through executable code reveals that visual knowledge and visual capability are distinct: perception, reasoning, and programming operationalize semantic knowledge, algorithmic knowledge, and implicit visual priors. Across twelve LLMs and 420 cases spanning nine tasks, performance tracks knowledge demands rather than output density. GPT-6 Astra surpasses referring and reasoning segmentation specialists (81.38% cIoU, 75.70% mIoU), and GPT-6.2 Sol matches frames for optical flow (1.928 px EPE), while monocular geometry and photographic appearance lag. Reference programs given targets attain 97.41% mask IoU, 0.0136 depth AbsRel, 0.094 px flow EPE, and 40.29 dB photographic PSNR. Yet models judge depth more accurately in text than in their own drawn maps (83.6% versus 78.5%): in three-model interventions, candidate outlines close Claude Fable 5.2's mask gap, sparse matches lower GPT-6.2 Sol's flow error to 1.233 px (while a prescribed matcher hurts the GPT models yet rescues Fable), and regional slopes bring GPT-6.2 Astra into the specialist range (0.103 AbsRel). Finally, iterative coding agents gain 21.8-28.5 normalized points on visually verifiable editing, with limited gains in geometry and generation alignment at 24-75 times the base token count.",
@@ -42919,7 +42920,8 @@
       "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
       "translation_provider": "llm",
       "versions": [
-        "2612.14575v1"
+        "2612.14575v1",
+        "2612.14575v2"
       ]
     },
     "2612.14860": {
@@ -43127,6 +43129,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
+      "latest_version": "2612.17744v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "To sew an embroidery, a machine needs a stitch file, the list of needle positions, color changes, and thread cuts that it follows. Despite recent progress, turning an image into such a file, called digitizing, still requires drawing the stitch directions and segmenting the image into color regions by hand. We introduce EmbroiderAnything, which automatically generates embroidery patterns from images by deriving stitch directions and color regions from a combination of dense DINOv3 and color features. Guided by the premise that neither stitches nor segment boundaries should cross a salient edge, we compute the structure tensor of the DINOv3 features, whose magnitude induces a topography with ridges along salient edges. The iso-lines of this topography define the stitch directions, and a watershed seeded at the topography's local minima produces the segmentation. With a single parameter configuration selected in a user study, our method generates complete patterns for all 988 test images of the UHRSD dataset. Computing the segmentations and direction fields with standard baselines, including Segment Anything masks, raises LPIPS by 31 to 54%, and replacing the DINOv3 features with CIELAB colors raises it by 4%. Finally, we demonstrate physical feasibility by fabricating seven patterns of diverse subjects on a home embroidery machine.",
@@ -43288,6 +43291,7 @@
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.18055v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Camouflaged object detection (COD) requires segmenting objects that closely resemble their surroundings. Although point prompts can localize a camouflaged object, the resulting mask may still omit foreground regions or include nearby background. This motivates learning corrective point prompts conditioned on the current mask. We propose CamoPoint, a framework that trains a multimodal large language model (MLLM) to generate initial and mask-aware corrective point prompts for a frozen SAM2 segmenter. In inference, initial points guide SAM2 to produce a mask. The MLLM then inspects the image and mask, choosing to stop or generate corrective points for refinement by SAM2. For training, we construct CamoPoint5K by filtering teacher-generated point prompts according to the segmentation quality of their induced masks. Supervised fine-tuning (SFT) initializes discovery, followed by two reinforcement learning (RL) stages: (1) the first stage optimizes the discovery policy to generate more effective initial prompts; (2) the second stage optimizes the mask-aware inspection policy that observes the original image and the current mask to generate corrective prompts. The inspection objective combines signed IoU improvement with rewards for placing positive points in missed foreground and negative points in falsely included background. Experiments on three COD benchmarks show that CamoPoint outperforms the evaluated MLLM-SAM baselines and most of the compared dedicated COD networks, while ECSSD and VIAC evaluations demonstrate transfer to salient object detection and visible-infrared COD without additional training.",
@@ -43560,6 +43564,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-15T00:52:58.095779+00:00",
+      "latest_version": "2612.18635v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Accurate 3D tooth segmentation can support orthodontic assessment and digital treatment planning. However, balancing full-arch context, fine boundary details, and computational cost remains challenging for direct 3D and multi-view methods. To address these challenges, we propose GUTooth, which combines single-image prediction with supervision on the original dental surface. Specifically, we introduce Boundary-Relaxed Geometric Encoding (BRGE) to construct a low-distortion normal map of the full arch together with original-surface correspondences. The resulting correspondences further support instance matching and mask supervision at sampled original vertices, reducing the influence of local compression on training. Built on SAM2, the network automatically predicts tooth instances and identities from the normal map. Experiments show that GUTooth outperforms the evaluated methods on Teeth3DS and transfers effectively to 3D-IOSSeg without target-dataset training.",
@@ -43874,6 +43879,1388 @@
       "translation_provider": "llm",
       "versions": [
         "2612.18862v1"
+      ]
+    },
+    "2612.19142": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Referring expression segmentation has shown promise as a unified interface for diverse Earth observation tasks. Yet this unification has primarily expanded task coverage, while target specification remains predominantly text-based. This leaves a gap between model capability and natural user interaction. Users may specify a target through text, speech, or a visual example, alone or in combination. To accommodate diverse forms of user input, we study omni referring expression segmentation, where a single model supports text, speech, and visual references in all seven non-empty combinations. We start with data and modeling perspectives. On the data side, we construct OmniRSeg-70K by extending existing image-text-mask annotations with speech and category-matched visual references, yielding 69,853 samples across 26 categories with shared target masks. On the modeling side, we develop OmniRSeg, which maps available prompts into a common condition-token interface, allowing heterogeneous cues to jointly guide target-image feature extraction and mask prediction. By combining full-prompt and individual-prompt supervision with coordinated gradient updates, OmniRSeg enables multimodal collaboration while preserving the standalone capability of each modality. OmniRSeg achieves the best segmentation performance among the evaluated modality-specific methods. With all three prompts, it outperforms the strongest evaluated multimodal fusion baseline by 18.96 percentage points, while reducing computational overhead. Models and data are publicly available at https://github.com/xiaozhou-maker/OmniRSeg.",
+        "authors": [
+          "Junjie Zhou",
+          "Liang Yao",
+          "Chuanyi Zhang",
+          "Haoyuan Wang",
+          "Qian Li",
+          "Wenxiao Zhang",
+          "Fan Liu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19142v1",
+        "published": "2026-12-07T07:29:22+00:00",
+        "title": "Omni Referring Expression Segmentation for Earth Observation",
+        "updated": "2026-12-07T07:29:22+00:00",
+        "version_id": "2612.19142v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "referring expression segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19142v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19142v1"
+      ]
+    },
+    "2612.19190": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Segmentation of tumours on cross-sectional imaging underpins volumetric response assessment, radiotherapy planning, and quantitative imaging research, yet automated algorithms see limited clinical adoption owing to narrow scope and lack of expert control. We benchmark promptable interactive segmentation, in which a few expert prompts guide AI-driven 3D delineation, and validate its clinical utility in a multi-reader study. We evaluated SAM2, SAM3, MedSAM2, and nnInteractive on CT and MRI of 100 patients from 67 institutions spanning 10 solid tumour entities, simulating an initial prompt plus corrective prompts against expert ground truth. The best approach was validated by 12 radiologists from nine institutions in Europe, Asia, and the USA, who compared AI-assisted segmentation with manual measurement of the largest tumour diameters. After a single prompt, nnInteractive achieved a median DICE of 0.90 (IQR 0.85-0.94), significantly higher than all SAM-based models (p<0.001). With refinement, nnInteractive reached DICE >0.90 in 92% of cases versus at most 25% for SAM-based models, despite at least 23-fold longer inference per prompt. Median peak DICE was at least 0.92 in every entity and 0.95 on CT and MRI. Radiologists achieved a median DICE of 0.91 in 15.1 s per case with one corrective prompt. AI-assisted volumes varied less across readers than manual diameters (median coefficient of variation 2.7% vs 5.2%), and two readers measuring the same unchanged tumour met the progression criterion in 0.5% of pairs with volumetry versus 2.8% with diameters (difference 2.3 points, 95% CI 1.3-3.3). Human-in-the-loop interactive segmentation delivers accurate, reproducible 3D tumour delineation within seconds across entities and modalities, supporting broader clinical evaluation. We release an open-source OHIF viewer extension integrating these capabilities: https://github.com/CCI-Bonn/OHIF-AI",
+        "authors": [
+          "Jaeyoung Cho",
+          "Aditya Rastogi",
+          "Jingyu Liu",
+          "Martha Foltyn-Dumitru",
+          "Gianluca Brugnara",
+          "Vincent Zhu",
+          "Eric Lin",
+          "Dongjun Lee",
+          "Matthias A. Fink",
+          "Ioana Hutuca",
+          "Suyon Chang",
+          "Ji Eun Park",
+          "Harry Marshall",
+          "Yoojin Nam",
+          "Yae Won Park",
+          "Fabian Bauer",
+          "Amine Korchi",
+          "Denise Bernhardt",
+          "Alexander Radbruch",
+          "Kai Schlamp",
+          "Klaus H. Maier-Hein",
+          "William R. Polkinghorn",
+          "Fabian Isensee",
+          "Philipp Vollmuth"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19190v1",
+        "published": "2026-12-10T17:27:10+00:00",
+        "title": "Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study",
+        "updated": "2026-12-10T17:27:10+00:00",
+        "version_id": "2612.19190v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM2"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MedSAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19190v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19190v1"
+      ]
+    },
+    "2612.19192": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "The growing adoption of internally hosted large language models (LLMs) and vision-language models (VLMs) by healthcare institutions points towards a future in which institutionally maintained foundation models become standard clinical AI infrastructure. In this setting, to preserve data privacy, operational stability, and the integrity of validated clinical workflows, any downstream application must be able to extend existing models without fine-tuning, retraining, or modification. However, existing medical image segmentation methods rely predominantly on backbone fine-tuning or internal adaptation, limiting their applicability under such constraints. We introduce REFORM, a read-only segmentation framework that operates exclusively outside pretrained medical VLMs. A lightweight trainable plug-in transforms frozen visual and textual representations into regional segmentation predictions and pixel-wise error estimates. At inference, overlapping image regions are encoded, and their predictions are fused into a global segmentation map through reliability-weighted, regularised inverse reconstruction.Evaluated under a single-source domain generalisation protocol spanning four medical imaging modalities and 14 datasets, our four-VLM ensemble achieves mean Dice scores of 79.74% across ten target datasets and 82.33% across all datasets, non-inferior within 2 Dice points, in a paired comparison on the same test images, to the state-of-the-art MedCLIPSeg (CVPR 2026), which relies on internal backbone adaptation and achieves 79.02% and 81.90%, respectively. These results demonstrate the effectiveness of reliability-weighted multi-patch reconstruction for achieving competitive text-guided medical image segmentation without learned internal modifications to pretrained VLM backbones.",
+        "authors": [
+          "Tahir Miri",
+          "Arhun Abdullazade",
+          "Gautam Machiraju",
+          "Sanmi Koyejo",
+          "Christoph Lippert"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19192v1",
+        "published": "2026-12-10T21:16:47+00:00",
+        "title": "REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation",
+        "updated": "2026-12-10T21:16:47+00:00",
+        "version_id": "2612.19192v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19192v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19192v1"
+      ]
+    },
+    "2612.19398": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Preparing instance-mask datasets from dense sticky-trap images requires reliable object boundaries and consistent class decisions. We present a candidate-first, human-in-the-loop workflow that connects SAM2 mask proposals, handcrafted and ResNet-derived features, XGBoost scores, and recorded review decisions. We studied cotton jassid (Amrasca biguttula) on one yellow-card type photographed in two nearby cotton fields during one imaging campaign. In a retrospective audit of 10,097 labelled candidates from ten cards, checkpoint r92 achieved average precision (AP) of 0.974 and precision, recall, and F1 of 0.901, 0.966, and 0.932 at threshold 0.50. These values describe classification within the archived proposal and feature pool, not independent model selection. A five-card diagnostic audit separated proposal coverage of 737/740 insects from final point coverage of 622/740. On a non-independent three-card subset containing 416 reference polygons, automated output before corrective review achieved instance precision, recall, and F1 of 0.862, 0.825, and 0.843. Mean intersection over union (IoU) and Dice were 0.747 and 0.852 across 343 matched pairs. A controlled ablation showed the largest engineered-feature AP loss after colour removal, but no clear benefit from adding deep features to the manual-feature subset. In an unmatched, single-annotator pilot, log-based time estimates were 74.0-90.3% lower for candidate review than for bounding-box job activity; equivalent final quality and total cost were not established. A separate fixed-pool simulation favoured uncertainty sampling at the 200-2,000-label budgets, which exclude upstream supervision already represented in the input. The study provides a traceable curation workflow and separate measures of quality and effort, rather than a new detector architecture or evidence of prospective annotation performance or cross-domain transfer.",
+        "authors": [
+          "Hasan Jahanifar",
+          "Hasan Mirzakhaninafchi",
+          "Wesley M. Porter",
+          "Denis O. Kiobia",
+          "Glen C. Rains"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19398v1",
+        "published": "2026-12-11T21:17:29+00:00",
+        "title": "Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning",
+        "updated": "2026-12-11T21:17:29+00:00",
+        "version_id": "2612.19398v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19398v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19398v1"
+      ]
+    },
+    "2612.19652": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Medical reasoning segmentation requires interpreting clinical queries and delineating corresponding image regions. Our analyses reveal limited linear decodability of spatial attributes from segmentation-token representations and show that continuous losses can decrease without changing discrete spatial decisions. We propose AFFIRM-Seg, combining affinity-guided grounding with Counterfactual Spatial Policy Optimization (CSPO). AffiConn aligns contextual answer and segmentation-token representations with image features through learned affinities, producing sparse semantic and dense spatial prompts with coarse-mask supervision. CSPO models mask generation as a conditional Bernoulli policy and compares foreground and background Hard Dice rewards at each location while holding other sampled actions fixed. These counterfactual differences guide location-specific updates to AffiConn and the segmentation decoder, complementing group-relative language-policy optimization without additional segmentation-network evaluations. We further introduce ComLesion++-24K, comprising 24,017 samples from 26 public datasets with expanded coverage of challenging lesions and anatomical structures. AFFIRM-Seg achieves 47.17% Dice on ComLesion++-24K and 51.46% on U-MRG-14K, surpassing the strongest competing baseline on each dataset by 7.36 and 1.29 percentage points, respectively. Ablations support the complementary contributions of spatial grounding and policy optimization.",
+        "authors": [
+          "Yuming Chen",
+          "Tao Zhou",
+          "Yawen Huang",
+          "Yi Zhou"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19652v1",
+        "published": "2026-12-12T05:02:18+00:00",
+        "title": "Reading Space, Learning Regions: Grounding and Policy Optimization for Medical Reasoning Segmentation",
+        "updated": "2026-12-12T05:02:18+00:00",
+        "version_id": "2612.19652v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                }
+              ],
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "policy optimization"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19652v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19652v1"
+      ]
+    },
+    "2612.19760": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware sparse circuits across selected MLLM layers. Sparse autoencoders decompose hidden states into high-dimensional sparse features, while activation-gradient attribution and gradient-weighted attention identify pathways associated with reasoning and reference-token grounding. Spark-Seg further uses circuit-tracing reinforcement learning to encourage task-relevant internal pathways beyond CoT-format supervision, jointly with segmentation losses for mask prediction. Across five benchmarks, Spark-Seg consistently matches or surpasses established methods with comparable inference cost. Controlled ablations, circuit interventions, and feature-activation and sparsification analyses, together with qualitative and efficiency analyses, support its robust performance and the functional relevance of the discovered circuits. Code is at https://github.com/ZhenyuLU-Heliodore/Spark-Seg",
+        "authors": [
+          "Zhenyu Lu",
+          "Liupeng Li",
+          "Haoqian Kang",
+          "Ying Luo",
+          "Ke Chen",
+          "Jinpeng Wang",
+          "Yaowei Wang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.MM"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19760v1",
+        "published": "2026-12-12T08:38:27+00:00",
+        "title": "Towards Traceable Reasoning for MLLM-based Segmentation via Sparse Circuit Attribution",
+        "updated": "2026-12-12T08:38:27+00:00",
+        "version_id": "2612.19760v1"
+      },
+      "rule_hits": [
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "MLLM"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19760v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19760v1"
+      ]
+    },
+    "2612.19862": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Uniform patching and raster serialization in 3D medical vision--language models allocate tokens independently of anatomy and can interleave organ-specific evidence with background. We introduce the Anatomy-Guided Vision--Language Model (AG-VLM), which uses internally predicted anatomy to guide token allocation, sequence construction, and feature aggregation. Adaptive patching allocates finer spatial resolution to anatomical structures and reduces token allocation to background regions. Anatomical token sorting groups tokens by organ identity while retaining spatial ordering within each organ, forming contiguous anatomical subsequences for a bidirectional state-space backbone. An anatomy-guided readout then aggregates contextualized organ representations for alignment with corresponding radiology report text. These components integrate anatomical localization and volumetric encoding within a single network, without requiring externally supplied segmentation masks at inference. We train AG-VLM on two publicly available datasets, Merlin and CancerVerse, and evaluate zero-shot and supervised disease classification, alongside downstream anatomical segmentation probing. Qualitative comparisons further show that AG-VLM grounds zero-shot classification in the relevant anatomy, concentrating finding-specific score contributions within the target organs, while competing VLMs exhibit more diffuse and off-organ activations. Code for AG-VLM is publicly available at https://github.com/gmum/AGVLM.",
+        "authors": [
+          "Fabian Ozga",
+          "Wenxuan Li",
+          "Pedro R. A. S. Bassi",
+          "Zongwei Zhou",
+          "Arkadiusz Sitek",
+          "Łukasz Struski",
+          "Jacek Tabor",
+          "Szymon Płotka"
+        ],
+        "categories": [
+          "eess.IV",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.19862v1",
+        "published": "2026-12-12T11:15:20+00:00",
+        "title": "Anatomy-Guided Tokenization for 3D Medical Vision-Language Learning",
+        "updated": "2026-12-12T11:15:20+00:00",
+        "version_id": "2612.19862v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "anatomy"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "organ"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "volumetric"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "3D medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.19862v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.19862v1"
+      ]
+    },
+    "2612.20110": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Medical vision-language models (Med-VLMs) have made substantial progress in visual question answering (VQA) on 2D images, yet extending these capabilities to 3D medical imaging remains challenging due to the scarcity and high cost of annotated volumetric data. In dentistry, existing CBCT vision-language research has primarily focused on radiology report generation, with poor results, while VQA, offering a more targeted and easier-to-evaluate approach, remains unexplored. To address this gap, we introduce ToothFairy-VQA, a dataset including 140,147 question-answer pairs from 622 maxillofacial CBCT scans, coming from ToothFairy4. In order to build the dataset, we define an ontology that unifies segmentation masks and radiology reports into patient knowledge graphs. These graphs enable clinicians to resolve inconsistencies between the two annotation sources and are then queried to generate reliable question-answer pairs. Given the challenges of evaluating heterogeneous VQA answers, we also introduce ToothFairy-Bench, which defines task-specific metrics for structured answers and a clinician-calibrated metric for free-text descriptions. Using this benchmark, we evaluate four open-weight 3D medical VLMs in zero-shot and fine-tuned settings, with blind controls assessing reliance on linguistic priors. Fine-tuning on ToothFairy-VQA substantially improves performance, demonstrating the dataset's utility for adapting existing models to dental CBCT. The code is publicly released at https://github.com/AImageLab-zip/ToothFairyVQA-Ontology, and the dataset at https://ditto.ing.unimore.it/toothfairyvqa/.",
+        "authors": [
+          "Kevin Marchesini",
+          "Nicola Morelli",
+          "Costantino Grana",
+          "Federico Bolelli"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.20110v1",
+        "published": "2026-12-12T16:44:28+00:00",
+        "title": "ToothFairy-VQA: Ontology-Driven Visual Question Answering on 3D Maxillofacial CBCT",
+        "updated": "2026-12-12T16:44:28+00:00",
+        "version_id": "2612.20110v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "volumetric"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "3D medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.20110v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.20110v1"
+      ]
+    },
+    "2612.20243": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Intraoperative ultrasound (ioUS) is an inexpensive, real-time alternative to intraoperative MRI for guiding glioma resection, but its images are noisy, contain artifacts, and offer low contrast between healthy and tumorous tissue, which makes automated tumor delineation challenging. Prior work on the Brain Tumor Intraoperative Ultrasound (BraTioUS) dataset has shown that deep learning can segment gliomas in ioUS, reaching a median Dice similarity coefficient (DSC) of 0.90 with nnU-Net. In this study we evaluate three state-of-the-art architectures, YOLO26, nnU-Net, and MedSAM2, on BraTioUS under a patient-level split and investigate model chaining, in which YOLO26 first localizes each tumor with a bounding box that is then used either to prompt MedSAM2 or to crop the input to nnU-Net. Chaining raised the mean DSC of MedSAM2 from 0.572 to 0.908, and its median DSC of 0.939 is 0.039 above the published baseline. A five-fold nnU-Net ensemble reached a median DSC of 0.959 on full images and 0.933 when chained with YOLO26, and nnU-Net trained on cropped images reached its best epoch at epoch 77 instead of 930. The assembled YOLO26, nnU-Net pipeline segments a full image in 1.054 s on average, with YOLO26 and nnU-Net inference taking only 0.051 s and 0.067 s respectively, indicating that model chaining is a viable route to real-time glioma segmentation from ioUS alone.",
+        "authors": [
+          "Greg Bisbjerg",
+          "Lauren Dominello",
+          "Patrick Li",
+          "Douglas McDonough",
+          "Steven Qian",
+          "Alhassan S. Yasin"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG",
+          "q-bio.QM"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.20243v1",
+        "published": "2026-12-12T21:02:55+00:00",
+        "title": "Brain Tumor Detection using intraoperative Ultrasound (ioUS)",
+        "updated": "2026-12-12T21:02:55+00:00",
+        "version_id": "2612.20243v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MedSAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.20243v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.20243v1"
+      ]
+    },
+    "2612.20380": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Remote sensing perception spans individual objects, extended land-cover regions, continuous geometry, and spatial localization. Unifying these predictions offers an opportunity for annotations at different spatial granularities to jointly train a common predictor and for feedback on its outputs to guide further learning. Realizing this requires a shared representation that preserves task-relevant spatial information and connects supervision with output-level evaluation. We introduce GeoBanana, a unified generative learning framework that brings these elements together through text and image generation. We construct the GeoBanana Corpus, converting annotations from 16 public sources into 195,968 instruction-response requests across nine tasks while preserving spatial detail, referring context, and instance identity. Joint supervised fine-tuning (SFT) adapts a pretrained generator to these tasks. To extend this shared learning process to output-level feedback, we apply category-level reinforcement learning to generated semantic maps. The resulting model achieves 69.96% mIoU on UAVid and 77.62% on VDD, exceeding its SFT initialization by 2.01 and 6.77 percentage points, respectively. Improvements across all four semantic segmentation datasets demonstrate an effective feedback-driven learning path within the unified framework. The supervised model also performs well on referring segmentation, relative depth estimation, and visual grounding.",
+        "authors": [
+          "Ruizhe Ou",
+          "Yong Li",
+          "Jiapeng Li",
+          "Fan Zhang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.20380v1",
+        "published": "2026-12-13T03:15:47+00:00",
+        "title": "GeoBanana: Unified Generative Learning for Remote Sensing Perception",
+        "updated": "2026-12-13T03:15:47+00:00",
+        "version_id": "2612.20380v1"
+      },
+      "rule_hits": [
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.20380v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.20380v1"
+      ]
+    },
+    "2612.21425": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Recent reasoning segmentation methods combine multimodal large language models (MLLMs) with promptable segmenters. However, their reasoners often lack direct supervision for query-relevant attributes and relations, while their segmenters can be misled by imprecise box prompts into selecting a different instance or a larger object containing the target. We propose GR-SSD to ground target selection in explicit scene evidence and preserve target identity and granularity during segmentation. The reasoner constructs a query-conditioned scene graph of localized objects, attributes, and relations, then reasons over it to predict target description-box pairs. We jointly optimize graph generation and target prediction using graph rewards for object grounding, attribute discrimination, and relation correctness alongside target-prediction rewards. The Semantic-Spatial Decoupling (SSD) decoder initializes queries from target descriptions and uses box geometry only as soft spatial guidance, without encoding the boxed region as a visual exemplar. Experiments show that GR-SSD achieves state-of-the-art test gIoU of 77.1 on ReasonSeg and 59.5 on ReasonSeg-X. Under matched evaluation settings, it exceeds the best prior results by 9.4 points on ReasonSeg and 5.3 points on ReasonSeg-X compositional queries. Further analyses demonstrate the complementary benefits of scene-graph-guided reasoning and SSD.",
+        "authors": [
+          "Fei-Ni Kuo",
+          "Zheng-Lin Wu",
+          "Jian-Yu Jiang-Lin",
+          "Ling Lo",
+          "Yung-Hsiang Chen",
+          "Hong-Han Shuai",
+          "Ming-Syan Chen",
+          "Wen-Huang Cheng"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.21425v1",
+        "published": "2026-12-14T03:33:15+00:00",
+        "title": "Lost in Translation: Bridging What and Where in Reasoning Segmentation",
+        "updated": "2026-12-14T03:33:15+00:00",
+        "version_id": "2612.21425v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.21425v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.21425v1"
+      ]
+    },
+    "2612.21854": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Object counting remains one of the weakest capabilities of text-to-image (T2I) diffusion models, yet the benchmarks used to measure it are themselves unrelia-ble: automatic judges built on vision language models (VLMs) often miscount as soon as images contain more than about five objects, prompts are frequently am-biguous and scoring schemes award points to clearly incorrect images. We ana-lyze five recent T2I benchmarks, document these flaws with concrete examples, and evaluate nine recent open-weight T2I models with an average age of only 3.9 months using the existing measures. We then present SITUATE+, a benchmark of 720 prompts in nine natural scenes covering 18 object types, counts from 1 to 15, spatial relations and color constraints, for which exact ground-truth images are rendered with Blender. Comparing eight judge configurations on these ground-truth images, an evaluation harness around the segmentation model SAM 3.1 reaches 93% accuracy, while the popular Qwen3 VL 8B judge reaches only 42%. Applied to the nine T2I models, even the best system answers fewer than 56% of the prompts fully correctly, with accuracy degrading sharply as object counts grow; detailed prompts and rewriting with a large language model miti-gate, but do not solve, the problem. Benchmark, ground-truth data and evaluation code are made publicly available, together with a visualization for human-in-the-loop quality assurance.",
+        "authors": [
+          "René Peinl",
+          "Vincent Tischler"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.21854v1",
+        "published": "2026-12-14T09:49:36+00:00",
+        "title": "One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models",
+        "updated": "2026-12-14T09:49:36+00:00",
+        "version_id": "2612.21854v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.21854v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.21854v1"
+      ]
+    },
+    "2612.22481": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Power utility inspection campaigns generate large volumes of imagery, placing a substantial workload on experts responsible for defect assessment and maintenance prioritization. This motivates AI-assisted inspection methods that can support defect recognition while reducing the need for costly task-specific annotations. This paper introduces CLASP (Collage-based Lightly Annotated Support Prompting), a sparse-support segmentation approach that arranges a few annotated support images and an unlabeled query on a shared canvas to guide a frozen SAM~3 model through support boxes, rendered point cues, and text. CLASP requires neither task-specific support pixel masks nor segmentation fine-tuning. On 252 public query images, CLASP improves mean foreground IoU from 0.351 with query-only prompting to 0.859, including empty predictions. The resulting masks are further evaluated for downstream utility inspection tasks. For unsupervised grouping of single- and double-shed pin insulators, CLASP improves the adjusted Rand index over the no-collage pathway. For three-class defect-severity classification on internal images, CLASP also improves macro-F1 and major-defect recall over the no-collage pathway. These results demonstrate that reusable sparse-support prompting can substantially improve foreground isolation while producing representations useful for object-type grouping and defect-severity assessment, without task-specific segmentation training.",
+        "authors": [
+          "Hughes Perreault",
+          "Guillaume Houle",
+          "Mohamed Gaha",
+          "Philippe Massicotte",
+          "Christian Buteau"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.22481v1",
+        "published": "2026-12-14T15:25:19+00:00",
+        "title": "CLASP: Lightly Annotated Support Collages for Insulator Segmentation",
+        "updated": "2026-12-14T15:25:19+00:00",
+        "version_id": "2612.22481v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.22481v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.22481v1"
+      ]
+    },
+    "2612.23555": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "paper": {
+        "abstract": "Medical reasoning localization requires identifying visual evidence for implicit clinical queries. Existing multimodal agents often struggle to resolve disagreements between model predictions and specialist vision tools. We propose **DELVE** (Deliberative Evidence Localization, Verification, and Enactment), a model-tool arbitration framework that selects among **Keep**, **Refine**, **Override**, and **Abstain** based on spatial, quality, and consistency signals. We construct **DELVE-Traj** to supervise arbitration and train DELVE through Unified Deliberation Distillation and Arbitration-Aware Reinforcement Learning. We further introduce **MedArbLoc-Bench** to evaluate model-tool agreement, disagreement, tool failure, and evidence absence. DELVE improves Localization IoU from 0.430 to 0.572 over the strongest agentic segmentation baseline, achieves 0.930 Absence Accuracy on constructed evidence-absent cases, and reduces tool calls.",
+        "authors": [
+          "Xinyi Zeng",
+          "Cheng Tang",
+          "Pinxian Zeng",
+          "Xuwei Luo",
+          "Jiaqi Cui",
+          "Junzhi Ning",
+          "Wei Li",
+          "Jianghan Shen",
+          "Jiyao Liu",
+          "Jie Huang",
+          "Jiashi Lin",
+          "Ziyan Huang",
+          "Min Cen",
+          "Ming Hu",
+          "Junjun He",
+          "Yirong Chen",
+          "Yan Wang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.23555v1",
+        "published": "2026-12-15T01:43:21+00:00",
+        "title": "DELVE: Learning Model-Tool Arbitration for Medical Reasoning Localization",
+        "updated": "2026-12-15T01:43:21+00:00",
+        "version_id": "2612.23555v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                }
+              ],
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.23555v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.23555v1"
       ]
     }
   },
@@ -46693,10 +48080,54 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-16",
+      "discovered_candidates": 44,
+      "discovered_papers": 44,
       "run_id": "20261216T020000Z-5dbb5dfe",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-16T02:00:00+00:00",
+          "error": "HTTPError (HTTP 429) after 4 attempts",
+          "http_status": 429,
+          "request_attempts": 4,
+          "seen": 100,
+          "start": "2026-12-02T02:00:00+00:00",
+          "status": "split"
+        },
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-09T02:00:00+00:00",
+          "seen": 3837,
+          "start": "2026-12-02T02:00:00+00:00",
+          "status": "complete"
+        },
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-16T02:00:00+00:00",
+          "seen": 2954,
+          "start": "2026-12-09T02:00:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-16T02:00:00.551863+00:00",
       "window": {
         "end": "2026-12-16T02:00:00.551863+00:00",
