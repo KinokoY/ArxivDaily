@@ -44491,6 +44491,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical reasoning segmentation requires interpreting clinical queries and delineating corresponding image regions. Our analyses reveal limited linear decodability of spatial attributes from segmentation-token representations and show that continuous losses can decrease without changing discrete spatial decisions. We propose AFFIRM-Seg, combining affinity-guided grounding with Counterfactual Spatial Policy Optimization (CSPO). AffiConn aligns contextual answer and segmentation-token representations with image features through learned affinities, producing sparse semantic and dense spatial prompts with coarse-mask supervision. CSPO models mask generation as a conditional Bernoulli policy and compares foreground and background Hard Dice rewards at each location while holding other sampled actions fixed. These counterfactual differences guide location-specific updates to AffiConn and the segmentation decoder, complementing group-relative language-policy optimization without additional segmentation-network evaluations. We further introduce ComLesion++-24K, comprising 24,017 samples from 26 public datasets with expanded coverage of challenging lesions and anatomical structures. AFFIRM-Seg achieves 47.17% Dice on ComLesion++-24K and 51.46% on U-MRG-14K, surpassing the strongest competing baseline on each dataset by 7.36 and 1.29 percentage points, respectively. Ablations support the complementary contributions of spatial grounding and policy optimization.",
@@ -44509,6 +44510,19 @@
         "updated": "2026-12-12T05:02:18+00:00",
         "version_id": "2612.19652v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning",
+        "general_rl",
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -44797,7 +44811,7 @@
         "source": "matched",
         "version_id": "2612.19652v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.19652v1"
       ]
