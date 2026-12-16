@@ -44919,9 +44919,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We propose GR-SSD to ground target selection in explicit scene evidence and preserve target identity and granularity during segmentation.",
+          "The reasoner constructs a query-conditioned scene graph of localized objects, attributes, and relations, then reasons over it to predict target description-box pairs.",
+          "We jointly optimize graph generation and target prediction using graph rewards for object grounding, attribute discrimination, and relation correctness alongside target-prediction rewards."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文直接研究通用图像推理分割，提出 GR-SSD：以查询条件场景图显式定位目标，并用 Semantic-Spatial Decoupling 解码器保持目标身份与粒度。方法贡献明确，与推理分割兴趣相关；但摘要仅提到 graph rewards 与 target-prediction rewards 的联合优化，未明确说明采用 RL 算法或 DPO，因此按通用推理分割轻量保留。论文偏方法实证，没有可确认的理论或迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 78,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要中的 graph rewards 与 target-prediction rewards 是否实际通过策略梯度、PPO、GRPO 等 RL 算法优化未确认。",
+          "摘要未提及 DPO，无法确认是否存在 DPO 方法贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Recent reasoning segmentation methods combine multimodal large language models (MLLMs) with promptable segmenters. However, their reasoners often lack direct supervision for query-relevant attributes and relations, while their segmenters can be misled by imprecise box prompts into selecting a different instance or a larger object containing the target. We propose GR-SSD to ground target selection in explicit scene evidence and preserve target identity and granularity during segmentation. The reasoner constructs a query-conditioned scene graph of localized objects, attributes, and relations, then reasons over it to predict target description-box pairs. We jointly optimize graph generation and target prediction using graph rewards for object grounding, attribute discrimination, and relation correctness alongside target-prediction rewards. The Semantic-Spatial Decoupling (SSD) decoder initializes queries from target descriptions and uses box geometry only as soft spatial guidance, without encoding the boxed region as a visual exemplar. Experiments show that GR-SSD achieves state-of-the-art test gIoU of 77.1 on ReasonSeg and 59.5 on ReasonSeg-X. Under matched evaluation settings, it exceeds the best prior results by 9.4 points on ReasonSeg and 5.3 points on ReasonSeg-X compositional queries. Further analyses demonstrate the complementary benefits of scene-graph-guided reasoning and SSD.",
         "authors": [
@@ -44977,6 +45000,7 @@
         "source": "matched",
         "version_id": "2612.21425v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -45014,12 +45038,7 @@
         "source": "matched",
         "version_id": "2612.21425v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-16T02:00:00.551863+00:00",
-        "run_id": "20261216T020000Z-5dbb5dfe",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.21425v1"
       ]
