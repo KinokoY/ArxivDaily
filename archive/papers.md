@@ -17,7 +17,7 @@
 | 2026-12-16 | Human-in-the-loop instance dataset curation for sticky-trap pest imagery using segmentation proposals and active learning | 待翻译 | [arXiv 2612.19398v1](https://arxiv.org/abs/2612.19398v1) |
 | 2026-12-16 | REFORM: Read-Only Error-Weighted Fusion of Regional Maps for Medical Vision-Language Segmentation | 待翻译 | [arXiv 2612.19192v1](https://arxiv.org/abs/2612.19192v1) |
 | 2026-12-16 | Promptable interactive segmentation for 3D tumour delineation: a systematic benchmark and international multi-reader study | 待翻译 | [arXiv 2612.19190v1](https://arxiv.org/abs/2612.19190v1) |
-| 2026-12-16 | Omni Referring Expression Segmentation for Earth Observation | 待翻译 | [arXiv 2612.19142v1](https://arxiv.org/abs/2612.19142v1) |
+| 2026-12-16 | Omni Referring Expression Segmentation for Earth Observation | 面向地球观测的全模态指代表达分割 | [arXiv 2612.19142v1](https://arxiv.org/abs/2612.19142v1) |
 | 2026-12-15 | LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models | LesionCompass：探究文本提示3D医学模型中的位置理解 | [arXiv 2612.18862v1](https://arxiv.org/abs/2612.18862v1) |
 | 2026-12-15 | GUTooth: 3D Teeth Segmentation via Geometric Unwrapping | GUTooth：通过几何展开实现3D牙齿分割 | [arXiv 2612.18635v1](https://arxiv.org/abs/2612.18635v1) |
 | 2026-12-15 | CamoPoint: Learning Mask-Aware Corrective Point Prompting for Camouflaged Object Detection | CamoPoint：学习面向伪装目标检测的掩码感知纠正点提示 | [arXiv 2612.18055v1](https://arxiv.org/abs/2612.18055v1) |
