@@ -7,7 +7,7 @@
 | 2026-12-16 | DELVE: Learning Model-Tool Arbitration for Medical Reasoning Localization | DELVE：学习用于医学推理定位的模型-工具仲裁 | [arXiv 2612.23555v1](https://arxiv.org/abs/2612.23555v1) |
 | 2026-12-16 | CLASP: Lightly Annotated Support Collages for Insulator Segmentation | 待翻译 | [arXiv 2612.22481v1](https://arxiv.org/abs/2612.22481v1) |
 | 2026-12-16 | One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models | 待翻译 | [arXiv 2612.21854v1](https://arxiv.org/abs/2612.21854v1) |
-| 2026-12-16 | Lost in Translation: Bridging What and Where in Reasoning Segmentation | 待翻译 | [arXiv 2612.21425v1](https://arxiv.org/abs/2612.21425v1) |
+| 2026-12-16 | Lost in Translation: Bridging What and Where in Reasoning Segmentation | 翻译中迷失：在推理分割中弥合“是什么”与“在哪里” | [arXiv 2612.21425v1](https://arxiv.org/abs/2612.21425v1) |
 | 2026-12-16 | GeoBanana: Unified Generative Learning for Remote Sensing Perception | 待翻译 | [arXiv 2612.20380v1](https://arxiv.org/abs/2612.20380v1) |
 | 2026-12-16 | Brain Tumor Detection using intraoperative Ultrasound (ioUS) | 待翻译 | [arXiv 2612.20243v1](https://arxiv.org/abs/2612.20243v1) |
 | 2026-12-16 | ToothFairy-VQA: Ontology-Driven Visual Question Answering on 3D Maxillofacial CBCT | 待翻译 | [arXiv 2612.20110v1](https://arxiv.org/abs/2612.20110v1) |
