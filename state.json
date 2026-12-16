@@ -58132,6 +58132,22 @@
       "role": "translation",
       "run_id": "20261216T020000Z-5dbb5dfe",
       "usage_available": true
+    },
+    {
+      "cached_tokens": 256,
+      "completion_tokens": 384,
+      "cost_estimate_available": true,
+      "currency": "CNY",
+      "estimated_cost": 0.00399624,
+      "fingerprint": "73542ed2c8053d571c85d712aa4ac397",
+      "model": "deepseek-flash",
+      "pricing_policy": "peak_upper_bound",
+      "prompt_tokens": 713,
+      "reasoning_tokens": 187,
+      "reasoning_tokens_available": true,
+      "role": "filter",
+      "run_id": "20261216T164921Z-e0da2a0c",
+      "usage_available": true
     }
   ]
 }
