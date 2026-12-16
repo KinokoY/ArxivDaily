@@ -43909,6 +43909,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Referring expression segmentation has shown promise as a unified interface for diverse Earth observation tasks. Yet this unification has primarily expanded task coverage, while target specification remains predominantly text-based. This leaves a gap between model capability and natural user interaction. Users may specify a target through text, speech, or a visual example, alone or in combination. To accommodate diverse forms of user input, we study omni referring expression segmentation, where a single model supports text, speech, and visual references in all seven non-empty combinations. We start with data and modeling perspectives. On the data side, we construct OmniRSeg-70K by extending existing image-text-mask annotations with speech and category-matched visual references, yielding 69,853 samples across 26 categories with shared target masks. On the modeling side, we develop OmniRSeg, which maps available prompts into a common condition-token interface, allowing heterogeneous cues to jointly guide target-image feature extraction and mask prediction. By combining full-prompt and individual-prompt supervision with coordinated gradient updates, OmniRSeg enables multimodal collaboration while preserving the standalone capability of each modality. OmniRSeg achieves the best segmentation performance among the evaluated modality-specific methods. With all three prompts, it outperforms the strongest evaluated multimodal fusion baseline by 18.96 percentage points, while reducing computational overhead. Models and data are publicly available at https://github.com/xiaozhou-maker/OmniRSeg.",
@@ -43930,6 +43931,17 @@
         "updated": "2026-12-07T07:29:22+00:00",
         "version_id": "2612.19142v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -44002,7 +44014,7 @@
         "source": "matched",
         "version_id": "2612.19142v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.19142v1"
       ]
@@ -44074,6 +44086,17 @@
         "updated": "2026-12-10T17:27:10+00:00",
         "version_id": "2612.19190v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -44224,6 +44247,17 @@
         "updated": "2026-12-10T21:16:47+00:00",
         "version_id": "2612.19192v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -44390,6 +44424,17 @@
         "updated": "2026-12-11T21:17:29+00:00",
         "version_id": "2612.19398v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
