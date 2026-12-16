@@ -44829,6 +44829,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "While Multimodal Large Language Models (MLLMs) demonstrate strong reasoning through explicit chains of thought, their textual rationales remain weakly connected to dense perception, making it difficult to determine how reasoning contributes to spatial localization. Existing reasoning segmentation methods either rely on opaque latent alignment or generate CoT rationales without an explicit link to mask prediction. We propose Spark-Seg, a traceable reasoning framework that discovers task-aware sparse circuits across selected MLLM layers. Sparse autoencoders decompose hidden states into high-dimensional sparse features, while activation-gradient attribution and gradient-weighted attention identify pathways associated with reasoning and reference-token grounding. Spark-Seg further uses circuit-tracing reinforcement learning to encourage task-relevant internal pathways beyond CoT-format supervision, jointly with segmentation losses for mask prediction. Across five benchmarks, Spark-Seg consistently matches or surpasses established methods with comparable inference cost. Controlled ablations, circuit interventions, and feature-activation and sparsification analyses, together with qualitative and efficiency analyses, support its robust performance and the functional relevance of the discovered circuits. Code is at https://github.com/ZhenyuLU-Heliodore/Spark-Seg",
@@ -44851,6 +44852,18 @@
         "updated": "2026-12-12T08:38:27+00:00",
         "version_id": "2612.19760v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_rl",
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -45064,7 +45077,7 @@
         "source": "matched",
         "version_id": "2612.19760v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.19760v1"
       ]
@@ -45120,6 +45133,17 @@
         "updated": "2026-12-12T11:15:20+00:00",
         "version_id": "2612.19862v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -45369,6 +45393,17 @@
         "updated": "2026-12-12T16:44:28+00:00",
         "version_id": "2612.20110v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -45542,6 +45577,17 @@
         "updated": "2026-12-12T21:02:55+00:00",
         "version_id": "2612.20243v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
