@@ -46246,6 +46246,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical reasoning localization requires identifying visual evidence for implicit clinical queries. Existing multimodal agents often struggle to resolve disagreements between model predictions and specialist vision tools. We propose **DELVE** (Deliberative Evidence Localization, Verification, and Enactment), a model-tool arbitration framework that selects among **Keep**, **Refine**, **Override**, and **Abstain** based on spatial, quality, and consistency signals. We construct **DELVE-Traj** to supervise arbitration and train DELVE through Unified Deliberation Distillation and Arbitration-Aware Reinforcement Learning. We further introduce **MedArbLoc-Bench** to evaluate model-tool agreement, disagreement, tool failure, and evidence absence. DELVE improves Localization IoU from 0.430 to 0.572 over the strongest agentic segmentation baseline, achieves 0.930 Absence Accuracy on constructed evidence-absent cases, and reduces tool calls.",
@@ -46277,6 +46278,19 @@
         "updated": "2026-12-15T01:43:21+00:00",
         "version_id": "2612.23555v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning",
+        "general_rl",
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -46503,7 +46517,7 @@
         "source": "matched",
         "version_id": "2612.23555v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.23555v1"
       ]
