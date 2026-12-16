@@ -10791,9 +10791,16 @@
       "content_hash": "e23abe877c5abce5db7e46e1540ea874ae2a2ba39a57db2816616882227196bd",
       "created_at": "2026-12-16T02:00:00.551863+00:00",
       "day": "2026-12-16",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "75788269",
+        "status": "confirmed"
+      },
       "digest_id": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/18",
+      "finished_at": "2026-12-16T02:14:00.087342+00:00",
       "items": [
         {
           "modules": [
@@ -11574,7 +11581,7 @@
       },
       "run_id": "20261216T020000Z-5dbb5dfe",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -45251,7 +45258,6 @@
       ]
     },
     "2612.19142": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -45285,7 +45291,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -45313,7 +45319,6 @@
         "updated": "2026-12-07T07:29:22+00:00",
         "version_id": "2612.19142v1"
       },
-      "pending_digest": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -45397,7 +45402,7 @@
         "source": "matched",
         "version_id": "2612.19142v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "面向地球观测的全模态指代表达分割",
       "translation": {
         "abstract_zh": "指代表达分割已展现出作为多样化地球观测任务统一接口的潜力。然而，这种统一主要扩展了任务覆盖范围，而目标指定仍以文本为主。这使得模型能力与自然用户交互之间存在差距。用户可以通过文本、语音或视觉示例单独或组合指定目标。为适应多样的用户输入形式，我们研究全模态指代表达分割，其中单一模型支持文本、语音和视觉参考的全部七种非空组合。我们从数据和建模两个角度展开。在数据方面，我们通过为现有图像-文本-掩码标注扩展语音和类别匹配的视觉参考，构建了 OmniRSeg-70K，产生覆盖 26 个类别的 69,853 个样本，且共享目标掩码。在建模方面，我们开发了 OmniRSeg，它将可用提示映射到共同的条件令牌接口，使异构线索能够联合指导目标图像特征提取和掩码预测。通过结合全提示和单提示监督以及协调梯度更新，OmniRSeg 实现了多模态协作，同时保留了各模态的独立能力。在所评估的模态特定方法中，OmniRSeg 取得了最佳分割性能。当使用全部三种提示时，它比最强的所评估多模态融合基线高出 18.96 个百分点，同时降低了计算开销。模型和数据已公开于 https://github.com/xiaozhou-maker/OmniRSeg。",
@@ -45908,7 +45913,6 @@
       ]
     },
     "2612.19652": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -45942,7 +45946,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -45967,7 +45971,6 @@
         "updated": "2026-12-12T05:02:18+00:00",
         "version_id": "2612.19652v1"
       },
-      "pending_digest": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -46269,7 +46272,7 @@
         "source": "matched",
         "version_id": "2612.19652v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "读取空间，学习区域：面向医学推理分割的定位与策略优化",
       "translation": {
         "abstract_zh": "医学推理分割需要解读临床查询并勾画对应的图像区域。我们的分析揭示了分割 token 表示对空间属性的线性可解码性有限，并表明连续损失可能下降而不改变离散空间决策。我们提出 AFFIRM-Seg，将亲和力引导的定位与反事实空间策略优化（Counterfactual Spatial Policy Optimization, CSPO）相结合。AffiConn 通过学习到的亲和力将上下文答案表示和分割 token 表示与图像特征对齐，在粗掩码监督下生成稀疏语义提示和稠密空间提示。CSPO 将掩码生成建模为条件伯努利策略，在保持其他采样动作固定的情况下，于每个位置比较前景和背景 Hard Dice 奖励。这些反事实差异引导对 AffiConn 和分割解码器的位置特定更新，补充组相对语言策略优化，且无需额外评估分割网络。我们进一步引入 ComLesion++-24K，包含来自 26 个公共数据集的 24,017 个样本，扩展了对具有挑战性的病变和解剖结构的覆盖。AFFIRM-Seg 在 ComLesion++-24K 上取得 47.17% Dice，在 U-MRG-14K 上取得 51.46%，分别比各数据集上最强的竞争基线高出 7.36 和 1.29 个百分点。消融实验支持空间定位与策略优化的互补贡献。",
@@ -46282,7 +46285,6 @@
       ]
     },
     "2612.19760": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -46315,7 +46317,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -46344,7 +46346,6 @@
         "updated": "2026-12-12T08:38:27+00:00",
         "version_id": "2612.19760v1"
       },
-      "pending_digest": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -46570,7 +46571,7 @@
         "source": "matched",
         "version_id": "2612.19760v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "面向基于多模态大语言模型分割的可追溯推理：通过稀疏电路归因",
       "translation": {
         "abstract_zh": "尽管多模态大语言模型（MLLM）通过显式的思维链展现出强大的推理能力，但其文本依据与稠密感知之间的关联较弱，因此难以确定推理如何贡献于空间定位。现有的推理分割方法要么依赖不透明的潜在对齐，要么生成与掩码预测缺乏明确关联的CoT依据。我们提出Spark-Seg，一种可追溯的推理框架，可跨选定的MLLM层发现任务感知的稀疏电路。稀疏自编码器将隐藏状态分解为高维稀疏特征，而激活梯度归因和梯度加权注意力则识别与推理及参考token grounding相关联的通路。Spark-Seg进一步采用电路追踪强化学习，在CoT格式监督之外鼓励任务相关的内部通路，并与用于掩码预测的分割损失联合优化。在五个基准上，Spark-Seg以相当的推理成本持续匹配或超越已有方法。受控消融、电路干预、特征激活与稀疏化分析，以及定性和效率分析，共同支持其稳健性能以及所发现电路的功能相关性。代码位于 https://github.com/ZhenyuLU-Heliodore/Spark-Seg",
@@ -47171,7 +47172,6 @@
       ]
     },
     "2612.20380": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -47207,7 +47207,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -47232,7 +47232,6 @@
         "updated": "2026-12-13T03:15:47+00:00",
         "version_id": "2612.20380v1"
       },
-      "pending_digest": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -47430,7 +47429,7 @@
         "source": "matched",
         "version_id": "2612.20380v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "GeoBanana：面向遥感感知的统一生成式学习",
       "translation": {
         "abstract_zh": "遥感感知涵盖单个对象、大面积土地覆盖区域、连续几何结构和空间定位。统一这些预测为利用不同空间粒度的标注共同训练一个通用预测器、并利用对其输出的反馈来指导进一步学习提供了机会。实现这一点需要一个共享表示，既保留任务相关的空间信息，又将监督与输出层面的评估联系起来。我们提出了 GeoBanana，一个统一的生成式学习框架，通过文本和图像生成将这些要素结合在一起。我们构建了 GeoBanana Corpus，将来自 16 个公开数据源的标注转换为涵盖九项任务的 195,968 条指令-响应请求，同时保留空间细节、指代上下文和实例身份。联合监督微调（SFT）使预训练生成器适应这些任务。为了将这一共享学习过程扩展到输出层面的反馈，我们对生成的语义图应用类别级强化学习。所得模型在 UAVid 上达到 69.96% mIoU，在 VDD 上达到 77.62%，分别超过其 SFT 初始化 2.01 和 6.77 个百分点。在全部四个语义分割数据集上的提升表明，统一框架内存在一条有效的反馈驱动学习路径。该监督模型在指代分割、相对深度估计和视觉定位方面也表现良好。",
@@ -47443,7 +47442,6 @@
       ]
     },
     "2612.21425": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -47478,7 +47476,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -47507,7 +47505,6 @@
         "updated": "2026-12-14T03:33:15+00:00",
         "version_id": "2612.21425v1"
       },
-      "pending_digest": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -47591,7 +47588,7 @@
         "source": "matched",
         "version_id": "2612.21425v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "翻译中迷失：在推理分割中弥合“是什么”与“在哪里”",
       "translation": {
         "abstract_zh": "近期推理分割方法将多模态大语言模型（MLLMs）与可提示分割器相结合。然而，其推理器往往缺乏对与查询相关的属性和关系的直接监督，而其分割器可能被不精确的框提示误导，从而选择不同的实例或包含目标的更大物体。我们提出 GR-SSD，以显式场景证据为基础进行目标选择，并在分割过程中保持目标的身份和粒度。推理器构建一个由局部化对象、属性和关系组成的查询条件场景图，然后在其上进行推理以预测目标描述-框对。我们使用针对对象定位、属性判别和关系正确性的图奖励以及目标预测奖励，联合优化图生成和目标预测。语义-空间解耦（SSD）解码器从目标描述初始化查询，并仅将框几何作为软空间引导，而不将框内区域编码为视觉示例。实验表明，GR-SSD 在 ReasonSeg 上达到 77.1、在 ReasonSeg-X 上达到 59.5 的最先进测试 gIoU。在匹配的评估设置下，它在 ReasonSeg 上超过此前最佳结果 9.4 个点，在 ReasonSeg-X 的组合查询上超过 5.3 个点。进一步分析证明了场景图引导推理与 SSD 的互补优势。",
@@ -47867,7 +47864,6 @@
       ]
     },
     "2612.23555": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -47903,7 +47899,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -47941,7 +47937,6 @@
         "updated": "2026-12-15T01:43:21+00:00",
         "version_id": "2612.23555v1"
       },
-      "pending_digest": "20261216T020000Z-5dbb5dfe-e23abe877c5a",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -48181,7 +48176,7 @@
         "source": "matched",
         "version_id": "2612.23555v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "DELVE：学习用于医学推理定位的模型-工具仲裁",
       "translation": {
         "abstract_zh": "医学推理定位需要为隐含的临床查询识别视觉证据。现有多模态代理往往难以解决模型预测与专业视觉工具之间的分歧。我们提出 **DELVE**（Deliberative Evidence Localization, Verification, and Enactment，即审慎证据定位、验证与执行），这是一种模型-工具仲裁框架，基于空间、质量和一致性信号在 **Keep**、**Refine**、**Override** 和 **Abstain** 之间进行选择。我们构建 **DELVE-Traj** 以监督仲裁，并通过统一审慎蒸馏和仲裁感知强化学习训练 DELVE。我们进一步引入 **MedArbLoc-Bench** 来评估模型-工具一致、分歧、工具失败和证据缺失情形。DELVE 将 Localization IoU 从 0.430 提升至 0.572，优于最强的代理式分割基线；在构建的证据缺失案例上达到 0.930 的 Absence Accuracy，并减少了工具调用次数。",
