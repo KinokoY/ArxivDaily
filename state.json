@@ -44987,9 +44987,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Object counting remains one of the weakest capabilities of text-to-image (T2I) diffusion models, yet the benchmarks used to measure it are themselves unrelia-ble: automatic judges built on vision language models (VLMs) often miscount as soon as images contain more than about five objects",
+          "We then present SITUATE+, a benchmark of 720 prompts in nine natural scenes covering 18 object types, counts from 1 to 15, spatial relations and color constraints, for which exact ground-truth images are rendered with Blender.",
+          "Comparing eight judge configurations on these ground-truth images, an evaluation harness around the segmentation model SAM 3.1 reaches 93% accuracy, while the popular Qwen3 VL 8B judge reaches only 42%."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文评估文本到图像扩散模型的空间物体计数能力，并构建含 Blender 真值图像的基准及基于 SAM 的评测流程；其核心贡献是基准与评测可靠性分析，不涉及医学影像推理分割、隐含请求到像素掩码的机制、RL/DPO 方法，也没有提出具有理论依据和迁移价值的传统分割优化目标。SAM 仅作为评测组件出现，不构成本研究方法贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-16T02:00:00.551863+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Object counting remains one of the weakest capabilities of text-to-image (T2I) diffusion models, yet the benchmarks used to measure it are themselves unrelia-ble: automatic judges built on vision language models (VLMs) often miscount as soon as images contain more than about five objects, prompts are frequently am-biguous and scoring schemes award points to clearly incorrect images. We ana-lyze five recent T2I benchmarks, document these flaws with concrete examples, and evaluate nine recent open-weight T2I models with an average age of only 3.9 months using the existing measures. We then present SITUATE+, a benchmark of 720 prompts in nine natural scenes covering 18 object types, counts from 1 to 15, spatial relations and color constraints, for which exact ground-truth images are rendered with Blender. Comparing eight judge configurations on these ground-truth images, an evaluation harness around the segmentation model SAM 3.1 reaches 93% accuracy, while the popular Qwen3 VL 8B judge reaches only 42%. Applied to the nine T2I models, even the best system answers fewer than 56% of the prompts fully correctly, with accuracy degrading sharply as object counts grow; detailed prompts and rewriting with a large language model miti-gate, but do not solve, the problem. Benchmark, ground-truth data and evaluation code are made publicly available, together with a visualization for human-in-the-loop quality assurance.",
         "authors": [
@@ -45038,6 +45058,7 @@
         "source": "matched",
         "version_id": "2612.21854v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -45073,12 +45094,7 @@
         "source": "matched",
         "version_id": "2612.21854v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-16T02:00:00.551863+00:00",
-        "run_id": "20261216T020000Z-5dbb5dfe",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.21854v1"
       ]
