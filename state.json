@@ -48365,11 +48365,8 @@
         "version_id": "2612.23786v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-16T16:49:21.779766+00:00",
-        "run_id": "20261216T164921Z-e0da2a0c",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "增强的时空扰动用于对SAM2的通用对抗攻击",
       "versions": [
         "2612.23786v1"
       ]

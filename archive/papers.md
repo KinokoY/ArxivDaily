@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-17 | Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2 | 待翻译 | [arXiv 2612.23786v1](https://arxiv.org/abs/2612.23786v1) |
+| 2026-12-17 | Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2 | 增强的时空扰动用于对SAM2的通用对抗攻击 | [arXiv 2612.23786v1](https://arxiv.org/abs/2612.23786v1) |
 | 2026-12-16 | DELVE: Learning Model-Tool Arbitration for Medical Reasoning Localization | DELVE：学习用于医学推理定位的模型-工具仲裁 | [arXiv 2612.23555v1](https://arxiv.org/abs/2612.23555v1) |
 | 2026-12-16 | CLASP: Lightly Annotated Support Collages for Insulator Segmentation | CLASP：用于绝缘子分割的轻度标注支持拼贴 | [arXiv 2612.22481v1](https://arxiv.org/abs/2612.22481v1) |
 | 2026-12-16 | One, Two, Too Many: Evaluating Spatial Object Counts in Recent Text-to-Image Diffusion Models | 一、二、过多：评估近期文本到图像扩散模型中的空间物体计数 | [arXiv 2612.21854v1](https://arxiv.org/abs/2612.21854v1) |
