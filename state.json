@@ -48680,7 +48680,9 @@
       ]
     },
     "2612.26666": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-17T12:35:00.226919+00:00",
@@ -48704,6 +48706,84 @@
         "published": "2026-12-16T14:34:02+00:00",
         "title": "Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names",
         "updated": "2026-12-16T14:34:02+00:00",
+        "version_id": "2612.26666v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "radiologist"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "lesion"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MRI"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.26666v1"
       },
       "rule_hits": [
@@ -48788,6 +48868,11 @@
         "version_id": "2612.26666v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-17T12:35:00.226919+00:00",
+        "run_id": "20261217T123500Z-cb806e15",
+        "stage": "selection"
+      },
       "versions": [
         "2612.26666v1"
       ]
