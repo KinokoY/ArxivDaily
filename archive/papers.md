@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-17 | Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names | 文本提示模型能找到它们被指定的病灶吗？迈向分割放射科医生所指名的病灶 | [arXiv 2612.26666v1](https://arxiv.org/abs/2612.26666v1) |
-| 2026-12-17 | Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI | 待翻译 | [arXiv 2612.26279v1](https://arxiv.org/abs/2612.26279v1) |
+| 2026-12-17 | Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI | 解剖学介入闭环：面向MRI上复杂胰腺及偶发囊肿评估的先验引导多智能体视觉-语言推理 | [arXiv 2612.26279v1](https://arxiv.org/abs/2612.26279v1) |
 | 2026-12-17 | VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation | 待翻译 | [arXiv 2612.25894v1](https://arxiv.org/abs/2612.25894v1) |
 | 2026-12-17 | DIRA: An Agentic Feedback Loop for Earth Mapping | 待翻译 | [arXiv 2612.19155v2](https://arxiv.org/abs/2612.19155v2) |
 | 2026-12-17 | Enhanced Spatial and Temporal Disruption for Universal Adversarial Attack on SAM2 | 增强的时空扰动用于对SAM2的通用对抗攻击 | [arXiv 2612.23786v1](https://arxiv.org/abs/2612.23786v1) |
