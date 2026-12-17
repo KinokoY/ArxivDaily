@@ -45469,9 +45469,31 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We present Distributed Imagery Reasoning Agents (DIRA), an open-source harness that coordinates parallel VLM agents to annotate EO imagery in an active-learning loop.",
+          "Frontier VLMs produce accurate point and polygon annotations across standalone crop, land-cover, floodwater, and building benchmarks, and their stated confidence tracks empirical accuracy."
+        ],
+        "dpo_is_method": false,
+        "reason": "该工作利用并行VLM智能体对遥感影像进行点/多边形标注，并通过主动学习闭环训练制图分割模型；属于通用视觉中的VLM推理辅助分割/标注，但没有RL或DPO方法贡献，也不涉及医学影像，因此按通用推理分割轻量清单保留。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 52,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未说明VLM空间推理结果如何具体转化为像素级分割掩码，也未确认是否有超出标注/主动学习之外的方法创新。",
+          "未提及RL或DPO。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-17T12:35:00.226919+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Earth observation (EO) archives are growing rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for applications like agriculture, urban planning, and disaster response. Recent vision-language models (VLMs) show strong visual reasoning on general computer vision tasks, yet applying them to EO mapping workflows requires complex coordination of observations across resolutions, dates, and sensors. We present Distributed Imagery Reasoning Agents (DIRA), an open-source harness that coordinates parallel VLM agents to annotate EO imagery in an active-learning loop. Agent annotations create a training set for a mapping model whose predictions guide subsequent labeling rounds, without human feedback or access to evaluation labels. Frontier VLMs produce accurate point and polygon annotations across standalone crop, land-cover, floodwater, and building benchmarks, and their stated confidence tracks empirical accuracy. In the mapping loop across seven crop and building regions, interactive imagery tools, prior-year labels, and uncertainty sampling raise mean held-out map quality from 0.45 under single-image prompting to 0.73 (compared with 0.81 for classifiers trained on reference labels at the same locations). In Lower Hutt, New Zealand, a segmentation network trained on agent outlines from 2.9% of the city is within five IoU points of the agents' own roof outlines (0.794 versus 0.837) at 3% of the cost of labeling every tile. Across Kenya, a 2026 long-rains maize map trained on agent labels and EO embeddings matches official county planted-area reports more closely than the 2021 WorldCereal map (r = 0.89 versus r = 0.73). DIRA supports rapid, low-cost mapping in regions and seasons where curated training data are unavailable. The code is available at https://github.com/microsoft/DIRA.",
         "authors": [
@@ -45529,6 +45551,7 @@
         "source": "matched",
         "version_id": "2612.19155v2"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -45564,12 +45587,7 @@
         "source": "matched",
         "version_id": "2612.19155v2"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-17T12:35:00.226919+00:00",
-        "run_id": "20261217T123500Z-cb806e15",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.19155v2"
       ]
