@@ -45467,7 +45467,8 @@
     },
     "2612.19155": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -45600,6 +45601,11 @@
         "version_id": "2612.19155v2"
       },
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-17T12:35:00.226919+00:00",
+        "run_id": "20261217T123500Z-cb806e15",
+        "stage": "translation"
+      },
       "versions": [
         "2612.19155v2"
       ]
