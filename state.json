@@ -13426,6 +13426,7 @@
       "2026-12-03": {
         "cleanup_action": "close",
         "cleanup_pending": "expired",
+        "closed_at": "2026-12-17T12:35:00.226919+00:00",
         "created_at": "2026-12-03T06:47:40.434067+00:00",
         "last_read_at": "2026-12-17T12:35:00.226919+00:00",
         "node_id": "I_kwDOU5T3Lc8AAAABkxT5rg",
@@ -14019,7 +14020,7 @@
             "vote": "pending"
           }
         },
-        "status": "open",
+        "status": "closed",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/11"
       },
       "2026-12-04": {
