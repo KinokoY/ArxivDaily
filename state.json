@@ -48934,6 +48934,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-17T12:35:00.226919+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "As radiologists read a scan, they dictate their findings, such as the lesions they see. Text-promptable segmentation models could segment and measure each lesion straight from the dictated text, but do they reliably pick out the one lesion a finding describes? We test this on a new benchmark of brain MRI, breast MRI and abdominal CT from 4,389 patients, in which every prompt specifies exactly one lesion. Each mask is scored by where it lands: on the specified lesion, the biggest, another, several or none. The benchmark exposes a blind spot: when the specified lesion is not the patient's biggest, seven text-promptable models segment it in at most 12% of prompts. The strongest, VoxTell, has a bias towards the biggest lesion on MRI, and global Dice hides this, because the biggest lesion holds most of the tumor volume. We introduce LesionLink, a training-free agent that explicitly picks out the lesion a finding describes. Tools find candidate lesions, and an open-weight vision-language model plans the search and judges each candidate. Each finding is then matched to the candidate that fits it best. When the specified lesion is not the patient's biggest, LesionLink segments it in 57% of the brain, 86% of the breast and 24% of the abdominal prompts, against 5, 8 and 12% for VoxTell. Its vision-language model is small enough for the hospital to host itself, so no image or report leaves it. We will release the code, the scorer and the ODELIA and CancerVerse prompts at https://github.com/MIC-DKFZ/LesionLink.",
@@ -48957,6 +48958,17 @@
         "updated": "2026-12-16T14:34:02+00:00",
         "version_id": "2612.26666v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -49117,7 +49129,7 @@
         "source": "matched",
         "version_id": "2612.26666v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.26666v1"
       ]
