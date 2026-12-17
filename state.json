@@ -11644,9 +11644,16 @@
       "content_hash": "084b3074bc5261f08ec1e50611c151b69af6e2288c5672fe06b6eee120ea7891",
       "created_at": "2026-12-17T12:35:00.226919+00:00",
       "day": "2026-12-17",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "76173594",
+        "status": "confirmed"
+      },
       "digest_id": "20261217T123500Z-cb806e15-084b3074bc52",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/19",
+      "finished_at": "2026-12-17T12:41:32.080407+00:00",
       "items": [
         {
           "modules": [
@@ -11998,7 +12005,7 @@
       },
       "run_id": "20261217T123500Z-cb806e15",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -46062,7 +46069,6 @@
       ]
     },
     "2612.19155": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -46096,7 +46102,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -46129,7 +46135,6 @@
         "updated": "2026-12-16T12:33:37+00:00",
         "version_id": "2612.19155v2"
       },
-      "pending_digest": "20261217T123500Z-cb806e15-084b3074bc52",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -46209,7 +46214,7 @@
         "source": "matched",
         "version_id": "2612.19155v2"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "DIRA：面向地球制图的智能体反馈循环",
       "translation": {
         "abstract_zh": "地球观测（EO）档案正在迅速增长，但经整理的参考标签仍然稀缺、制作成本高昂且在地理上分布集中。这限制了面向农业、城市规划和灾害响应等应用的数据驱动制图的发展。近期的视觉-语言模型（VLM）在通用计算机视觉任务上展现出强大的视觉推理能力，但将其应用于EO制图工作流需要跨分辨率、日期和传感器对观测进行复杂协调。我们提出了分布式影像推理智能体（DIRA），这是一个开源框架，可协调并行VLM智能体在主动学习循环中对EO影像进行标注。智能体标注为制图模型创建训练集，该模型的预测指导后续标注轮次，无需人工反馈或访问评估标签。前沿VLM在独立的作物、土地覆盖、洪水和建筑物基准上生成准确的点标注和多边形标注，且其声明的置信度与经验准确度保持一致。在跨越七个作物和建筑物区域的制图循环中，交互式影像工具、前一年标签和不确定性采样将留出集平均制图质量从单图像提示下的0.45提升至0.73（相比之下，在同一地点使用参考标签训练的分类器为0.81）。在新西兰下哈特，一个仅使用该市2.9%区域的智能体轮廓训练的分割网络，其与智能体自身屋顶轮廓的差距在五个IoU点以内（0.794对0.837），而成本仅为标注每个图块的3%。在肯尼亚，一张使用智能体标签和EO嵌入训练的2026年长雨季玉米地图，比2021年WorldCereal地图更贴近官方县级种植面积报告（r = 0.89对r = 0.73）。DIRA支持在缺乏经整理训练数据的地区和季节进行快速、低成本制图。代码可在https://github.com/microsoft/DIRA获取。",
@@ -49301,7 +49306,6 @@
       ]
     },
     "2612.26279": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -49337,7 +49341,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -49382,7 +49386,6 @@
         "updated": "2026-12-16T10:08:07+00:00",
         "version_id": "2612.26279v1"
       },
-      "pending_digest": "20261217T123500Z-cb806e15-084b3074bc52",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -49568,7 +49571,7 @@
         "source": "matched",
         "version_id": "2612.26279v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "解剖学介入闭环：面向MRI上复杂胰腺及偶发囊肿评估的先验引导多智能体视觉-语言推理",
       "translation": {
         "abstract_zh": "胰腺癌是最致命的恶性肿瘤之一，通常在晚期才被诊断。胰腺囊性病变（PCLs）中的一部分可能进展为胰腺癌，其与导管系统的改变是早期诊断的重要影像学指标。尽管MRI无电离辐射且具有优异的软组织对比度，但现有研究大多依赖CT。此外，全面评估需要将PCLs与主胰管（MPD）及胆总管（CBD）一并评估，然而目前尚无针对MRI的工作对这三者进行联合评估。我们开发了PanAgent，一种用于MRI胰腺解剖分析的先验引导多智能体系统。首先，我们在一个大型人群队列上训练了一个解剖感知的深度学习框架，用于分割胰腺、PCLs、MPD和CBD。其次，我们利用解剖先验引导视觉-语言模型（VLM）精化分割结果。最后，我们将这些组件与一个临床知识库整合进多智能体框架中，该框架接收放射科医生的自由文本查询并返回基于图像的评估。为评估该系统，我们构建了一个针对常见胰腺表现的视觉问答（VQA）基准。该系统能够准确分割全部四种结构，且VLM引导的精化将PCL检测精确率从0.61提升至0.72。在VQA基准上，PanAgent实现了0.75的平均平衡准确率，而九个开放权重VLM基线最高仅为0.56。各智能体以类似放射科医生的方式进行推理，规划测量、在图像上验证证据并应用指南标准，从而使每个答案均建立在定量测量、证据图像和所引用的临床标准之上。",
@@ -49581,7 +49584,6 @@
       ]
     },
     "2612.26666": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -49617,7 +49619,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -49647,7 +49649,6 @@
         "updated": "2026-12-16T14:34:02+00:00",
         "version_id": "2612.26666v1"
       },
-      "pending_digest": "20261217T123500Z-cb806e15-084b3074bc52",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -49819,7 +49820,7 @@
         "source": "matched",
         "version_id": "2612.26666v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "文本提示模型能找到它们被指定的病灶吗？迈向分割放射科医生所指名的病灶",
       "translation": {
         "abstract_zh": "放射科医生在阅片时会口述所见，例如他们看到的病灶。文本提示分割模型可以直接根据口述文本对每个病灶进行分割和测量，但它们能否可靠地选出某条发现所描述的那一个病灶？我们在一项新基准上对此进行了测试，该基准包含来自4,389名患者的脑部MRI、乳腺MRI和腹部CT，其中每条提示都恰好指定一个病灶。每个掩膜按其落点评分：落在指定的病灶上、最大的病灶上、另一个病灶上、多个病灶上或没有落在任何病灶上。该基准揭示了一个盲区：当指定的病灶不是患者最大的病灶时，七种文本提示模型在至多12%的提示中对其进行了分割。其中最强的VoxTell在MRI上偏向最大的病灶，而全局Dice掩盖了这一问题，因为最大的病灶占据了大部分肿瘤体积。我们提出LesionLink，一种无需训练的智能体，能够显式选出某条发现所描述的病灶。工具负责寻找候选病灶，开放权重的视觉-语言模型负责规划搜索并评判每个候选病灶。随后，每条发现会被匹配到最符合它的候选病灶。当指定的病灶不是患者最大的病灶时，LesionLink在脑部、乳腺和腹部提示中分别有57%、86%和24%对其进行了分割，而VoxTell分别为5%、8%和12%。其视觉-语言模型足够小，可由医院自行托管，因此任何图像或报告都不会离开医院。我们将在 https://github.com/MIC-DKFZ/LesionLink 发布代码、评分器以及ODELIA和CancerVerse提示。",
