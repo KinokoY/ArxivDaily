@@ -45493,6 +45493,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-17T12:35:00.226919+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Earth observation (EO) archives are growing rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for applications like agriculture, urban planning, and disaster response. Recent vision-language models (VLMs) show strong visual reasoning on general computer vision tasks, yet applying them to EO mapping workflows requires complex coordination of observations across resolutions, dates, and sensors. We present Distributed Imagery Reasoning Agents (DIRA), an open-source harness that coordinates parallel VLM agents to annotate EO imagery in an active-learning loop. Agent annotations create a training set for a mapping model whose predictions guide subsequent labeling rounds, without human feedback or access to evaluation labels. Frontier VLMs produce accurate point and polygon annotations across standalone crop, land-cover, floodwater, and building benchmarks, and their stated confidence tracks empirical accuracy. In the mapping loop across seven crop and building regions, interactive imagery tools, prior-year labels, and uncertainty sampling raise mean held-out map quality from 0.45 under single-image prompting to 0.73 (compared with 0.81 for classifiers trained on reference labels at the same locations). In Lower Hutt, New Zealand, a segmentation network trained on agent outlines from 2.9% of the city is within five IoU points of the agents' own roof outlines (0.794 versus 0.837) at 3% of the cost of labeling every tile. Across Kenya, a 2026 long-rains maize map trained on agent labels and EO embeddings matches official county planted-area reports more closely than the 2021 WorldCereal map (r = 0.89 versus r = 0.73). DIRA supports rapid, low-cost mapping in regions and seasons where curated training data are unavailable. The code is available at https://github.com/microsoft/DIRA.",
@@ -45519,6 +45520,17 @@
         "updated": "2026-12-16T12:33:37+00:00",
         "version_id": "2612.19155v2"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -45587,7 +45599,7 @@
         "source": "matched",
         "version_id": "2612.19155v2"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.19155v2"
       ]
@@ -48580,6 +48592,17 @@
         "updated": "2026-12-16T04:54:56+00:00",
         "version_id": "2612.25894v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
