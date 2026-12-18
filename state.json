@@ -12033,9 +12033,16 @@
       "content_hash": "38be10a5389fd7e6561e432e6e6a5997890c895fd46df3e9866f719a3e314ede",
       "created_at": "2026-12-18T12:10:08.016234+00:00",
       "day": "2026-12-18",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "76424380",
+        "status": "confirmed"
+      },
       "digest_id": "20261218T121008Z-a532e61a-38be10a5389f",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/20",
+      "finished_at": "2026-12-18T12:16:25.161711+00:00",
       "items": [
         {
           "modules": [
@@ -12131,7 +12138,7 @@
       },
       "run_id": "20261218T121008Z-a532e61a",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -50304,7 +50311,6 @@
       ]
     },
     "2612.29075": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -50342,7 +50348,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -50369,7 +50375,6 @@
         "updated": "2026-12-17T16:27:23+00:00",
         "version_id": "2612.29075v1"
       },
-      "pending_digest": "20261218T121008Z-a532e61a-38be10a5389f",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -50477,7 +50482,7 @@
         "source": "matched",
         "version_id": "2612.29075v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "Robuster SAM：通过攻击条件低秩容量分配增强Segment Anything的鲁棒性",
       "translation": {
         "abstract_zh": "Segment Anything Model（SAM）已展现出强大的零样本可提示分割能力，但仍易受白盒对抗扰动影响。全模型对抗训练计算代价高昂，且可能损害使SAM具有广泛用途的通用表征。低秩自适应提供了一种参数高效的替代方案，但传统LoRA为每个自适应层分配相同的秩，忽视了SAM图像编码器脆弱性的非均匀分布。我们提出\\textbf{Robuster SAM}，这是一种参数高效的防御方法，根据不同编码器通路的对抗敏感性分配LoRA容量。给定对抗样本，我们通过各通路激活与损失梯度之间的交互来估计其对分割损失的贡献。贡献较高的通路获得更大的LoRA秩，其余通路则使用较小的秩。原始SAM保持冻结，仅通过对抗训练优化由此得到的混合秩适配器。在三个分割数据集和多种自适应攻击上的实验表明，Robuster SAM在保持有利的可训练参数预算的同时提升了白盒鲁棒性。在14个干净零样本基准上的评估{表明其具有有竞争力的干净框提示分割性能}。与均匀秩LoRA的比较及受控通路消融验证了所识别的脆弱性层级为分配鲁棒自适应容量提供了有效依据。代码见 https://github.com/qsong2001/robuter-sam。",
