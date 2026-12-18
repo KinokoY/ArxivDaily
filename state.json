@@ -49978,9 +49978,35 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "The original SAM is kept frozen, and only the resulting mixed-rank adapters are optimized through adversarial training.",
+          "Low-rank adaptation offers a parameter-efficient alternative, yet conventional LoRA assigns the same rank to every adapted layer and ignores the non-uniform vulnerability of SAM's image encoder.",
+          "Pathways with higher contribution receive larger LoRA ranks, while the remaining pathways use smaller ranks."
+        ],
+        "dpo_is_method": false,
+        "reason": "该工作是对 SAM 的参数高效对抗防御：按图像编码器通路的对抗敏感性分配混合秩 LoRA，并进行对抗训练。它不是医学推理分割、通用推理分割，也没有 DPO 或 RL 方法贡献。作为 SAM 的适配/优化相关目标，摘要未给出理论依据，也未证明其可迁移到医学推理分割或推理分割；因此不宜直接 select，保留为 uncertain。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "transferable_objective",
+        "score": 32,
+        "status": "uncertain",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未说明该混合秩 LoRA 容量分配是否具有理论依据，而非仅基于经验启发式。",
+          "摘要未提供其向医学影像推理分割或通用推理分割迁移的实质证据。",
+          "该贡献属于对抗鲁棒性防御与参数高效适配，是否应视为可迁移的分割优化目标尚不明确。",
+          "未发现 DPO 或 RL 作为方法贡献；仅能确认其为对抗训练。",
+          "仅依据摘要无法确认其损失/优化设计对目标研究任务的实际价值。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-18T12:10:08.016234+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "The Segment Anything Model (SAM) has demonstrated strong zero-shot promptable segmentation, but remains vulnerable to white-box adversarial perturbations. Full-model adversarial training is computationally expensive and may degrade the general representation that makes SAM broadly useful. Low-rank adaptation offers a parameter-efficient alternative, yet conventional LoRA assigns the same rank to every adapted layer and ignores the non-uniform vulnerability of SAM's image encoder. We propose \\textbf{Robuster SAM}, a parameter-efficient defense that allocates LoRA capacity according to the adversarial sensitivity of different encoder pathways. Given adversarial examples, we estimate each pathway's contribution to the segmentation loss through the interaction between its activation and loss gradient. Pathways with higher contribution receive larger LoRA ranks, while the remaining pathways use smaller ranks. The original SAM is kept frozen, and only the resulting mixed-rank adapters are optimized through adversarial training. Experiments across three segmentation datasets and multiple adaptive attacks show that Robuster SAM improves white-box robustness while maintaining a favorable trainable-parameter budget. Evaluation on 14 clean zero-shot benchmarks {indicates competitive clean box-prompt segmentation performance}. Comparisons with uniform-rank LoRA and controlled pathway ablations validate that the identified vulnerability hierarchy provides an effective basis for allocating robust adaptation capacity. The code is available on https://github.com/qsong2001/robuter-sam.",
         "authors": [
@@ -50046,6 +50072,7 @@
         "source": "matched",
         "version_id": "2612.29075v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -50095,12 +50122,7 @@
         "source": "matched",
         "version_id": "2612.29075v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-18T12:10:08.016234+00:00",
-        "run_id": "20261218T121008Z-a532e61a",
-        "stage": "selection"
-      },
+      "stage": "uncertain",
       "versions": [
         "2612.29075v1"
       ]
