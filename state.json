@@ -50120,6 +50120,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-18T12:10:08.016234+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "The Segment Anything Model (SAM) has demonstrated strong zero-shot promptable segmentation, but remains vulnerable to white-box adversarial perturbations. Full-model adversarial training is computationally expensive and may degrade the general representation that makes SAM broadly useful. Low-rank adaptation offers a parameter-efficient alternative, yet conventional LoRA assigns the same rank to every adapted layer and ignores the non-uniform vulnerability of SAM's image encoder. We propose \\textbf{Robuster SAM}, a parameter-efficient defense that allocates LoRA capacity according to the adversarial sensitivity of different encoder pathways. Given adversarial examples, we estimate each pathway's contribution to the segmentation loss through the interaction between its activation and loss gradient. Pathways with higher contribution receive larger LoRA ranks, while the remaining pathways use smaller ranks. The original SAM is kept frozen, and only the resulting mixed-rank adapters are optimized through adversarial training. Experiments across three segmentation datasets and multiple adaptive attacks show that Robuster SAM improves white-box robustness while maintaining a favorable trainable-parameter budget. Evaluation on 14 clean zero-shot benchmarks {indicates competitive clean box-prompt segmentation performance}. Comparisons with uniform-rank LoRA and controlled pathway ablations validate that the identified vulnerability hierarchy provides an effective basis for allocating robust adaptation capacity. The code is available on https://github.com/qsong2001/robuter-sam.",
@@ -50140,6 +50141,17 @@
         "updated": "2026-12-17T16:27:23+00:00",
         "version_id": "2612.29075v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -50236,7 +50248,7 @@
         "source": "matched",
         "version_id": "2612.29075v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.29075v1"
       ]
@@ -50285,6 +50297,17 @@
         "updated": "2026-12-17T18:57:40+00:00",
         "version_id": "2612.29421v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
