@@ -7,7 +7,7 @@
 | 2026-12-18 | Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding | 在关键之处分配令牌：面向3D掩码自编码的惊奇度驱动自适应令牌化 | [arXiv 2612.29421v1](https://arxiv.org/abs/2612.29421v1) |
 | 2026-12-18 | Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation | Robuster SAM：通过攻击条件低秩容量分配增强Segment Anything的鲁棒性 | [arXiv 2612.29075v1](https://arxiv.org/abs/2612.29075v1) |
 | 2026-12-18 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | UX-JEPA：面向可变速率用户网页会话的稠密特征与世界建模 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
-| 2026-12-18 | TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls | 待翻译 | [arXiv 2612.27925v1](https://arxiv.org/abs/2612.27925v1) |
+| 2026-12-18 | TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls | TeleMatte：为视频通话中的背景替换合成视频抠像数据 | [arXiv 2612.27925v1](https://arxiv.org/abs/2612.27925v1) |
 | 2026-12-17 | Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names | 文本提示模型能找到它们被指定的病灶吗？迈向分割放射科医生所指名的病灶 | [arXiv 2612.26666v1](https://arxiv.org/abs/2612.26666v1) |
 | 2026-12-17 | Anatomy in the Loop: Prior-Guided Multi-Agent Vision-Language Reasoning for Complex Pancreas and Incidental Cyst Assessment on MRI | 解剖学介入闭环：面向MRI上复杂胰腺及偶发囊肿评估的先验引导多智能体视觉-语言推理 | [arXiv 2612.26279v1](https://arxiv.org/abs/2612.26279v1) |
 | 2026-12-17 | VC-SAM2-UNet: View-Conditioned SAM2-UNet for Multi-Label Fetal Cardiac Ultrasound Segmentation | VC-SAM2-UNet：用于多标签胎儿心脏超声分割的视角条件化 SAM2-UNet | [arXiv 2612.25894v1](https://arxiv.org/abs/2612.25894v1) |
