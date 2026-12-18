@@ -50056,9 +50056,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels.",
+          "We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文研究3D点云掩码自编码器中的自适应tokenization以提高自监督表示学习效率，涉及分割、视觉定位和问答基准，但没有医学影像推理分割、隐含请求到像素掩码，也没有RL或DPO方法贡献；传统分割或优化目标的理论与迁移证据亦不足。因此与所列研究兴趣无关。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-18T12:10:08.016234+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-supervised learning of 3D scene representations. We propose ATOM (Adaptive TOkens for Masked autoencoders), which learns tokens that adapt to the scene content without labels. A lightweight model learns to predict masked points from their surroundings, and token boundaries are placed where its predictions change, so large uniform surfaces are partitioned into few tokens while detailed regions are split into many. We train a masked autoencoder using independent voxel masking to prevent masked tokens from leaking positional information. We achieve competitive performance on segmentation, visual grounding, and question answering, matching or outperforming other MAE and adaptive tokenization methods while requiring fewer GFLOPs and tokens than existing methods. At its most accurate setting, ATOM uses 5.5x fewer tokens and 5.7x fewer GFLOPs than Volt-B on ScanNet. 3D encoders can thus use far fewer tokens when the tokens follow the scene content.",
         "authors": [
@@ -50109,6 +50128,7 @@
         "source": "matched",
         "version_id": "2612.29421v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -50144,12 +50164,7 @@
         "source": "matched",
         "version_id": "2612.29421v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-18T12:10:08.016234+00:00",
-        "run_id": "20261218T121008Z-a532e61a",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.29421v1"
       ]
