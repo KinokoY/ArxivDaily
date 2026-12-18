@@ -50115,11 +50115,8 @@
         "version_id": "2612.28897v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-18T12:10:08.016234+00:00",
-        "run_id": "20261218T121008Z-a532e61a",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "UX-JEPA：面向可变速率用户网页会话的稠密特征与世界建模",
       "versions": [
         "2612.28897v1"
       ]
