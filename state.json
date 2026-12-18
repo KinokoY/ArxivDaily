@@ -273,7 +273,7 @@
       "created_at": "2026-12-17T12:35:00.226919+00:00"
     },
     "20261218T121008Z-a532e61a-38be10a5389f": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-18T12:10:08.016234+00:00"
     }
   },
@@ -899,10 +899,12 @@
     "2026-12-18": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261218T121008Z-a532e61a-38be10a5389f"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -12022,6 +12024,8 @@
     "20261218T121008Z-a532e61a-38be10a5389f": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/18/20261218T121008Z-a532e61a-38be10a5389f.md",
+      "attempt_run": "20261218T121008Z-a532e61a",
+      "attempt_started": "2026-12-18T12:16:19.227172+00:00",
       "chain_root": "20261218T121008Z-a532e61a-38be10a5389f",
       "chain_roots": [
         "20261218T121008Z-a532e61a-38be10a5389f"
@@ -12120,13 +12124,14 @@
         }
       ],
       "notification_hash": "a5a2d85d82bf26cf77d054cfdaf7733ebd022ac5b4860bdb0ec9955090dae32b",
+      "quota_day": "2026-12-18",
       "recovery_of": [],
       "rendered": {
         "2612.29075": "rendered_inline_translation"
       },
       "run_id": "20261218T121008Z-a532e61a",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -50299,6 +50304,7 @@
       ]
     },
     "2612.29075": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -50328,7 +50334,18 @@
           "仅依据摘要无法确认其损失/优化设计对目标研究任务的实际价值。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261218T121008Z-a532e61a-38be10a5389f",
+      "events": [
+        {
+          "at": "2026-12-18T12:16:19.227172+00:00",
+          "digest_id": "20261218T121008Z-a532e61a-38be10a5389f",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-18T12:10:08.016234+00:00",
       "intended_tier": "translation",
@@ -50352,6 +50369,7 @@
         "updated": "2026-12-17T16:27:23+00:00",
         "version_id": "2612.29075v1"
       },
+      "pending_digest": "20261218T121008Z-a532e61a-38be10a5389f",
       "presentation_modules": [
         "title",
         "title_translation",
