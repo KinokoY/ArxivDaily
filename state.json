@@ -271,6 +271,10 @@
     "20261217T123500Z-cb806e15-084b3074bc52": {
       "attempts": 1,
       "created_at": "2026-12-17T12:35:00.226919+00:00"
+    },
+    "20261218T121008Z-a532e61a-38be10a5389f": {
+      "attempts": 0,
+      "created_at": "2026-12-18T12:10:08.016234+00:00"
     }
   },
   "collection": {
@@ -12014,6 +12018,115 @@
       "run_id": "20261217T123500Z-cb806e15",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261218T121008Z-a532e61a-38be10a5389f": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/18/20261218T121008Z-a532e61a-38be10a5389f.md",
+      "chain_root": "20261218T121008Z-a532e61a-38be10a5389f",
+      "chain_roots": [
+        "20261218T121008Z-a532e61a-38be10a5389f"
+      ],
+      "content_hash": "38be10a5389fd7e6561e432e6e6a5997890c895fd46df3e9866f719a3e314ede",
+      "created_at": "2026-12-18T12:10:08.016234+00:00",
+      "day": "2026-12-18",
+      "digest_id": "20261218T121008Z-a532e61a-38be10a5389f",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/20",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "The Segment Anything Model (SAM) has demonstrated strong zero-shot promptable segmentation, but remains vulnerable to white-box adversarial perturbations. Full-model adversarial training is computationally expensive and may degrade the general representation that makes SAM broadly useful. Low-rank adaptation offers a parameter-efficient alternative, yet conventional LoRA assigns the same rank to every adapted layer and ignores the non-uniform vulnerability of SAM's image encoder. We propose \\textbf{Robuster SAM}, a parameter-efficient defense that allocates LoRA capacity according to the adversarial sensitivity of different encoder pathways. Given adversarial examples, we estimate each pathway's contribution to the segmentation loss through the interaction between its activation and loss gradient. Pathways with higher contribution receive larger LoRA ranks, while the remaining pathways use smaller ranks. The original SAM is kept frozen, and only the resulting mixed-rank adapters are optimized through adversarial training. Experiments across three segmentation datasets and multiple adaptive attacks show that Robuster SAM improves white-box robustness while maintaining a favorable trainable-parameter budget. Evaluation on 14 clean zero-shot benchmarks {indicates competitive clean box-prompt segmentation performance}. Comparisons with uniform-rank LoRA and controlled pathway ablations validate that the identified vulnerability hierarchy provides an effective basis for allocating robust adaptation capacity. The code is available on https://github.com/qsong2001/robuter-sam.",
+            "authors": [
+              "Qi Song",
+              "Yingjie Lu",
+              "Ziyuan Luo",
+              "Ka Chun Cheung",
+              "Simon See",
+              "Renjie Wan"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.29075v1",
+            "published": "2026-12-17T16:27:23+00:00",
+            "title": "Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation",
+            "updated": "2026-12-17T16:27:23+00:00",
+            "version_id": "2612.29075v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "transferable_objective"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segment anything"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segment anything model"
+                    },
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "SAM"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.29075v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "Segment Anything Model（SAM）已展现出强大的零样本可提示分割能力，但仍易受白盒对抗扰动影响。全模型对抗训练计算代价高昂，且可能损害使SAM具有广泛用途的通用表征。低秩自适应提供了一种参数高效的替代方案，但传统LoRA为每个自适应层分配相同的秩，忽视了SAM图像编码器脆弱性的非均匀分布。我们提出\\textbf{Robuster SAM}，这是一种参数高效的防御方法，根据不同编码器通路的对抗敏感性分配LoRA容量。给定对抗样本，我们通过各通路激活与损失梯度之间的交互来估计其对分割损失的贡献。贡献较高的通路获得更大的LoRA秩，其余通路则使用较小的秩。原始SAM保持冻结，仅通过对抗训练优化由此得到的混合秩适配器。在三个分割数据集和多种自适应攻击上的实验表明，Robuster SAM在保持有利的可训练参数预算的同时提升了白盒鲁棒性。在14个干净零样本基准上的评估{表明其具有有竞争力的干净框提示分割性能}。与均匀秩LoRA的比较及受控通路消融验证了所识别的脆弱性层级为分配鲁棒自适应容量提供了有效依据。代码见 https://github.com/qsong2001/robuter-sam。",
+            "title_zh": "Robuster SAM：通过攻击条件低秩容量分配增强Segment Anything的鲁棒性"
+          }
+        }
+      ],
+      "notification_hash": "a5a2d85d82bf26cf77d054cfdaf7733ebd022ac5b4860bdb0ec9955090dae32b",
+      "recovery_of": [],
+      "rendered": {
+        "2612.29075": "rendered_inline_translation"
+      },
+      "run_id": "20261218T121008Z-a532e61a",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
