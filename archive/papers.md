@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-18 | Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding | 待翻译 | [arXiv 2612.29421v1](https://arxiv.org/abs/2612.29421v1) |
-| 2026-12-18 | Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation | 待翻译 | [arXiv 2612.29075v1](https://arxiv.org/abs/2612.29075v1) |
+| 2026-12-18 | Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation | Robuster SAM：通过攻击条件低秩容量分配增强Segment Anything的鲁棒性 | [arXiv 2612.29075v1](https://arxiv.org/abs/2612.29075v1) |
 | 2026-12-18 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | 待翻译 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
 | 2026-12-18 | TeleMatte: Synthesizing Video Matting Data for Background Replacement in Video Calls | 待翻译 | [arXiv 2612.27925v1](https://arxiv.org/abs/2612.27925v1) |
 | 2026-12-17 | Do Text-Promptable Models Find the Lesion They Are Told To? Towards Segmenting the Lesion a Radiologist Names | 文本提示模型能找到它们被指定的病灶吗？迈向分割放射科医生所指名的病灶 | [arXiv 2612.26666v1](https://arxiv.org/abs/2612.26666v1) |
