@@ -50053,7 +50053,9 @@
       ]
     },
     "2612.29421": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-18T12:10:08.016234+00:00",
@@ -50073,6 +50075,38 @@
         "published": "2026-12-17T18:57:40+00:00",
         "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
         "updated": "2026-12-17T18:57:40+00:00",
+        "version_id": "2612.29421v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.29421v1"
       },
       "rule_hits": [
@@ -50111,6 +50145,11 @@
         "version_id": "2612.29421v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-18T12:10:08.016234+00:00",
+        "run_id": "20261218T121008Z-a532e61a",
+        "stage": "selection"
+      },
       "versions": [
         "2612.29421v1"
       ]
