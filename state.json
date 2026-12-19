@@ -12164,9 +12164,16 @@
       "content_hash": "f34814c66af3933af965c2e41793501a31ae1ff2a4a5a6f95e3c133ca2a262a7",
       "created_at": "2026-12-19T11:38:18.216359+00:00",
       "day": "2026-12-19",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "76610973",
+        "status": "confirmed"
+      },
       "digest_id": "20261219T113818Z-785c9b95-f34814c66af3",
       "empty": true,
       "feedback_url": null,
+      "finished_at": "2026-12-19T11:43:02.752910+00:00",
       "items": [],
       "notification_hash": "fc0cab2475a0fc4a23f6f7a4a7c15918cd8e47174e260b20216e2f13fb0addb6",
       "quota_day": "2026-12-19",
@@ -12174,7 +12181,7 @@
       "rendered": {},
       "run_id": "20261219T113818Z-785c9b95",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
