@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-19 | Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection | 待翻译 | [arXiv 2612.28369v1](https://arxiv.org/abs/2612.28369v1) |
+| 2026-12-19 | Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection | 观点被理解，细胞核被遗漏：评估视觉语言模型对Ki67染色细胞核的检测能力 | [arXiv 2612.28369v1](https://arxiv.org/abs/2612.28369v1) |
 | 2026-12-18 | Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding | 在关键之处分配令牌：面向3D掩码自编码的惊奇度驱动自适应令牌化 | [arXiv 2612.29421v1](https://arxiv.org/abs/2612.29421v1) |
 | 2026-12-18 | Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation | Robuster SAM：通过攻击条件低秩容量分配增强Segment Anything的鲁棒性 | [arXiv 2612.29075v1](https://arxiv.org/abs/2612.29075v1) |
 | 2026-12-18 | UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions | UX-JEPA：面向可变速率用户网页会话的稠密特征与世界建模 | [arXiv 2612.28897v1](https://arxiv.org/abs/2612.28897v1) |
