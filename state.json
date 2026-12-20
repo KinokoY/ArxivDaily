@@ -279,6 +279,10 @@
     "20261219T113818Z-785c9b95-f34814c66af3": {
       "attempts": 1,
       "created_at": "2026-12-19T11:38:18.216359+00:00"
+    },
+    "20261220T114608Z-cb8f41be-590ab27095bc": {
+      "attempts": 0,
+      "created_at": "2026-12-20T11:46:08.478979+00:00"
     }
   },
   "collection": {
@@ -917,6 +921,14 @@
       "query_reservations": 0,
       "review_ids": [],
       "send_attempts": 1
+    },
+    "2026-12-20": {
+      "alerts": [],
+      "full_ids": [],
+      "normal_digests": [],
+      "query_reservations": 0,
+      "review_ids": [],
+      "send_attempts": 0
     }
   },
   "digests": {
@@ -12182,6 +12194,27 @@
       "run_id": "20261219T113818Z-785c9b95",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261220T114608Z-cb8f41be-590ab27095bc": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/20/20261220T114608Z-cb8f41be-590ab27095bc.md",
+      "chain_root": "20261220T114608Z-cb8f41be-590ab27095bc",
+      "chain_roots": [
+        "20261220T114608Z-cb8f41be-590ab27095bc"
+      ],
+      "content_hash": "590ab27095bc6a0910a047d5c74a2618d2cb98691e87508d82a06e110bb1543b",
+      "created_at": "2026-12-20T11:46:08.478979+00:00",
+      "day": "2026-12-20",
+      "digest_id": "20261220T114608Z-cb8f41be-590ab27095bc",
+      "empty": true,
+      "feedback_url": null,
+      "items": [],
+      "notification_hash": "0df8903a4fac857cb3b0d803c65d389360f2565eacf2cec0ab42f71a04acd312",
+      "recovery_of": [],
+      "rendered": {},
+      "run_id": "20261220T114608Z-cb8f41be",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
