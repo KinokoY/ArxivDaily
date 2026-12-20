@@ -283,7 +283,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-19T11:38:18.216359+00:00"
+    "last_complete_end": "2026-12-20T11:46:08.478979+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -50253,6 +50253,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-19T11:38:18.216359+00:00",
+      "latest_version": "2612.28369v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-language models (VLMs) can localize objects described in natural language, but they have been evaluated mostly on natural images with few, well-separated objects. Can they detect nuclei in pathology images, where a single image contains hundreds of them? We address this question using Ki67-stained breast cancer immunohistochemistry images, in which nuclei often touch or overlap and staining intensity varies from dark brown to light blue, making Ki67-positive and Ki67-negative nuclei difficult to separate. We evaluate five recent VLMs with strong object detection performance in a zero-shot setting and compare them with K-CLUE, a recent nucleus-specialized segmentation and clustering method that requires no Ki67 training annotations. Each model is queried separately for Ki67-positive and Ki67-negative nuclei using four prompt variants, and the predicted points are matched to the ground-truth point annotations. WeVisOne-VL-2B achieves precision comparable to K-CLUE and correctly classifies 97% of successfully localized nuclei. However, the VLMs miss a substantial fraction of nuclei, and their recall falls further behind K-CLUE as nucleus count increases. Tiled inference, which reduces the number of nuclei per query, increases recall for all models but does not close the gap with K-CLUE. Exhaustive detection, rather than stain classification, remains the main limitation of the evaluated VLMs on this task.",
@@ -53897,10 +53898,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-20",
+      "discovered_candidates": 38,
+      "discovered_papers": 38,
       "run_id": "20261220T114608Z-cb8f41be",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-20T11:46:00+00:00",
+          "seen": 6123,
+          "start": "2026-12-06T11:46:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-20T11:46:08.478979+00:00",
       "window": {
         "end": "2026-12-20T11:46:08.478979+00:00",
