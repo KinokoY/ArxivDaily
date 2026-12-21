@@ -51040,6 +51040,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-21T14:31:22.290122+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Reasoning segmentation requires multimodal large language models (MLLMs) to identify and segment target regions through visual reasoning. However, existing methods face two key challenges: (1) inaccurate reasoning and (2) a mismatch between reasoning and spatial grounding, where correct reasoning does not always lead to correct localization. To address these challenges, we propose Look Where You Reason, a framework consisting of Dual-View On-Policy Distillation (DV-OPD) and Reasoning-Guided Spatial Grounding (RSG). First, DV-OPD calibrates what the student reasons. Its teacher combines target-crop evidence with the full image and provides token-level supervision for reasoning and answers along student-generated trajectories. This strengthens the student's ability to reason about targets from the full image alone. Second, RSG directs where the student looks. By supervising reasoning-guided spatial routing, RSG explicitly links reasoning representations to specific image regions. The resulting grounding memory guides box prediction and allows localization learning to indirectly supervise reasoning representations. Both components are used only during training, introducing no additional inference cost. Experiments show that our 3B model outperforms all methods using the same backbone. Our 4B model achieves 70.7\\% gIoU and 65.9\\% cIoU on the ReasonSeg test set, outperforming even 7B-13B models. These improvements generalize across model families and scales.",
@@ -51064,6 +51065,17 @@
         "updated": "2026-12-18T02:12:35+00:00",
         "version_id": "2612.29883v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -51148,7 +51160,7 @@
         "source": "matched",
         "version_id": "2612.29883v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.29883v1"
       ]
