@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-21 | Agentic Proofreading for Live-Cell Microscopy Tracking | 待翻译 | [arXiv 2612.30657v1](https://arxiv.org/abs/2612.30657v1) |
-| 2026-12-21 | Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model | 待翻译 | [arXiv 2612.30321v1](https://arxiv.org/abs/2612.30321v1) |
+| 2026-12-21 | Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model | 使用冻结的多模态语言模型即开即用地解决3D脑部MRI任务 | [arXiv 2612.30321v1](https://arxiv.org/abs/2612.30321v1) |
 | 2026-12-21 | Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models | 待翻译 | [arXiv 2612.29883v1](https://arxiv.org/abs/2612.29883v1) |
 | 2026-12-21 | SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation | 待翻译 | [arXiv 2612.29622v1](https://arxiv.org/abs/2612.29622v1) |
 | 2026-12-19 | Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection | 观点被理解，细胞核被遗漏：评估视觉语言模型对Ki67染色细胞核的检测能力 | [arXiv 2612.28369v1](https://arxiv.org/abs/2612.28369v1) |
