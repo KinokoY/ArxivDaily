@@ -51184,6 +51184,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-21T14:31:22.290122+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "We show that a frozen generalist multimodal language model (e.g., GPT) can solve 3D brain MRI segmentation and classification out of the box, without task-specific training, labeled examples, or external medical predictors. Rather than predicting voxel maps or diagnoses directly from raw images, we give the model a 3D volume and a Python interpreter inside a simple offline sandbox, where it inspects 2D slices, writes and executes classical 3D image-processing code, and visually checks its outputs. In effect, it solves each scan by synthesizing a case-specific analysis program at test time. Across nine public brain MRI benchmarks, this zero-shot approach matches or outperforms four 3D MRI foundation models and supervised baselines on most tasks, and naturally adapts to an external postoperative glioma cohort lacking contrast-enhanced scans where fixed multi-sequence networks degrade. Analyzing the generated programs and errors reveals that fine-grained subregion classification can remain challenging even when targets are accurately localized, and motivates a simple adaptive controller that substantially cuts inference cost while preserving error recovery on difficult scans. More broadly, these findings point to an alternative paradigm for medical image analysis: using generalist models to revisit classical image processing on demand, rather than training specialist discriminative networks for every new task. The code is publicly available at https://github.com/fdu-farm/Generalist-MRI.",
@@ -51210,6 +51211,17 @@
         "updated": "2026-12-18T08:55:05+00:00",
         "version_id": "2612.30321v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -51312,7 +51324,7 @@
         "source": "matched",
         "version_id": "2612.30321v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.30321v1"
       ]
@@ -51367,6 +51379,17 @@
         "updated": "2026-12-18T12:50:35+00:00",
         "version_id": "2612.30657v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
