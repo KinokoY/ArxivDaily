@@ -7,7 +7,7 @@
 | 2026-12-21 | Agentic Proofreading for Live-Cell Microscopy Tracking | 用于活细胞显微追踪的智能体校对 | [arXiv 2612.30657v1](https://arxiv.org/abs/2612.30657v1) |
 | 2026-12-21 | Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model | 使用冻结的多模态语言模型即开即用地解决3D脑部MRI任务 | [arXiv 2612.30321v1](https://arxiv.org/abs/2612.30321v1) |
 | 2026-12-21 | Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models | 在你推理之处观察：用于蒸馏推理分割模型的推理引导空间定位 | [arXiv 2612.29883v1](https://arxiv.org/abs/2612.29883v1) |
-| 2026-12-21 | SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation | 待翻译 | [arXiv 2612.29622v1](https://arxiv.org/abs/2612.29622v1) |
+| 2026-12-21 | SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation | SAM-FoundationX：一个开源、端到端、毫米级精度的零样本6自由度姿态估计感知流水线 | [arXiv 2612.29622v1](https://arxiv.org/abs/2612.29622v1) |
 | 2026-12-19 | Point Taken, Nuclei Missed: Evaluating Vision-Language Models for Ki67-Stained Nucleus Detection | 观点被理解，细胞核被遗漏：评估视觉语言模型对Ki67染色细胞核的检测能力 | [arXiv 2612.28369v1](https://arxiv.org/abs/2612.28369v1) |
 | 2026-12-18 | Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding | 在关键之处分配令牌：面向3D掩码自编码的惊奇度驱动自适应令牌化 | [arXiv 2612.29421v1](https://arxiv.org/abs/2612.29421v1) |
 | 2026-12-18 | Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation | Robuster SAM：通过攻击条件低秩容量分配增强Segment Anything的鲁棒性 | [arXiv 2612.29075v1](https://arxiv.org/abs/2612.29075v1) |

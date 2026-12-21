@@ -51028,11 +51028,8 @@
         "version_id": "2612.29622v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-21T14:31:22.290122+00:00",
-        "run_id": "20261221T143122Z-929475ba",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "SAM-FoundationX：一个开源、端到端、毫米级精度的零样本6自由度姿态估计感知流水线",
       "versions": [
         "2612.29622v1"
       ]
