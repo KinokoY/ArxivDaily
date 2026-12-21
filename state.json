@@ -51034,7 +51034,9 @@
       ]
     },
     "2612.30321": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-21T14:31:22.290122+00:00",
@@ -51061,6 +51063,55 @@
         "published": "2026-12-18T08:55:05+00:00",
         "title": "Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model",
         "updated": "2026-12-18T08:55:05+00:00",
+        "version_id": "2612.30321v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "MRI"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "multimodal language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.30321v1"
       },
       "rule_hits": [
@@ -51116,6 +51167,11 @@
         "version_id": "2612.30321v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-21T14:31:22.290122+00:00",
+        "run_id": "20261221T143122Z-929475ba",
+        "stage": "selection"
+      },
       "versions": [
         "2612.30321v1"
       ]
