@@ -52191,9 +52191,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We train 15 configurations (ResNet-50 CNNs, nnU-Net, transformers and four foundation-model encoders: FLAIR, RETFound, MedSAM, RetSAM) on IDRiD, DDR and FGADR with three seeds under one protocol (nnU-Net with its own pipeline), including two encoder pairs that differ only in their initial weights.",
+          "No foundation model outperformed the best standard model in-domain: nnU-Net and SegFormer were the only models not significantly worse than the best on all three datasets, retinal pretraining gave no consistent gain over matched ImageNet encoders, and freezing the encoder never improved mAUPR."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是糖网病灶分割的基础模型受控基准验证，比较不同编码器/架构、预训练、外部泛化与退化稳健性；没有提出推理分割机制、空间/位置推理到掩码的方法、医学分割 DPO/RL、拓扑/结构目标，也没有新的可迁移优化目标及其理论依据。规则命中的 transferable_objective 仅是泛化评测与预训练效果验证，不构成方法或目标贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 10,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Diabetic retinopathy (DR) lesion segmentation can make the evidence behind a grade inspectable, but annotations are scarce, and results rarely leave the dataset a model was trained on. Foundation models pretrained on retinal or medical images promise to relax this bottleneck, yet their benefit has not been separated from differences in architecture and training. We train 15 configurations (ResNet-50 CNNs, nnU-Net, transformers and four foundation-model encoders: FLAIR, RETFound, MedSAM, RetSAM) on IDRiD, DDR and FGADR with three seeds under one protocol (nnU-Net with its own pipeline), including two encoder pairs that differ only in their initial weights. We evaluate them in-domain, on three external datasets (MAPLES-DR, e-ophtha, DIARETDB1), across predicted image-quality strata and under synthetic degradations, with paired bootstrap tests. No foundation model outperformed the best standard model in-domain: nnU-Net and SegFormer were the only models not significantly worse than the best on all three datasets, retinal pretraining gave no consistent gain over matched ImageNet encoders, and freezing the encoder never improved mAUPR. In external evaluation, nnU-Net was never significantly outperformed in any of the nine train--test pairs, RETFound improved over its ImageNet counterpart on MAPLES-DR and e-ophtha but not on DIARETDB1, and in-domain rank predicted external rank after training on DDR but not on FGADR. Pooling the three training sets matched or exceeded the best single training set on every external test set for all five models tested, significantly in 6 of 15 comparisons. Strong defocus degraded every model most, and microaneurysm AUPR stayed below 19\\% on DDR and FGADR. We release splits, weights and code at https://github.com/jerofad/retina-lesion-benchmark",
         "authors": [
@@ -52242,6 +52261,7 @@
         "source": "matched",
         "version_id": "2612.32485v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -52278,12 +52298,7 @@
         "source": "matched",
         "version_id": "2612.32485v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-22T13:39:27.859264+00:00",
-        "run_id": "20261222T133927Z-6b356af9",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.32485v1"
       ]
