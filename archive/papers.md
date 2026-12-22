@@ -9,7 +9,7 @@
 | 2026-12-22 | EmbedWarp: Transform the Embedding, Not the Input | EmbedWarp：变换嵌入，而非输入 | [arXiv 2612.34268v1](https://arxiv.org/abs/2612.34268v1) |
 | 2026-12-22 | Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins | 超越掩码：利用易混概念边际审计开放词汇分割数据集 | [arXiv 2612.33540v1](https://arxiv.org/abs/2612.33540v1) |
 | 2026-12-22 | Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything | 不要以IoU评判边界框：截断会破坏Segment Anything | [arXiv 2612.32521v1](https://arxiv.org/abs/2612.32521v1) |
-| 2026-12-22 | Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation | 待翻译 | [arXiv 2612.32485v1](https://arxiv.org/abs/2612.32485v1) |
+| 2026-12-22 | Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation | 基础模型能否改善糖尿病视网膜病变病灶分割？一项受控的多数据集验证 | [arXiv 2612.32485v1](https://arxiv.org/abs/2612.32485v1) |
 | 2026-12-22 | UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | UAV-RVOS：面向在线航空指代视频目标分割的基准与以表示为重心的适配方法 | [arXiv 2612.31850v1](https://arxiv.org/abs/2612.31850v1) |
 | 2026-12-22 | ParaGen-Bench: A Benchmark for Neural Network Parameter Generation | ParaGen-Bench：神经网络参数生成基准 | [arXiv 2612.31592v1](https://arxiv.org/abs/2612.31592v1) |
 | 2026-12-21 | Agentic Proofreading for Live-Cell Microscopy Tracking | 用于活细胞显微追踪的智能体校对 | [arXiv 2612.30657v1](https://arxiv.org/abs/2612.30657v1) |
