@@ -52091,6 +52091,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Online Referring Video Object Segmentation (Online RVOS) aims to segment language-specified targets as video frames arrive, using only current and past visual observations. However, existing RVOS benchmarks provide limited coverage of real-world low altitude UAV videos, where small targets, visually similar instances, and changing aerial viewpoints challenge language-guided segmentation. To investigate this setting, we introduce UAV-RVOS, a benchmark comprising 671 real-world UAV videos, 1,899 video-text-mask pairs, and 93,178 uniquely annotated sampled frames with human-written referring expressions. The same domain characteristics that make aerial RVOS challenging also complicate the adaptation of pretrained video segmentation models. In particular, substantial differences from conventional videos, coupled with limited domain-specific supervision, call for an effective and parameter-efficient adaptation strategy. To address this challenge, we propose AeroFuse, a representation-centric adaptation framework built upon frozen SAM3. Specifically, AeroFuse adapts the language-conditioned multi-scale visual representations in SAM3's detection pathway through spatial token-level language interaction and expression-level, scale-specific feature modulation, while retaining the pretrained segmentation and online tracking mechanisms. With approximately 1.25M additional parameters in the full video inference model, AeroFuse achieves the best overall performance among the evaluated methods on UAV-RVOS while maintaining competitive results on established RVOS benchmarks.",
@@ -52112,6 +52113,17 @@
         "updated": "2026-12-19T02:34:45+00:00",
         "version_id": "2612.31850v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -52182,7 +52194,7 @@
         "source": "matched",
         "version_id": "2612.31850v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.31850v1"
       ]
