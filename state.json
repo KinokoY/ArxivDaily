@@ -52779,11 +52779,13 @@
         "version_id": "2612.34268v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-22T13:39:27.859264+00:00",
-        "run_id": "20261222T133927Z-6b356af9",
-        "stage": "translation"
+      "title_zh": "EmbedWarp：变换嵌入，而非输入",
+      "translation": {
+        "abstract_zh": "视觉基础模型在生物医学成像分割中的效果日益显著。然而，将其应用于体数据时，往往需要即时探索不同的空间朝向，以准确分割具有复杂几何形态的结构。由于这些模型作用于预先计算好的图像嵌入，且缺乏变换等变特征，改变输入朝向需要昂贵的重新编码，这限制了交互式工作流的效率。我们提出 EmbedWarp，一个直接在视觉基础模型特征空间中学习空间变换的框架。EmbedWarp 能够跨朝向和尺度复用已有的嵌入，而无需重复进行体数据编码。我们的方法同时支持 2D 和 3D 变换，并设计为可适配不同的基础模型架构。我们在显微镜和医学成像数据上为 $μ$SAM2 和 nnInteractive 训练了 EmbedWarp，涵盖自动分割和可提示分割任务。对于 $μ$SAM2，它平均弥合了与重新编码之间超过 90% 的差距，同时将运行时间最多缩短 50 倍。总体而言，EmbedWarp 提出了一种将预训练特征适配于变换的新方法。此外，它通过在实践中支持对朝向的快速交互式探索，推动了基于基础模型的应用。我们的代码和训练好的模型可在 https://github.com/computational-cell-analytics/embedwarp 获取。",
+        "title_zh": "EmbedWarp：变换嵌入，而非输入"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2612.34268v1"
       ]
