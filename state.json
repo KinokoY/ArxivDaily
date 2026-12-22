@@ -53143,11 +53143,8 @@
         "version_id": "2612.34499v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-22T13:39:27.859264+00:00",
-        "run_id": "20261222T133927Z-6b356af9",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "用 SAM3 统一免训练水下开放词汇分割",
       "versions": [
         "2612.34499v1"
       ]

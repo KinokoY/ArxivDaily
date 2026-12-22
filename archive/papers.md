@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-22 | Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3 | 待翻译 | [arXiv 2612.34499v1](https://arxiv.org/abs/2612.34499v1) |
+| 2026-12-22 | Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3 | 用 SAM3 统一免训练水下开放词汇分割 | [arXiv 2612.34499v1](https://arxiv.org/abs/2612.34499v1) |
 | 2026-12-22 | RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis | 待翻译 | [arXiv 2612.34423v1](https://arxiv.org/abs/2612.34423v1) |
 | 2026-12-22 | EmbedWarp: Transform the Embedding, Not the Input | EmbedWarp：变换嵌入，而非输入 | [arXiv 2612.34268v1](https://arxiv.org/abs/2612.34268v1) |
 | 2026-12-22 | Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins | 超越掩码：利用易混概念边际审计开放词汇分割数据集 | [arXiv 2612.33540v1](https://arxiv.org/abs/2612.33540v1) |
