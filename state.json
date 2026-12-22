@@ -52086,7 +52086,8 @@
     },
     "2612.31850": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -52214,6 +52215,11 @@
         "version_id": "2612.31850v1"
       },
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-22T13:39:27.859264+00:00",
+        "run_id": "20261222T133927Z-6b356af9",
+        "stage": "translation"
+      },
       "versions": [
         "2612.31850v1"
       ]
