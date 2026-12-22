@@ -51930,7 +51930,9 @@
       ]
     },
     "2612.31592": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
@@ -51951,6 +51953,47 @@
         "published": "2026-12-18T20:17:20+00:00",
         "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
         "updated": "2026-12-18T20:17:20+00:00",
+        "version_id": "2612.31592v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.31592v1"
       },
       "rule_hits": [
@@ -51998,6 +52041,11 @@
         "version_id": "2612.31592v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-22T13:39:27.859264+00:00",
+        "run_id": "20261222T133927Z-6b356af9",
+        "stage": "selection"
+      },
       "versions": [
         "2612.31592v1"
       ]
