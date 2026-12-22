@@ -52422,9 +52422,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "While the recent Segment Anything Model 3 (SAM3) offers a promising foundation for training-free underwater open-vocabulary segmentation (TF-UOVS), directly applying it to complex aquatic environments yields suboptimal results.",
+          "we propose UOVSAM, a unified training-free framework that turns isolated SAM3 proposals into consistent predictions."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文关注水下开放词汇分割的无训练统一框架，核心是SAM3候选区域的词汇校准、实例仲裁与语义聚合，不涉及医学影像推理分割、隐含/空间推理到像素掩码的机制，也无RL或DPO方法贡献。虽命中transferable_objective，但实际是训练无关的后处理流程，未提出有理论依据且可迁移到目标任务的优化目标，因此与关注方向无关。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 5,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Comprehensive underwater scene understanding requires perceiving targets at both instance and semantic levels. While the recent Segment Anything Model 3 (SAM3) offers a promising foundation for training-free underwater open-vocabulary segmentation (TF-UOVS), directly applying it to complex aquatic environments yields suboptimal results. Our analysis reveals that evaluating text prompts in isolation induces target-level category misidentification and redundant masks alongside scene-level pixel assignment conflicts. To bridge this gap, we propose UOVSAM, a unified training-free framework that turns isolated SAM3 proposals into consistent predictions. Specifically, Vocabulary-Wide Regional Calibration leverages frozen SigLIP2 to re-evaluate candidate regions across the full vocabulary, coupling semantic likelihood with geometric objectness. Building on this, Collaborative Instance Arbitration eliminates duplicate masks via category-aligned priority decay, while Collaborative Semantic Aggregation fuses regional distributions with local crop completion and contextual responses to resolve pixel ownership across overlapping targets and background boundaries. Extensive experiments on MARIS and UOVSBench demonstrate that UOVSAM significantly outperforms existing methods across both instance and semantic segmentation tasks without extra training. Our code will be available at https://github.com/1upsteam1/UOVSAM.",
         "authors": [
@@ -52489,6 +52508,7 @@
         "source": "matched",
         "version_id": "2612.34499v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -52537,12 +52557,7 @@
         "source": "matched",
         "version_id": "2612.34499v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-22T13:39:27.859264+00:00",
-        "run_id": "20261222T133927Z-6b356af9",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.34499v1"
       ]
