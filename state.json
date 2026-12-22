@@ -52336,9 +52336,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we propose RoboColon, a diagnostic pipeline that employs multi-agent debate with iterative correction to achieve concise, evidence-based polyp image diagnosis.",
+          "we invoke task-specific evidence models for lesion localization, guideline retrieval and segmentation.",
+          "we propose PolypDebate, a staged claim-level debate paradigm, where agents independently formulate diagnoses, cross-review one another's claims, and revise those less reliable claims, ultimately to generate the final diagnosis.",
+          "we propose PolypTrust, a matrix that enhances diagnostic accuracy by evaluating multi-agents'responses through confidence scoring and selecting the most reliable answer to construct the final diagnosis."
+        ],
+        "dpo_is_method": false,
+        "reason": "该工作核心是多智能体辩论、声明级交叉复核与置信度选择，用于生成证据约束的息肉诊断报告；分割仅作为证据抽取模块之一被调用，并未提出从隐含请求或空间/位置推理到像素掩码的推理分割机制，也没有RL/DPO方法贡献或可迁移的优化目标理论。因此与重点研究方向关联有限，不纳入。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 28,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未说明证据抽取中的分割模型是否属于本文方法，也未说明其是否接收语言或空间/位置推理指令并输出对应像素掩码。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Lacking explicit evidence constraints, the reasoning processes of vision-language models often yield plausible yet inaccurate diagnoses. Multi-agent debate frameworks, which has recently emerged, attempt to mitigate this bias by introducing diverse perspectives through free-form discussions. However, such free-form discussions lack explicit evidence constraints, resulting unsupported reasoning,and textual noise spread during the interaction. To address these issues, we propose RoboColon, a diagnostic pipeline that employs multi-agent debate with iterative correction to achieve concise, evidence-based polyp image diagnosis. First, to lay a foundation for the diagnosis, we design a novel evidence extraction process, where we invoke task-specific evidence models for lesion localization, guideline retrieval and segmentation. Second, we propose PolypDebate, a staged claim-level debate paradigm, where agents independently formulate diagnoses, cross-review one another's claims, and revise those less reliable claims, ultimately to generate the final diagnosis. This staged process restricts the discussion scope to suppress textual noise while grounding diagnostic claims in visual and clinical guideline evidence. Finally, we propose PolypTrust, a matrix that enhances diagnostic accuracy by evaluating multi-agents'responses through confidence scoring and selecting the most reliable answer to construct the final diagnosis. Experiments demonstrate that RoboColon outperforms single-agent and multi-agent baselines by an average of 5%, achieving an average LLM-Score of 88.09 for report-level quality, a Colon-DLC score of 82.50 for attribute-level correctness, and a Textual-NSR of 0.83 for the noise ratio. These results demonstrate that RoboColon enables more evidence-grounded and concise polyp diagnosis, suppressing unsupported diagnostic content.",
         "authors": [
@@ -52412,6 +52435,7 @@
         "source": "matched",
         "version_id": "2612.34423v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -52469,12 +52493,7 @@
         "source": "matched",
         "version_id": "2612.34423v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-22T13:39:27.859264+00:00",
-        "run_id": "20261222T133927Z-6b356af9",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.34423v1"
       ]
