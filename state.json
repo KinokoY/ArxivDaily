@@ -52614,6 +52614,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision foundation models have become increasingly effective for segmentation in biomedical imaging. However, their application to volumetric data often requires exploring different spatial orientations on-the-fly to accurately segment structures with complex geometries. Since these models operate on precomputed image embeddings and lack transformation-equivariant features, changing the input orientation requires expensive re-encoding, limiting the efficiency of interactive workflows. We introduce EmbedWarp, a framework for learning spatial transformations directly in the feature space of vision foundation models. EmbedWarp enables the reuse of existing embeddings across orientations and scales without repeated volumetric encoding. Our approach supports transformations in both 2D and 3D and is designed to accommodate different foundation model architectures. We train EmbedWarp for $μ$SAM2 and nnInteractive across microscopy and medical imaging, covering automatic and promptable segmentation tasks. For $μ$SAM2, it closes on average over 90% of the gap to re-encoding while cutting the runtime by up to 50 times. Overall, EmbedWarp introduces a novel method for pretrained feature adaptation to transformations. Furthermore, it advances foundation model-based applications by enabling fast interactive exploration of orientations in practice. Our code and trained models are available at https://github.com/computational-cell-analytics/embedwarp.",
@@ -52631,6 +52632,17 @@
         "updated": "2026-12-21T08:19:17+00:00",
         "version_id": "2612.34268v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -52699,7 +52711,7 @@
         "source": "matched",
         "version_id": "2612.34268v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.34268v1"
       ]
@@ -52753,6 +52765,17 @@
         "updated": "2026-12-21T09:54:54+00:00",
         "version_id": "2612.34423v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -52915,6 +52938,17 @@
         "updated": "2026-12-21T10:45:09+00:00",
         "version_id": "2612.34499v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
