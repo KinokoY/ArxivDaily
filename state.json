@@ -287,6 +287,10 @@
     "20261221T143122Z-929475ba-7b956a0dfc46": {
       "attempts": 1,
       "created_at": "2026-12-21T14:31:22.290122+00:00"
+    },
+    "20261222T133927Z-6b356af9-ab959b36a9a4": {
+      "attempts": 0,
+      "created_at": "2026-12-22T13:39:27.859264+00:00"
     }
   },
   "collection": {
@@ -12459,6 +12463,330 @@
       "run_id": "20261221T143122Z-929475ba",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261222T133927Z-6b356af9-ab959b36a9a4": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/22/20261222T133927Z-6b356af9-ab959b36a9a4.md",
+      "chain_root": "20261222T133927Z-6b356af9-ab959b36a9a4",
+      "chain_roots": [
+        "20261222T133927Z-6b356af9-ab959b36a9a4"
+      ],
+      "content_hash": "ab959b36a9a45be4e1eb1dc2fe77ddc0685c22aff784afa849d39e2890047167",
+      "created_at": "2026-12-22T13:39:27.859264+00:00",
+      "day": "2026-12-22",
+      "digest_id": "20261222T133927Z-6b356af9-ab959b36a9a4",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/22",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Vision foundation models have become increasingly effective for segmentation in biomedical imaging. However, their application to volumetric data often requires exploring different spatial orientations on-the-fly to accurately segment structures with complex geometries. Since these models operate on precomputed image embeddings and lack transformation-equivariant features, changing the input orientation requires expensive re-encoding, limiting the efficiency of interactive workflows. We introduce EmbedWarp, a framework for learning spatial transformations directly in the feature space of vision foundation models. EmbedWarp enables the reuse of existing embeddings across orientations and scales without repeated volumetric encoding. Our approach supports transformations in both 2D and 3D and is designed to accommodate different foundation model architectures. We train EmbedWarp for $μ$SAM2 and nnInteractive across microscopy and medical imaging, covering automatic and promptable segmentation tasks. For $μ$SAM2, it closes on average over 90% of the gap to re-encoding while cutting the runtime by up to 50 times. Overall, EmbedWarp introduces a novel method for pretrained feature adaptation to transformations. Furthermore, it advances foundation model-based applications by enabling fast interactive exploration of orientations in practice. Our code and trained models are available at https://github.com/computational-cell-analytics/embedwarp.",
+            "authors": [
+              "Fatma Müge Tekin",
+              "Anwai Archit",
+              "Constantin Pape"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.34268v1",
+            "published": "2026-12-21T08:19:17+00:00",
+            "title": "EmbedWarp: Transform the Embedding, Not the Input",
+            "updated": "2026-12-21T08:19:17+00:00",
+            "version_id": "2612.34268v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "transferable_objective"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM2"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.34268v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "视觉基础模型在生物医学成像分割中的效果日益显著。然而，将其应用于体数据时，往往需要即时探索不同的空间朝向，以准确分割具有复杂几何形态的结构。由于这些模型作用于预先计算好的图像嵌入，且缺乏变换等变特征，改变输入朝向需要昂贵的重新编码，这限制了交互式工作流的效率。我们提出 EmbedWarp，一个直接在视觉基础模型特征空间中学习空间变换的框架。EmbedWarp 能够跨朝向和尺度复用已有的嵌入，而无需重复进行体数据编码。我们的方法同时支持 2D 和 3D 变换，并设计为可适配不同的基础模型架构。我们在显微镜和医学成像数据上为 $μ$SAM2 和 nnInteractive 训练了 EmbedWarp，涵盖自动分割和可提示分割任务。对于 $μ$SAM2，它平均弥合了与重新编码之间超过 90% 的差距，同时将运行时间最多缩短 50 倍。总体而言，EmbedWarp 提出了一种将预训练特征适配于变换的新方法。此外，它通过在实践中支持对朝向的快速交互式探索，推动了基于基础模型的应用。我们的代码和训练好的模型可在 https://github.com/computational-cell-analytics/embedwarp 获取。",
+            "title_zh": "EmbedWarp：变换嵌入，而非输入"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Promptable concept segmentation models such as SAM 3 can return geometrically precise masks for semantically wrong concepts: a poster person segmented as person, a statue, a reflection. CAFE established this dissociation in controlled benchmarks; we address the operational counterpart -- datasets these models have already produced. Re-querying the frozen generator with explicit confusable concepts yields a per-instance semantic competition margin (target score minus best confusable score on the same region) that ranks semantic errors far better than the model's own confidence. For person against {poster, statue, reflection, mannequin}, margin AUC is 0.933 in London (generator score 0.417, worse than chance), replicated without tuning in Brno (0.926 vs. 0.694; precision@10 1.00 vs. 0.20), and 0.875 on the full retail population. Negative margin occurred in 16/44 LLM-adjudicated errors and 0/251 real annotations (London+Brno). Blind human review by the authors, with metrics recomputed from the preserved labels for all 473 items behind these numbers, reproduces or exceeds them (margin AUC 0.939 in Brno; trigger precision 24/26 = 0.92, so the point criterion >= 0.90 passes but statistical superiority over 0.90 is not demonstrated). At the same review budget, the margin queue beats a DINO embedding kNN queue, the generator score, and random in every scope. On CAFE's human ground truth, an oracle competitor reaches AUC 0.904, while generic competitors fall below the generator score (0.739 vs. 0.865): the competitor must be an error hypothesis, not a guess. The validated contribution is restricted to person and, under a frozen protocol, car (AUC 0.846); bicycle and bench fail their gates. No inter-rater agreement statistic is claimed; the blinded 593-item package is released for independent checking.",
+            "authors": [
+              "Lucas Coimbra",
+              "Gustavo Moreira"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.LG"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.33540v1",
+            "published": "2026-12-20T18:13:21+00:00",
+            "title": "Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins",
+            "updated": "2026-12-20T18:13:21+00:00",
+            "version_id": "2612.33540v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "transferable_objective"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.33540v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "诸如 SAM 3 的可提示概念分割模型能够为语义上错误的概念返回几何精确的掩码：海报上的人被分割为 person、雕像、倒影。CAFE 在受控基准中确立了这种分离；我们处理其操作层面的对应问题——这些模型已经生成的数据集。用明确的易混概念重新查询冻结的生成器，可得到逐实例的语义竞争边际（同一区域上目标得分减去最佳易混概念得分），其对语义错误的排序远优于模型自身的置信度。对于 person 对抗 {poster, statue, reflection, mannequin}，边际 AUC 在伦敦为 0.933（生成器得分为 0.417，比随机还差），在布尔诺无需调参即可复现（0.926 对 0.694；precision@10 为 1.00 对 0.20），并在完整零售人群上达到 0.875。负边际出现在 16/44 个经 LLM 裁决的错误中，而在 0/251 个真实标注中（伦敦+布尔诺）。作者进行的盲人审核，从这 473 个条目背后所保留的标签重新计算全部指标，结果复现或超过了上述数值（布尔诺边际 AUC 为 0.939；触发 precision 为 24/26 = 0.92，因此点准则 >= 0.90 通过，但未证明统计上优于 0.90）。在相同审核预算下，边际队列在每个范围内都优于 DINO 嵌入 kNN 队列、生成器得分和随机。在 CAFE 的人工真值上，预言机竞争概念达到 AUC 0.904，而通用竞争概念低于生成器得分（0.739 对 0.865）：竞争概念必须是一个错误假设，而不是猜测。经验证的贡献仅限于 person，以及在冻结协议下的 car（AUC 0.846）；bicycle 和 bench 未通过其门限。未主张任何评分者间一致性统计量；包含 593 个条目的盲化包已发布以供独立核查。",
+            "title_zh": "超越掩码：利用易混概念边际审计开放词汇分割数据集"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Promptable segmentation models such as the Segment Anything Model (SAM) turn a prompt, often a bounding box, into an object mask. In practice the box comes from a human annotator, a detector or a vision-language model (VLM), and it is rarely perfect. Many methods therefore build on SAM to make it robust to such boxes. However, they often measure box error by its overlap (IoU) with the ground-truth box. This number can be the same for a box that adds background and one that cuts off part of the object. Here, we show that, at equal box IoU, the final mask depends on this difference, and that truncation is the most damaging error. Yet real prompters truncate far less often: on natural images they truncate at most 30% of their boxes, whereas the standard box perturbation used to evaluate methods such as Stable-SAM truncates 85%. Synthetic evaluation therefore overstates the gains of robust methods and can change their ranking. We instead fit a box generator on real boxes. Its boxes rank methods closer to human boxes than the standard perturbation does, and we use them to train a small head on a frozen SAM that adjusts the embedding of each box. Trained only on COCO and applied to SAM 2.1, it raises the mask IoU of truncating human boxes from 60.9 to 70.5 and of all human boxes from 76.8 to 80.1, above Stable-SAM even when it is retrained on our boxes, and with fewer good masks damaged.",
+            "authors": [
+              "Simon Ravé",
+              "Pejman Rasti",
+              "David Rousseau"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.32521v1",
+            "published": "2026-12-19T19:17:36+00:00",
+            "title": "Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything",
+            "updated": "2026-12-19T19:17:36+00:00",
+            "version_id": "2612.32521v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "transferable_objective"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segment anything"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segment anything model"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM 2"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.32521v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "可提示分割模型（如Segment Anything Model，SAM）将一个提示（通常是边界框）转换为对象掩码。在实践中，边界框来自人工标注者、检测器或视觉语言模型（VLM），并且很少是完美的。因此，许多方法在SAM的基础上构建，以使其对此类边界框具有鲁棒性。然而，它们通常通过边界框与真值框的重叠度（IoU）来衡量边界框误差。对于一个增加了背景的边界框和一个截断了对象一部分的边界框，这个数值可能相同。在这里，我们表明，在边界框IoU相等的情况下，最终掩码取决于这种差异，并且截断是最具破坏性的误差。然而，真实的提示源截断的频率要低得多：在自然图像上，它们最多截断30%的边界框，而用于评估Stable-SAM等方法的标准边界框扰动会截断85%。因此，合成评估会夸大鲁棒方法的收益，并可能改变它们的排名。作为替代，我们在真实边界框上拟合了一个边界框生成器。与标准扰动相比，它生成的边界框使方法的排名更接近人类边界框，并且我们使用它们来训练冻结SAM上的一个小型头部，以调整每个边界框的嵌入。仅在COCO上训练并应用于SAM 2.1，它将被截断的人类边界框的掩码IoU从60.9提高到70.5，并将全部人类边界框的掩码IoU从76.8提高到80.1，即使Stable-SAM在我们的边界框上重新训练，也优于Stable-SAM，并且损坏的优秀掩码更少。",
+            "title_zh": "不要以IoU评判边界框：截断会破坏Segment Anything"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Online Referring Video Object Segmentation (Online RVOS) aims to segment language-specified targets as video frames arrive, using only current and past visual observations. However, existing RVOS benchmarks provide limited coverage of real-world low altitude UAV videos, where small targets, visually similar instances, and changing aerial viewpoints challenge language-guided segmentation. To investigate this setting, we introduce UAV-RVOS, a benchmark comprising 671 real-world UAV videos, 1,899 video-text-mask pairs, and 93,178 uniquely annotated sampled frames with human-written referring expressions. The same domain characteristics that make aerial RVOS challenging also complicate the adaptation of pretrained video segmentation models. In particular, substantial differences from conventional videos, coupled with limited domain-specific supervision, call for an effective and parameter-efficient adaptation strategy. To address this challenge, we propose AeroFuse, a representation-centric adaptation framework built upon frozen SAM3. Specifically, AeroFuse adapts the language-conditioned multi-scale visual representations in SAM3's detection pathway through spatial token-level language interaction and expression-level, scale-specific feature modulation, while retaining the pretrained segmentation and online tracking mechanisms. With approximately 1.25M additional parameters in the full video inference model, AeroFuse achieves the best overall performance among the evaluated methods on UAV-RVOS while maintaining competitive results on established RVOS benchmarks.",
+            "authors": [
+              "Kai Ye",
+              "Guangyue Meng",
+              "Jianghang Lin",
+              "Jiayi Ji",
+              "Pingyang Dai",
+              "Liujuan Cao"
+            ],
+            "categories": [
+              "cs.CV",
+              "cs.AI"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.31850v1",
+            "published": "2026-12-19T02:34:45+00:00",
+            "title": "UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation",
+            "updated": "2026-12-19T02:34:45+00:00",
+            "version_id": "2612.31850v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "language-guided segmentation"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.31850v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "在线指代视频目标分割（Online RVOS）旨在随着视频帧到达，仅利用当前和过去的视觉观测，对语言指定的目标进行分割。然而，现有 RVOS 基准对真实世界低空 UAV 视频的覆盖有限，而这类视频中的小目标、视觉上相似的实例以及不断变化的航空视角对语言引导的分割提出了挑战。为研究这一设定，我们引入了 UAV-RVOS，一个包含 671 个真实世界 UAV 视频、1,899 个视频-文本-掩码对以及 93,178 个带有由人工撰写指代表达的唯一标注采样帧的基准。使航空 RVOS 具有挑战性的相同领域特性，也使预训练视频分割模型的适配变得复杂。具体而言，与传统视频的显著差异，再加上有限的领域特定监督，要求一种有效且参数高效的适配策略。为应对这一挑战，我们提出了 AeroFuse，一个构建于冻结 SAM3 之上的以表示为重心的适配框架。具体而言，AeroFuse 通过空间 token 级语言交互以及表达级、尺度特定的特征调制，对 SAM3 检测路径中语言条件下的多尺度视觉表示进行适配，同时保留预训练的分割与在线跟踪机制。在全视频推理模型中仅增加约 1.25M 额外参数的情况下，AeroFuse 在 UAV-RVOS 上取得了所评估方法中的最佳总体性能，同时在已有 RVOS 基准上保持了有竞争力的结果。",
+            "title_zh": "UAV-RVOS：面向在线航空指代视频目标分割的基准与以表示为重心的适配方法"
+          }
+        }
+      ],
+      "notification_hash": "73ce6e59df11f2d7efdb14c084ee036b3694a48837b67d05a909f22c39d4b145",
+      "recovery_of": [],
+      "rendered": {
+        "2612.31850": "rendered_inline_translation",
+        "2612.32521": "rendered_inline_translation",
+        "2612.33540": "rendered_inline_translation",
+        "2612.34268": "rendered_inline_translation"
+      },
+      "run_id": "20261222T133927Z-6b356af9",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
