@@ -4,6 +4,14 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-22 | Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3 | 待翻译 | [arXiv 2612.34499v1](https://arxiv.org/abs/2612.34499v1) |
+| 2026-12-22 | RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis | 待翻译 | [arXiv 2612.34423v1](https://arxiv.org/abs/2612.34423v1) |
+| 2026-12-22 | EmbedWarp: Transform the Embedding, Not the Input | 待翻译 | [arXiv 2612.34268v1](https://arxiv.org/abs/2612.34268v1) |
+| 2026-12-22 | Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins | 待翻译 | [arXiv 2612.33540v1](https://arxiv.org/abs/2612.33540v1) |
+| 2026-12-22 | Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything | 待翻译 | [arXiv 2612.32521v1](https://arxiv.org/abs/2612.32521v1) |
+| 2026-12-22 | Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation | 待翻译 | [arXiv 2612.32485v1](https://arxiv.org/abs/2612.32485v1) |
+| 2026-12-22 | UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | 待翻译 | [arXiv 2612.31850v1](https://arxiv.org/abs/2612.31850v1) |
+| 2026-12-22 | ParaGen-Bench: A Benchmark for Neural Network Parameter Generation | 待翻译 | [arXiv 2612.31592v1](https://arxiv.org/abs/2612.31592v1) |
 | 2026-12-21 | Agentic Proofreading for Live-Cell Microscopy Tracking | 用于活细胞显微追踪的智能体校对 | [arXiv 2612.30657v1](https://arxiv.org/abs/2612.30657v1) |
 | 2026-12-21 | Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model | 使用冻结的多模态语言模型即开即用地解决3D脑部MRI任务 | [arXiv 2612.30321v1](https://arxiv.org/abs/2612.30321v1) |
 | 2026-12-21 | Look Where You Reason: Reasoning-Guided Spatial Grounding for Distilling Reasoning Segmentation Models | 在你推理之处观察：用于蒸馏推理分割模型的推理引导空间定位 | [arXiv 2612.29883v1](https://arxiv.org/abs/2612.29883v1) |
