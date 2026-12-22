@@ -289,7 +289,7 @@
       "created_at": "2026-12-21T14:31:22.290122+00:00"
     },
     "20261222T133927Z-6b356af9-ab959b36a9a4": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-22T13:39:27.859264+00:00"
     }
   },
@@ -951,10 +951,12 @@
     "2026-12-22": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261222T133927Z-6b356af9-ab959b36a9a4"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -12467,6 +12469,8 @@
     "20261222T133927Z-6b356af9-ab959b36a9a4": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/22/20261222T133927Z-6b356af9-ab959b36a9a4.md",
+      "attempt_run": "20261222T133927Z-6b356af9",
+      "attempt_started": "2026-12-22T13:48:55.928823+00:00",
       "chain_root": "20261222T133927Z-6b356af9-ab959b36a9a4",
       "chain_roots": [
         "20261222T133927Z-6b356af9-ab959b36a9a4"
@@ -12777,6 +12781,7 @@
         }
       ],
       "notification_hash": "73ce6e59df11f2d7efdb14c084ee036b3694a48837b67d05a909f22c39d4b145",
+      "quota_day": "2026-12-22",
       "recovery_of": [],
       "rendered": {
         "2612.31850": "rendered_inline_translation",
@@ -12786,7 +12791,7 @@
       },
       "run_id": "20261222T133927Z-6b356af9",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -52598,6 +52603,7 @@
       ]
     },
     "2612.31850": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -52621,7 +52627,18 @@
         "transfer_evidence": false,
         "uncertainty": []
       },
-      "events": [],
+      "delivery_chain": "20261222T133927Z-6b356af9-ab959b36a9a4",
+      "events": [
+        {
+          "at": "2026-12-22T13:48:55.928823+00:00",
+          "digest_id": "20261222T133927Z-6b356af9-ab959b36a9a4",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
@@ -52646,6 +52663,7 @@
         "updated": "2026-12-19T02:34:45+00:00",
         "version_id": "2612.31850v1"
       },
+      "pending_digest": "20261222T133927Z-6b356af9-ab959b36a9a4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -52870,6 +52888,7 @@
       ]
     },
     "2612.32521": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -52897,7 +52916,18 @@
           "全文是否包含医学推理分割或与空间/位置推理到像素掩码机制相关的实验"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261222T133927Z-6b356af9-ab959b36a9a4",
+      "events": [
+        {
+          "at": "2026-12-22T13:48:55.928823+00:00",
+          "digest_id": "20261222T133927Z-6b356af9-ab959b36a9a4",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
@@ -52918,6 +52948,7 @@
         "updated": "2026-12-19T19:17:36+00:00",
         "version_id": "2612.32521v1"
       },
+      "pending_digest": "20261222T133927Z-6b356af9-ab959b36a9a4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -53048,6 +53079,7 @@
       ]
     },
     "2612.33540": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -53075,7 +53107,18 @@
           "未涉及 RL 或 DPO，且与医学推理分割的直接关联未得到支持。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261222T133927Z-6b356af9-ab959b36a9a4",
+      "events": [
+        {
+          "at": "2026-12-22T13:48:55.928823+00:00",
+          "digest_id": "20261222T133927Z-6b356af9-ab959b36a9a4",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
@@ -53096,6 +53139,7 @@
         "updated": "2026-12-20T18:13:21+00:00",
         "version_id": "2612.33540v1"
       },
+      "pending_digest": "20261222T133927Z-6b356af9-ab959b36a9a4",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -53190,6 +53234,7 @@
       ]
     },
     "2612.34268": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -53218,7 +53263,18 @@
           "摘要未明确该学习目标/损失是否构成可迁移的优化目标，而非仅用于加速嵌入复用。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261222T133927Z-6b356af9-ab959b36a9a4",
+      "events": [
+        {
+          "at": "2026-12-22T13:48:55.928823+00:00",
+          "digest_id": "20261222T133927Z-6b356af9-ab959b36a9a4",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
@@ -53239,6 +53295,7 @@
         "updated": "2026-12-21T08:19:17+00:00",
         "version_id": "2612.34268v1"
       },
+      "pending_digest": "20261222T133927Z-6b356af9-ab959b36a9a4",
       "presentation_modules": [
         "title",
         "title_translation",
