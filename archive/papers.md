@@ -10,7 +10,7 @@
 | 2026-12-22 | Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins | 超越掩码：利用易混概念边际审计开放词汇分割数据集 | [arXiv 2612.33540v1](https://arxiv.org/abs/2612.33540v1) |
 | 2026-12-22 | Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything | 不要以IoU评判边界框：截断会破坏Segment Anything | [arXiv 2612.32521v1](https://arxiv.org/abs/2612.32521v1) |
 | 2026-12-22 | Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation | 待翻译 | [arXiv 2612.32485v1](https://arxiv.org/abs/2612.32485v1) |
-| 2026-12-22 | UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | 待翻译 | [arXiv 2612.31850v1](https://arxiv.org/abs/2612.31850v1) |
+| 2026-12-22 | UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | UAV-RVOS：面向在线航空指代视频目标分割的基准与以表示为重心的适配方法 | [arXiv 2612.31850v1](https://arxiv.org/abs/2612.31850v1) |
 | 2026-12-22 | ParaGen-Bench: A Benchmark for Neural Network Parameter Generation | 待翻译 | [arXiv 2612.31592v1](https://arxiv.org/abs/2612.31592v1) |
 | 2026-12-21 | Agentic Proofreading for Live-Cell Microscopy Tracking | 用于活细胞显微追踪的智能体校对 | [arXiv 2612.30657v1](https://arxiv.org/abs/2612.30657v1) |
 | 2026-12-21 | Solving 3D Brain MRI Tasks Out of the Box with a Frozen Multimodal Language Model | 使用冻结的多模态语言模型即开即用地解决3D脑部MRI任务 | [arXiv 2612.30321v1](https://arxiv.org/abs/2612.30321v1) |
