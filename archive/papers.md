@@ -7,7 +7,7 @@
 | 2026-12-22 | Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3 | 待翻译 | [arXiv 2612.34499v1](https://arxiv.org/abs/2612.34499v1) |
 | 2026-12-22 | RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis | 待翻译 | [arXiv 2612.34423v1](https://arxiv.org/abs/2612.34423v1) |
 | 2026-12-22 | EmbedWarp: Transform the Embedding, Not the Input | EmbedWarp：变换嵌入，而非输入 | [arXiv 2612.34268v1](https://arxiv.org/abs/2612.34268v1) |
-| 2026-12-22 | Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins | 待翻译 | [arXiv 2612.33540v1](https://arxiv.org/abs/2612.33540v1) |
+| 2026-12-22 | Beyond the Mask: Auditing Open-Vocabulary Segmentation Datasets with Confusable-Concept Margins | 超越掩码：利用易混概念边际审计开放词汇分割数据集 | [arXiv 2612.33540v1](https://arxiv.org/abs/2612.33540v1) |
 | 2026-12-22 | Don't Judge a Box by Its IoU: Truncation Breaks Segment Anything | 待翻译 | [arXiv 2612.32521v1](https://arxiv.org/abs/2612.32521v1) |
 | 2026-12-22 | Do Foundation Models Improve Diabetic Retinopathy Lesion Segmentation? A Controlled Multi-Dataset Validation | 待翻译 | [arXiv 2612.32485v1](https://arxiv.org/abs/2612.32485v1) |
 | 2026-12-22 | UAV-RVOS: A Benchmark and Representation-Centric Adaptation for Online Aerial Referring Video Object Segmentation | 待翻译 | [arXiv 2612.31850v1](https://arxiv.org/abs/2612.31850v1) |
