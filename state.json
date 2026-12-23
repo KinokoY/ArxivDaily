@@ -15832,8 +15832,10 @@
         "url": "https://github.com/KinokoY/ArxivDaily/issues/13"
       },
       "2026-12-09": {
+        "cleanup_action": "close",
+        "cleanup_pending": "expired",
         "created_at": "2026-12-08T18:00:05.181220+00:00",
-        "last_read_at": "2026-12-22T13:39:27.859264+00:00",
+        "last_read_at": "2026-12-23T13:17:42.854459+00:00",
         "node_id": "I_kwDOU5T3Lc8AAAABmfAOjQ",
         "number": 14,
         "papers": {
