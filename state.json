@@ -52798,6 +52798,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisation in radiology reports guides surgical planning, follow-up, and biopsy. We propose to evaluate localisation directly in free-text reports, and publish a new benchmark based on CT-RATE and a comprehensive set of localisation metrics. Across five VLMs, lobe and segment localisations stay at or below .21 and .04 F1. We study inference-time refinement to correct generated reports without modifying the VLM. Self-refinement without external evidence gave no improvement, while correction with segmentation-derived evidence improved localisation at finer anatomical detail; however, false positives limit nodule detection below the strongest VLM. We propose Calibrated Gate, a Bayesian rule that weighs, claim by claim, segmenter agreement against the VLM's statements, calibrated by simple counting from contingency tables using labelled patients. Gated refinement retains the lobe and segment gains of segmentation-based refinement (+.25 and +.15 F1 on average) while preserving the strongest VLM's nodule detection.",
@@ -52816,6 +52817,17 @@
         "updated": "2026-12-14T12:01:16+00:00",
         "version_id": "2612.32312v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -52952,7 +52964,7 @@
         "source": "matched",
         "version_id": "2612.32312v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.32312v1"
       ]
@@ -53972,6 +53984,17 @@
         "updated": "2026-12-22T03:28:40+00:00",
         "version_id": "2612.36204v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_rl"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -54125,6 +54148,17 @@
         "updated": "2026-12-22T03:51:00+00:00",
         "version_id": "2612.36232v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_rl"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
