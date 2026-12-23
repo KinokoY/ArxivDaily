@@ -54118,7 +54118,8 @@
     },
     "2612.36232": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "title_translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -54274,6 +54275,11 @@
         "version_id": "2612.36232v1"
       },
       "stage": "rejected",
+      "stage_started": {
+        "at": "2026-12-23T13:17:42.854459+00:00",
+        "run_id": "20261223T131742Z-70033424",
+        "stage": "title_translation"
+      },
       "versions": [
         "2612.36232v1"
       ]
