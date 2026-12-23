@@ -295,7 +295,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-22T13:39:27.859264+00:00"
+    "last_complete_end": "2026-12-23T13:17:42.854459+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -52489,6 +52489,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "latest_version": "2612.31592v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Neural network parameter generation is a paradigm of producing the trained weights of a target network through a learned generator. It has emerged as a new direction for acquiring model parameters beyond hand-designed algorithms and backpropagation. However, the field still lacks a benchmark that enables comprehensive and standardized comparison across existing methods and provides a systematic understanding of the current state of development. To close this gap, we introduce ParaGen-Bench, the first benchmark for neural network parameter generation, covering image classification, text classification, image segmentation, reasoning, coding, multimodal understanding, and reinforcement learning. It comprises 44,000 trained checkpoints across 41 architectures and 29 datasets, each paired with 50 paraphrased prompts and structured metadata capturing training trajectories and hyperparameters. We conduct a comprehensive evaluation of ten representative methods spanning three paradigms: diffusion-based, hypernetwork-based, and large language model (LLM)-conditioned approaches. Results show that larger and more structurally complex target models exhibit greater performance gaps, parameter errors cause particularly severe downstream degradation in image segmentation and reinforcement learning, and gaps remain between generated and trained LoRA adapters across reasoning, coding, and multimodal tasks. Finally, we propose simple yet effective LLM-instructed parameter generation (LPG), a two-stage baseline that combines structure-aware weight tokenization with prompt-conditioned latent generation.",
@@ -52766,6 +52767,102 @@
         "2612.31850v1"
       ]
     },
+    "2612.32312": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "paper": {
+        "abstract": "Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisation in radiology reports guides surgical planning, follow-up, and biopsy. We propose to evaluate localisation directly in free-text reports, and publish a new benchmark based on CT-RATE and a comprehensive set of localisation metrics. Across five VLMs, lobe and segment localisations stay at or below .21 and .04 F1. We study inference-time refinement to correct generated reports without modifying the VLM. Self-refinement without external evidence gave no improvement, while correction with segmentation-derived evidence improved localisation at finer anatomical detail; however, false positives limit nodule detection below the strongest VLM. We propose Calibrated Gate, a Bayesian rule that weighs, claim by claim, segmenter agreement against the VLM's statements, calibrated by simple counting from contingency tables using labelled patients. Gated refinement retains the lobe and segment gains of segmentation-based refinement (+.25 and +.15 F1 on average) while preserving the strongest VLM's nodule detection.",
+        "authors": [
+          "Francesco Cremonesi",
+          "Giuseppe Orlando",
+          "Olivier Humbert",
+          "Marco Lorenzi"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.32312v1",
+        "published": "2026-12-14T12:01:16+00:00",
+        "title": "Where is the nodule? Refinement of nodule localisation in generated CT reports at inference time",
+        "updated": "2026-12-14T12:01:16+00:00",
+        "version_id": "2612.32312v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "CT"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "surgical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.32312v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.32312v1"
+      ]
+    },
     "2612.32485": {
       "attempts": {
         "selection": 1,
@@ -52792,6 +52889,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "latest_version": "2612.32485v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Diabetic retinopathy (DR) lesion segmentation can make the evidence behind a grade inspectable, but annotations are scarce, and results rarely leave the dataset a model was trained on. Foundation models pretrained on retinal or medical images promise to relax this bottleneck, yet their benefit has not been separated from differences in architecture and training. We train 15 configurations (ResNet-50 CNNs, nnU-Net, transformers and four foundation-model encoders: FLAIR, RETFound, MedSAM, RetSAM) on IDRiD, DDR and FGADR with three seeds under one protocol (nnU-Net with its own pipeline), including two encoder pairs that differ only in their initial weights. We evaluate them in-domain, on three external datasets (MAPLES-DR, e-ophtha, DIARETDB1), across predicted image-quality strata and under synthetic degradations, with paired bootstrap tests. No foundation model outperformed the best standard model in-domain: nnU-Net and SegFormer were the only models not significantly worse than the best on all three datasets, retinal pretraining gave no consistent gain over matched ImageNet encoders, and freezing the encoder never improved mAUPR. In external evaluation, nnU-Net was never significantly outperformed in any of the nine train--test pairs, RETFound improved over its ImageNet counterpart on MAPLES-DR and e-ophtha but not on DIARETDB1, and in-domain rank predicted external rank after training on DDR but not on FGADR. Pooling the three training sets matched or exceeded the best single training set on every external test set for all five models tested, significantly in 6 of 15 comparisons. Strong defocus degraded every model most, and microaneurysm AUPR stayed below 19\\% on DDR and FGADR. We release splits, weights and code at https://github.com/jerofad/retina-lesion-benchmark",
@@ -52939,6 +53037,7 @@
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.32521v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Promptable segmentation models such as the Segment Anything Model (SAM) turn a prompt, often a bounding box, into an object mask. In practice the box comes from a human annotator, a detector or a vision-language model (VLM), and it is rarely perfect. Many methods therefore build on SAM to make it robust to such boxes. However, they often measure box error by its overlap (IoU) with the ground-truth box. This number can be the same for a box that adds background and one that cuts off part of the object. Here, we show that, at equal box IoU, the final mask depends on this difference, and that truncation is the most damaging error. Yet real prompters truncate far less often: on natural images they truncate at most 30% of their boxes, whereas the standard box perturbation used to evaluate methods such as Stable-SAM truncates 85%. Synthetic evaluation therefore overstates the gains of robust methods and can change their ranking. We instead fit a box generator on real boxes. Its boxes rank methods closer to human boxes than the standard perturbation does, and we use them to train a small head on a frozen SAM that adjusts the embedding of each box. Trained only on COCO and applied to SAM 2.1, it raises the mask IoU of truncating human boxes from 60.9 to 70.5 and of all human boxes from 76.8 to 80.1, above Stable-SAM even when it is retrained on our boxes, and with fewer good masks damaged.",
@@ -53128,6 +53227,7 @@
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.33540v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Promptable concept segmentation models such as SAM 3 can return geometrically precise masks for semantically wrong concepts: a poster person segmented as person, a statue, a reflection. CAFE established this dissociation in controlled benchmarks; we address the operational counterpart -- datasets these models have already produced. Re-querying the frozen generator with explicit confusable concepts yields a per-instance semantic competition margin (target score minus best confusable score on the same region) that ranks semantic errors far better than the model's own confidence. For person against {poster, statue, reflection, mannequin}, margin AUC is 0.933 in London (generator score 0.417, worse than chance), replicated without tuning in Brno (0.926 vs. 0.694; precision@10 1.00 vs. 0.20), and 0.875 on the full retail population. Negative margin occurred in 16/44 LLM-adjudicated errors and 0/251 real annotations (London+Brno). Blind human review by the authors, with metrics recomputed from the preserved labels for all 473 items behind these numbers, reproduces or exceeds them (margin AUC 0.939 in Brno; trigger precision 24/26 = 0.92, so the point criterion >= 0.90 passes but statistical superiority over 0.90 is not demonstrated). At the same review budget, the margin queue beats a DINO embedding kNN queue, the generator score, and random in every scope. On CAFE's human ground truth, an oracle competitor reaches AUC 0.904, while generic competitors fall below the generator score (0.739 vs. 0.865): the competitor must be an error hypothesis, not a guess. The validated contribution is restricted to person and, under a frozen protocol, car (AUC 0.846); bicycle and bench fail their gates. No inter-rater agreement statistic is claimed; the blinded 593-item package is released for independent checking.",
@@ -53282,6 +53382,7 @@
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.34268v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision foundation models have become increasingly effective for segmentation in biomedical imaging. However, their application to volumetric data often requires exploring different spatial orientations on-the-fly to accurately segment structures with complex geometries. Since these models operate on precomputed image embeddings and lack transformation-equivariant features, changing the input orientation requires expensive re-encoding, limiting the efficiency of interactive workflows. We introduce EmbedWarp, a framework for learning spatial transformations directly in the feature space of vision foundation models. EmbedWarp enables the reuse of existing embeddings across orientations and scales without repeated volumetric encoding. Our approach supports transformations in both 2D and 3D and is designed to accommodate different foundation model architectures. We train EmbedWarp for $μ$SAM2 and nnInteractive across microscopy and medical imaging, covering automatic and promptable segmentation tasks. For $μ$SAM2, it closes on average over 90% of the gap to re-encoding while cutting the runtime by up to 50 times. Overall, EmbedWarp introduces a novel method for pretrained feature adaptation to transformations. Furthermore, it advances foundation model-based applications by enabling fast interactive exploration of orientations in practice. Our code and trained models are available at https://github.com/computational-cell-analytics/embedwarp.",
@@ -53420,6 +53521,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "latest_version": "2612.34423v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Lacking explicit evidence constraints, the reasoning processes of vision-language models often yield plausible yet inaccurate diagnoses. Multi-agent debate frameworks, which has recently emerged, attempt to mitigate this bias by introducing diverse perspectives through free-form discussions. However, such free-form discussions lack explicit evidence constraints, resulting unsupported reasoning,and textual noise spread during the interaction. To address these issues, we propose RoboColon, a diagnostic pipeline that employs multi-agent debate with iterative correction to achieve concise, evidence-based polyp image diagnosis. First, to lay a foundation for the diagnosis, we design a novel evidence extraction process, where we invoke task-specific evidence models for lesion localization, guideline retrieval and segmentation. Second, we propose PolypDebate, a staged claim-level debate paradigm, where agents independently formulate diagnoses, cross-review one another's claims, and revise those less reliable claims, ultimately to generate the final diagnosis. This staged process restricts the discussion scope to suppress textual noise while grounding diagnostic claims in visual and clinical guideline evidence. Finally, we propose PolypTrust, a matrix that enhances diagnostic accuracy by evaluating multi-agents'responses through confidence scoring and selecting the most reliable answer to construct the final diagnosis. Experiments demonstrate that RoboColon outperforms single-agent and multi-agent baselines by an average of 5%, achieving an average LLM-Score of 88.09 for report-level quality, a Colon-DLC score of 82.50 for attribute-level correctness, and a Textual-NSR of 0.83 for the noise ratio. These results demonstrate that RoboColon enables more evidence-grounded and concise polyp diagnosis, suppressing unsupported diagnostic content.",
@@ -53596,6 +53698,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
+      "latest_version": "2612.34499v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Comprehensive underwater scene understanding requires perceiving targets at both instance and semantic levels. While the recent Segment Anything Model 3 (SAM3) offers a promising foundation for training-free underwater open-vocabulary segmentation (TF-UOVS), directly applying it to complex aquatic environments yields suboptimal results. Our analysis reveals that evaluating text prompts in isolation induces target-level category misidentification and redundant masks alongside scene-level pixel assignment conflicts. To bridge this gap, we propose UOVSAM, a unified training-free framework that turns isolated SAM3 proposals into consistent predictions. Specifically, Vocabulary-Wide Regional Calibration leverages frozen SigLIP2 to re-evaluate candidate regions across the full vocabulary, coupling semantic likelihood with geometric objectness. Building on this, Collaborative Instance Arbitration eliminates duplicate masks via category-aligned priority decay, while Collaborative Semantic Aggregation fuses regional distributions with local crop completion and contextual responses to resolve pixel ownership across overlapping targets and background boundaries. Extensive experiments on MARIS and UOVSBench demonstrate that UOVSAM significantly outperforms existing methods across both instance and semantic segmentation tasks without extra training. Our code will be available at https://github.com/1upsteam1/UOVSAM.",
@@ -53726,6 +53829,164 @@
       "title_zh": "用 SAM3 统一免训练水下开放词汇分割",
       "versions": [
         "2612.34499v1"
+      ]
+    },
+    "2612.36204": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "paper": {
+        "abstract": "Open-vocabulary semantic segmentation (OVSS) inherits broad category generalization from vision-language models, but remains fragile under test-time corruptions that distort dense visual features. Existing adaptation methods often update models, memories, or prototypes using isolated high-confidence predictions. In dense prediction, these predictions can be confidently wrong, leading to noisy updates and semantic drift. We observe that, despite strong perturbations to individual patch tokens, reliable tokens from the same category often preserve a coherent distribution around a stable semantic center. Based on this observation, we propose \\emph{Distributional Residual Adaptation} (DRA), a test-time adaptation framework that models each category as a residual distribution anchored by its frozen CLIP text prototype. DRA decomposes target-domain shift into a cross-modal residual that corrects text-vision misalignment and a category-specific visual residual that captures shifted feature structure around the calibrated anchor. To estimate these residuals robustly, DRA uses promptable masks as spatial supports, verifies their semantic and geometric consistency, and retains reliable inner tokens. Online EM estimates visual residuals, while a GRPO-style group-relative objective calibrates the cross-modal residual from verified regions. The resulting category distributions serve directly as Gaussian discriminants for dense prediction. Experiments on clean and corrupted OVSS benchmarks show that DRA consistently outperforms existing test-time adaptation methods. Code and the extended appendix are available at https://github.com/skywalker11111/DRA",
+        "authors": [
+          "Jianhua Yang",
+          "Puze Wang",
+          "Junhui Yin",
+          "Muyi Sun",
+          "Man Zhang",
+          "Shengfeng He",
+          "Xinyu Zhang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.36204v1",
+        "published": "2026-12-22T03:28:40+00:00",
+        "title": "Distributional Residual Adaptation for Open-Vocabulary Segmentation",
+        "updated": "2026-12-22T03:28:40+00:00",
+        "version_id": "2612.36204v1"
+      },
+      "rule_hits": [
+        "general_rl"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "GRPO"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.36204v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.36204v1"
+      ]
+    },
+    "2612.36232": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "paper": {
+        "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+        "authors": [
+          "Lixin Wu",
+          "Yunfei Liu",
+          "Qiao Cheng",
+          "Yitao Duan"
+        ],
+        "categories": [
+          "cs.CL"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.36232v1",
+        "published": "2026-12-22T03:51:00+00:00",
+        "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+        "updated": "2026-12-22T03:51:00+00:00",
+        "version_id": "2612.36232v1"
+      },
+      "rule_hits": [
+        "general_rl"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "policy optimization"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "GRPO"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.36232v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.36232v1"
       ]
     }
   },
@@ -56935,10 +57196,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-23",
+      "discovered_candidates": 31,
+      "discovered_papers": 31,
       "run_id": "20261223T131742Z-70033424",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-23T13:17:00+00:00",
+          "seen": 6831,
+          "start": "2026-12-09T13:17:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-23T13:17:42.854459+00:00",
       "window": {
         "end": "2026-12-23T13:17:42.854459+00:00",

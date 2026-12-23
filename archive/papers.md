@@ -4,6 +4,9 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-23 | Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization | 待翻译 | [arXiv 2612.36232v1](https://arxiv.org/abs/2612.36232v1) |
+| 2026-12-23 | Distributional Residual Adaptation for Open-Vocabulary Segmentation | 待翻译 | [arXiv 2612.36204v1](https://arxiv.org/abs/2612.36204v1) |
+| 2026-12-23 | Where is the nodule? Refinement of nodule localisation in generated CT reports at inference time | 待翻译 | [arXiv 2612.32312v1](https://arxiv.org/abs/2612.32312v1) |
 | 2026-12-22 | Unifying Training-Free Underwater Open-Vocabulary Segmentation with SAM3 | 用 SAM3 统一免训练水下开放词汇分割 | [arXiv 2612.34499v1](https://arxiv.org/abs/2612.34499v1) |
 | 2026-12-22 | RoboColon: Evidence-Grounded Multi-Agent Collaboration for Trustworthy Polyp Diagnosis | RoboColon：面向可信息肉诊断的循证多智能体协作 | [arXiv 2612.34423v1](https://arxiv.org/abs/2612.34423v1) |
 | 2026-12-22 | EmbedWarp: Transform the Embedding, Not the Input | EmbedWarp：变换嵌入，而非输入 | [arXiv 2612.34268v1](https://arxiv.org/abs/2612.34268v1) |
