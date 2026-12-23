@@ -18380,6 +18380,8 @@
       },
       "2026-12-23": {
         "created_at": "2026-12-23T13:24:14.677881+00:00",
+        "node_id": "I_kwDOU5T3Lc8AAAABrixppA",
+        "number": 23,
         "papers": {
           "2612.32312": {
             "rule_trace": {
@@ -18454,7 +18456,8 @@
             "vote": "pending"
           }
         },
-        "status": "open"
+        "status": "open",
+        "url": "https://github.com/KinokoY/ArxivDaily/issues/23"
       }
     },
     "repository": "KinokoY/ArxivDaily"
