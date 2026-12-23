@@ -1,0 +1,124 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/23/20261223T131742Z-70033424-6e03cbf7e3e4.md",
+  "chain_roots": [
+    "20261223T131742Z-70033424-6e03cbf7e3e4"
+  ],
+  "content_hash": "6e03cbf7e3e4b665b63b87ec6252a452fdbdc4f4cd1be0df499c27197236fb05",
+  "day": "2026-12-23",
+  "digest_id": "20261223T131742Z-70033424-6e03cbf7e3e4",
+  "empty": false,
+  "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/23",
+  "items": [
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisation in radiology reports guides surgical planning, follow-up, and biopsy. We propose to evaluate localisation directly in free-text reports, and publish a new benchmark based on CT-RATE and a comprehensive set of localisation metrics. Across five VLMs, lobe and segment localisations stay at or below .21 and .04 F1. We study inference-time refinement to correct generated reports without modifying the VLM. Self-refinement without external evidence gave no improvement, while correction with segmentation-derived evidence improved localisation at finer anatomical detail; however, false positives limit nodule detection below the strongest VLM. We propose Calibrated Gate, a Bayesian rule that weighs, claim by claim, segmenter agreement against the VLM's statements, calibrated by simple counting from contingency tables using labelled patients. Gated refinement retains the lobe and segment gains of segmentation-based refinement (+.25 and +.15 F1 on average) while preserving the strongest VLM's nodule detection.",
+        "authors": [
+          "Francesco Cremonesi",
+          "Giuseppe Orlando",
+          "Olivier Humbert",
+          "Marco Lorenzi"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.32312v1",
+        "published": "2026-12-14T12:01:16+00:00",
+        "title": "Where is the nodule? Refinement of nodule localisation in generated CT reports at inference time",
+        "updated": "2026-12-14T12:01:16+00:00",
+        "version_id": "2612.32312v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "CT"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "surgical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.32312v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "用于为 3D CT 生成报告的视觉语言模型（VLM）很少能在侧别之外正确地对肺结节进行定位，而放射学报告中准确且详细的定位能够指导手术规划、随访和活检。我们提出直接在自由文本报告中评估定位，并基于 CT-RATE 发布一个新基准以及一套全面的定位指标。在五个 VLM 中，肺叶和肺段定位的 F1 值始终不高于 .21 和 .04。我们研究推理时改进，以在不修改 VLM 的情况下修正生成的报告。没有外部证据的自我改进没有带来任何提升，而利用分割衍生的证据进行修正则改善了更细解剖层面的定位；然而，假阳性使结节检测低于最强 VLM 的水平。我们提出 Calibrated Gate，这是一种贝叶斯规则，逐条陈述权衡分割器一致性与 VLM 的陈述，并通过使用有标注患者对列联表进行简单计数来校准。门控改进保留了基于分割的改进在肺叶和肺段上的增益（平均提高 +.25 和 +.15 F1），同时保持了最强 VLM 的结节检测性能。",
+        "title_zh": "结节在哪里？在推理时改进生成的 CT 报告中的结节定位"
+      }
+    }
+  ],
+  "notification_hash": "5e37da88b8fd57fb55826ca0fc37bcf821a32a08a003eb4dcc2b3520a42c087a",
+  "recovery_of": [],
+  "rendered": {
+    "2612.32312": "rendered_inline_translation"
+  },
+  "run_id": "20261223T131742Z-70033424",
+  "schema_version": 1
+}
