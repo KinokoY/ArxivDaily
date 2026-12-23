@@ -52771,9 +52771,34 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisation in radiology reports guides surgical planning, follow-up, and biopsy.",
+          "We propose to evaluate localisation directly in free-text reports, and publish a new benchmark based on CT-RATE and a comprehensive set of localisation metrics.",
+          "We study inference-time refinement to correct generated reports without modifying the VLM.",
+          "We propose Calibrated Gate, a Bayesian rule that weighs, claim by claim, segmenter agreement against the VLM's statements, calibrated by simple counting from contingency tables using labelled patients.",
+          "Gated refinement retains the lobe and segment gains of segmentation-based refinement (+.25 and +.15 F1 on average) while preserving the strongest VLM's nodule detection."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文直接研究3D CT报告中的肺结节解剖位置推理与定位评测，并提出推理时的Calibrated Gate贝叶斯校正规则，利用分割证据逐条校准VLM报告中的定位陈述。其贡献是医学影像空间/位置推理与分割证据融合的实质方法，而非仅背景提及；无RL/DPO方法贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 82,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未明确校正是仅修改自由文本中的解剖位置描述，还是直接输出像素级分割掩码。",
+          "Calibrated Gate的完整理论依据、跨数据集泛化性与分割器依赖程度未在摘要中充分说明。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisation in radiology reports guides surgical planning, follow-up, and biopsy. We propose to evaluate localisation directly in free-text reports, and publish a new benchmark based on CT-RATE and a comprehensive set of localisation metrics. Across five VLMs, lobe and segment localisations stay at or below .21 and .04 F1. We study inference-time refinement to correct generated reports without modifying the VLM. Self-refinement without external evidence gave no improvement, while correction with segmentation-derived evidence improved localisation at finer anatomical detail; however, false positives limit nodule detection below the strongest VLM. We propose Calibrated Gate, a Bayesian rule that weighs, claim by claim, segmenter agreement against the VLM's statements, calibrated by simple counting from contingency tables using labelled patients. Gated refinement retains the lobe and segment gains of segmentation-based refinement (+.25 and +.15 F1 on average) while preserving the strongest VLM's nodule detection.",
         "authors": [
@@ -52857,6 +52882,7 @@
         "source": "matched",
         "version_id": "2612.32312v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -52926,12 +52952,7 @@
         "source": "matched",
         "version_id": "2612.32312v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-23T13:17:42.854459+00:00",
-        "run_id": "20261223T131742Z-70033424",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.32312v1"
       ]
