@@ -53835,9 +53835,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "a test-time adaptation framework that models each category as a residual distribution anchored by its frozen CLIP text prototype.",
+          "Online EM estimates visual residuals, while a GRPO-style group-relative objective calibrates the cross-modal residual from verified regions.",
+          "Experiments on clean and corrupted OVSS benchmarks show that DRA consistently outperforms existing test-time adaptation methods."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文研究通用开放词汇语义分割的测试时自适应，而非医学推理分割、通用图像推理分割，也不是以 RL/DPO 为核心的方法贡献。其 GRPO-style 目标只是为校准跨模态残差而引入的一个组件，摘要没有给出 RL 训练机制、理论依据或向目标任务的迁移证据；整体更接近传统分割优化/自适应，缺乏纳入本清单的实质价值。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "irrelevant",
+        "score": 18,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Open-vocabulary semantic segmentation (OVSS) inherits broad category generalization from vision-language models, but remains fragile under test-time corruptions that distort dense visual features. Existing adaptation methods often update models, memories, or prototypes using isolated high-confidence predictions. In dense prediction, these predictions can be confidently wrong, leading to noisy updates and semantic drift. We observe that, despite strong perturbations to individual patch tokens, reliable tokens from the same category often preserve a coherent distribution around a stable semantic center. Based on this observation, we propose \\emph{Distributional Residual Adaptation} (DRA), a test-time adaptation framework that models each category as a residual distribution anchored by its frozen CLIP text prototype. DRA decomposes target-domain shift into a cross-modal residual that corrects text-vision misalignment and a category-specific visual residual that captures shifted feature structure around the calibrated anchor. To estimate these residuals robustly, DRA uses promptable masks as spatial supports, verifies their semantic and geometric consistency, and retains reliable inner tokens. Online EM estimates visual residuals, while a GRPO-style group-relative objective calibrates the cross-modal residual from verified regions. The resulting category distributions serve directly as Gaussian discriminants for dense prediction. Experiments on clean and corrupted OVSS benchmarks show that DRA consistently outperforms existing test-time adaptation methods. Code and the extended appendix are available at https://github.com/skywalker11111/DRA",
         "authors": [
@@ -53906,6 +53926,7 @@
         "source": "matched",
         "version_id": "2612.36204v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_rl"
       ],
@@ -53957,12 +53978,7 @@
         "source": "matched",
         "version_id": "2612.36204v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-23T13:17:42.854459+00:00",
-        "run_id": "20261223T131742Z-70033424",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.36204v1"
       ]
