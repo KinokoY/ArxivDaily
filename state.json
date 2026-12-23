@@ -53832,7 +53832,9 @@
       ]
     },
     "2612.36204": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
@@ -53854,6 +53856,54 @@
         "published": "2026-12-22T03:28:40+00:00",
         "title": "Distributional Residual Adaptation for Open-Vocabulary Segmentation",
         "updated": "2026-12-22T03:28:40+00:00",
+        "version_id": "2612.36204v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "GRPO"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.36204v1"
       },
       "rule_hits": [
@@ -53908,6 +53958,11 @@
         "version_id": "2612.36204v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-23T13:17:42.854459+00:00",
+        "run_id": "20261223T131742Z-70033424",
+        "stage": "selection"
+      },
       "versions": [
         "2612.36204v1"
       ]
