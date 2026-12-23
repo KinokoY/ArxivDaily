@@ -53916,9 +53916,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step.",
+          "Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment.",
+          "Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward.",
+          "Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文属于文本机器翻译中的同时翻译延迟—质量权衡，方法贡献是 GRPO 的 Pareto 优势改进，不涉及医学影像、图像推理分割、掩码预测或空间定位，也未提供向上述任务迁移的理论或实验证据。虽然 RL 是方法核心，但与当前研究兴趣的领域和任务不匹配。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "general_rl",
+        "score": 18,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未表明该 Pareto 策略优化可迁移到医学影像或通用图像推理分割。",
+          "未确认是否存在视觉推理分割任务中的理论或实验验证。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
         "authors": [
@@ -53983,6 +54007,7 @@
         "source": "matched",
         "version_id": "2612.36232v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_rl"
       ],
@@ -54033,12 +54058,7 @@
         "source": "matched",
         "version_id": "2612.36232v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-23T13:17:42.854459+00:00",
-        "run_id": "20261223T131742Z-70033424",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.36232v1"
       ]
