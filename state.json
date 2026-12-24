@@ -18613,6 +18613,382 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/23"
+      },
+      "2026-12-24": {
+        "created_at": "2026-12-24T13:34:17.508708+00:00",
+        "papers": {
+          "2612.33114": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "SAM"
+                  ],
+                  "keywords": {
+                    "SAM": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "SAM"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "semantic segmentation"
+                      }
+                    ]
+                  },
+                  "route": "transferable_objective"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.33114v1"
+            },
+            "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
+            "title_zh": "AwSAM：基于SAM-3的一次性无词表任意目标分割",
+            "url": "https://arxiv.org/abs/2612.33114v1",
+            "vote": "pending"
+          },
+          "2612.36310": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "SAM"
+                  ],
+                  "keywords": {
+                    "SAM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segment anything"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segment anything model"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "SAM"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "SAM 2"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "transferable_objective"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.36310v1"
+            },
+            "title": "Where Precision Matters: Selection-Regret Learning for Quantized SAM 2",
+            "title_zh": "精度至关重要之处：面向量化 SAM 2 的选择遗憾学习",
+            "url": "https://arxiv.org/abs/2612.36310v1",
+            "vote": "pending"
+          },
+          "2612.38173": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "medical"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "clinical"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "anatomical"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "lesion"
+                      }
+                    ],
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "medical reasoning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmenting"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "medical reasoning"
+                      }
+                    ],
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "GRPO"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmenting"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "medical reasoning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmenting"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.38173v1"
+            },
+            "title": "AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures",
+            "title_zh": "AR-ReasonSeg：基于解剖关系推理的病灶与关联结构联合分割",
+            "url": "https://arxiv.org/abs/2612.38173v1",
+            "vote": "pending"
+          },
+          "2612.39464": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "medical"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "large language model"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                },
+                {
+                  "groups": [
+                    "SEG",
+                    "VLM",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "reinforcement learning"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision language model"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "large language model"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.39464v1"
+            },
+            "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+            "title_zh": "SegScale：探索可泛化医学图像分割的缩放定律",
+            "url": "https://arxiv.org/abs/2612.39464v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
