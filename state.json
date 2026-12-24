@@ -54852,9 +54852,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Medical image segmentation involves outlining structures across diverse imaging modalities and organs.",
+          "We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text.",
+          "We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary.",
+          "By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models"
+        ],
+        "dpo_is_method": false,
+        "reason": "论文将医学图像分割重构为视觉语言模型的自回归边界坐标生成，使用图像与文本提示直接输出目标边界，并由文本坐标序列恢复掩码，属于语言/提示到像素几何的医学分割机制，和医学影像推理分割及位置到掩码的机制高度相关。摘要明确提到用强化学习提升掩码重叠，因此 RL 是本研究使用的方法而非基线，但未给出奖励、策略优化或训练细节；未涉及 DPO。其贡献主要是缩放规律与大规模跨模态泛化，而非对 RL 目标的理论分析，也没有向通用推理分割迁移的独立证据。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "medical_reasoning",
+        "score": 78,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要中的文本提示是否包含复杂隐含请求、空间/位置推理或真正意义上的推理分割指令，未在摘要中说明。",
+          "强化学习仅以一句“improved mask overlap through reinforcement learning”提及，缺少奖励设计、算法和消融，无法确认其是否为实质性方法贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
         "authors": [
@@ -54993,6 +55017,7 @@
         "source": "matched",
         "version_id": "2612.39464v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning",
         "general_rl"
@@ -55111,12 +55136,7 @@
         "source": "matched",
         "version_id": "2612.39464v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-24T13:27:13.505970+00:00",
-        "run_id": "20261224T132713Z-ebf9355c",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.39464v1"
       ]
