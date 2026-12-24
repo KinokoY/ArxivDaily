@@ -299,7 +299,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-23T13:17:42.854459+00:00"
+    "last_complete_end": "2026-12-24T13:27:13.505970+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -52178,6 +52178,7 @@
       "failures": {},
       "first_discovered": "2026-12-21T14:31:22.290122+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.29883v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Reasoning segmentation requires multimodal large language models (MLLMs) to identify and segment target regions through visual reasoning. However, existing methods face two key challenges: (1) inaccurate reasoning and (2) a mismatch between reasoning and spatial grounding, where correct reasoning does not always lead to correct localization. To address these challenges, we propose Look Where You Reason, a framework consisting of Dual-View On-Policy Distillation (DV-OPD) and Reasoning-Guided Spatial Grounding (RSG). First, DV-OPD calibrates what the student reasons. Its teacher combines target-crop evidence with the full image and provides token-level supervision for reasoning and answers along student-generated trajectories. This strengthens the student's ability to reason about targets from the full image alone. Second, RSG directs where the student looks. By supervising reasoning-guided spatial routing, RSG explicitly links reasoning representations to specific image regions. The resulting grounding memory guides box prediction and allows localization learning to indirectly supervise reasoning representations. Both components are used only during training, introducing no additional inference cost. Experiments show that our 3B model outperforms all methods using the same backbone. Our 4B model achieves 70.7\\% gIoU and 65.9\\% cIoU on the ReasonSeg test set, outperforming even 7B-13B models. These improvements generalize across model families and scales.",
@@ -52889,6 +52890,7 @@
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.31850v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Online Referring Video Object Segmentation (Online RVOS) aims to segment language-specified targets as video frames arrive, using only current and past visual observations. However, existing RVOS benchmarks provide limited coverage of real-world low altitude UAV videos, where small targets, visually similar instances, and changing aerial viewpoints challenge language-guided segmentation. To investigate this setting, we introduce UAV-RVOS, a benchmark comprising 671 real-world UAV videos, 1,899 video-text-mask pairs, and 93,178 uniquely annotated sampled frames with human-written referring expressions. The same domain characteristics that make aerial RVOS challenging also complicate the adaptation of pretrained video segmentation models. In particular, substantial differences from conventional videos, coupled with limited domain-specific supervision, call for an effective and parameter-efficient adaptation strategy. To address this challenge, we propose AeroFuse, a representation-centric adaptation framework built upon frozen SAM3. Specifically, AeroFuse adapts the language-conditioned multi-scale visual representations in SAM3's detection pathway through spatial token-level language interaction and expression-level, scale-specific feature modulation, while retaining the pretrained segmentation and online tracking mechanisms. With approximately 1.25M additional parameters in the full video inference model, AeroFuse achieves the best overall performance among the evaluated methods on UAV-RVOS while maintaining competitive results on established RVOS benchmarks.",
@@ -53047,6 +53049,7 @@
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.32312v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-Language Models (VLMs) generating reports for 3D CT rarely localise lung nodules correctly beyond laterality, yet accurate and detailed localisation in radiology reports guides surgical planning, follow-up, and biopsy. We propose to evaluate localisation directly in free-text reports, and publish a new benchmark based on CT-RATE and a comprehensive set of localisation metrics. Across five VLMs, lobe and segment localisations stay at or below .21 and .04 F1. We study inference-time refinement to correct generated reports without modifying the VLM. Self-refinement without external evidence gave no improvement, while correction with segmentation-derived evidence improved localisation at finer anatomical detail; however, false positives limit nodule detection below the strongest VLM. We propose Calibrated Gate, a Bayesian rule that weighs, claim by claim, segmenter agreement against the VLM's statements, calibrated by simple counting from contingency tables using labelled patients. Gated refinement retains the lobe and segment gains of segmentation-based refinement (+.25 and +.15 F1 on average) while preserving the strongest VLM's nodule detection.",
@@ -53543,6 +53546,75 @@
       "translation_provider": "llm",
       "versions": [
         "2612.32521v1"
+      ]
+    },
+    "2612.33114": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "paper": {
+        "abstract": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating points and boxes require specifying the target in every query image. Few-shot semantic segmentation (FSS) addresses this challenge by specifying a novel category at inference from a small set of annotated support examples. Existing FSS methods follow one of two routes: (i) converting support examples into geometric prompts by matching support and query patch features in a frozen VFM, which improves generalization but underperforms on fine-grained targets due to coarse patch features; or (ii) learning an explicit concept representation through meta-learning on base classes, tens of labeled images, or learned text-token conditioning, which improves performance but limits cross-domain generalization. We therefore ask whether a single annotated example can define a transferable concept directly, without meta-learning, additional annotated data, or a class name. We show that a frozen SAM-3 can hold such a concept in its prompt space, a shared token sequence into which its text, geometric, and visual-exemplar encoders write. Fitting concept tokens in this space bypasses the text encoder entirely, and thus the language prior that limits generalization. We introduce AwSAM, a vocabulary-free FSS framework that fits a set of concept tokens from a single annotated example by test-time optimization. We further study external localization cues by pairing the fitted tokens with point prompts from a simple closed-form discriminant on VFM features. AwSAM sets a new state-of-the-art in one-shot vocabulary-free FSS across 12 diverse benchmarks, outperforming the strongest prior method by 11.3 mIoU.",
+        "authors": [
+          "Deepank Kumar Singh",
+          "Anurag Nihal",
+          "Vedhus Hoskere"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.33114v1",
+        "published": "2026-12-20T10:41:22+00:00",
+        "title": "AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3",
+        "updated": "2026-12-20T10:41:22+00:00",
+        "version_id": "2612.33114v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.33114v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.33114v1"
       ]
     },
     "2612.33540": {
@@ -54219,6 +54291,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "latest_version": "2612.36204v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Open-vocabulary semantic segmentation (OVSS) inherits broad category generalization from vision-language models, but remains fragile under test-time corruptions that distort dense visual features. Existing adaptation methods often update models, memories, or prototypes using isolated high-confidence predictions. In dense prediction, these predictions can be confidently wrong, leading to noisy updates and semantic drift. We observe that, despite strong perturbations to individual patch tokens, reliable tokens from the same category often preserve a coherent distribution around a stable semantic center. Based on this observation, we propose \\emph{Distributional Residual Adaptation} (DRA), a test-time adaptation framework that models each category as a residual distribution anchored by its frozen CLIP text prototype. DRA decomposes target-domain shift into a cross-modal residual that corrects text-vision misalignment and a category-specific visual residual that captures shifted feature structure around the calibrated anchor. To estimate these residuals robustly, DRA uses promptable masks as spatial supports, verifies their semantic and geometric consistency, and retains reliable inner tokens. Online EM estimates visual residuals, while a GRPO-style group-relative objective calibrates the cross-modal residual from verified regions. The resulting category distributions serve directly as Gaussian discriminants for dense prediction. Experiments on clean and corrupted OVSS benchmarks show that DRA consistently outperforms existing test-time adaptation methods. Code and the extended appendix are available at https://github.com/skywalker11111/DRA",
@@ -54521,6 +54594,410 @@
       "title_zh": "Confucius4-T3PO: 通过帕累托策略优化的同声传译",
       "versions": [
         "2612.36232v1"
+      ]
+    },
+    "2612.36310": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "paper": {
+        "abstract": "Segment Anything Model 2 (SAM 2) generates multiple mask candidates for each prompt and selects one using its predicted-IoU head, but existing quantization objectives evaluate candidates independently and do not protect this selection process. We propose a mixed-precision quantization method that jointly learns the weights and a bit width for every layer, together with a teacher-relative selection-regret objective that penalizes only the additional mask quality forfeited by the quantized selector beyond its full-precision teacher. A controlled precision sweep over video propagation units shows that hard selection accuracy degrades significantly already at eight bits, even when candidate quality remains within half a percent of full precision, and that the damage increases with propagation depth. Precision learned using only the segmentation loss concentrates around the same predicted-IoU interface, which two independent routes single out. At an average precision of 4.79 bits, our method achieves 71.1 SA-V J&F and 0.743 COCO mIoU on SAM 2.1 Base+, whereas two mixed-precision baselines at the same budget preserve COCO accuracy but fall below 2.4 on video. At a matched budget, the regret objective raises candidate-set and selected-mask quality, each with a paired interval excluding zero.",
+        "authors": [
+          "Jaein Lee",
+          "YoungJoon Yoo"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.36310v1",
+        "published": "2026-12-22T05:21:27+00:00",
+        "title": "Where Precision Matters: Selection-Regret Learning for Quantized SAM 2",
+        "updated": "2026-12-22T05:21:27+00:00",
+        "version_id": "2612.36310v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM 2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.36310v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.36310v1"
+      ]
+    },
+    "2612.38173": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "paper": {
+        "abstract": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are insufficient in clinical scenarios that require explicit modeling of lesion-structure relations. To bridge this gap, we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation. To address this challenge, we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation. Specifically, it infers clinically coherent lesion-structure relations and generates target-specific spatial prompts, which a frozen promptable segmentation model subsequently converts into accurate masks. To optimize anatomical relation reasoning and target-specific spatial prompt generation, we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization. Specifically, ARSA-GRPO employs clinically graded relation rewards and spatial feedback over both targets, while a complementary difficulty-aware resampling strategy prioritizes challenging lesion-structure interactions to reduce bias toward easy cases and improve robustness on difficult cases. To support this task, we construct AR-LSS-9K, the first benchmark designed for AR-LSS, enabling training and evaluation of anatomical reasoning and dense segmentation. Extensive experiments demonstrate that AR-ReasonSeg consistently outperforms state-of-the-art medical reasoning and segmentation methods, establishing a strong benchmark for anatomically grounded medical image understanding. Code: https://github.com/wwlinzi/AR-ReasonSeg",
+        "authors": [
+          "Ziqian Wang",
+          "Chaoqun Wang",
+          "Shiyu Deng",
+          "Zhen Deng"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.38173v1",
+        "published": "2026-12-23T02:17:29+00:00",
+        "title": "AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures",
+        "updated": "2026-12-23T02:17:29+00:00",
+        "version_id": "2612.38173v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "general_rl",
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "lesion"
+                }
+              ],
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "GRPO"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ]
+            },
+            "route": "general_rl"
+          },
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical reasoning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.38173v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.38173v1"
+      ]
+    },
+    "2612.39464": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "paper": {
+        "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
+        "authors": [
+          "Sicheng Yang",
+          "Hongqiu Wang",
+          "Haipeng Zhou",
+          "Fei Song",
+          "Jiashu Xu",
+          "Rui Tang",
+          "Long Bai",
+          "Guang Yang",
+          "Nassir Navab",
+          "Yike Guo",
+          "Lei Zhu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39464v1",
+        "published": "2026-12-23T16:32:17+00:00",
+        "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+        "updated": "2026-12-23T16:32:17+00:00",
+        "version_id": "2612.39464v1"
+      },
+      "rule_hits": [
+        "medical_reasoning",
+        "general_rl"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          },
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reinforcement learning"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.39464v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.39464v1"
       ]
     }
   },
@@ -57772,10 +58249,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-24",
+      "discovered_candidates": 34,
+      "discovered_papers": 34,
       "run_id": "20261224T132713Z-ebf9355c",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-24T13:27:00+00:00",
+          "seen": 6871,
+          "start": "2026-12-10T13:27:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-24T13:27:13.505970+00:00",
       "window": {
         "end": "2026-12-24T13:27:13.505970+00:00",
