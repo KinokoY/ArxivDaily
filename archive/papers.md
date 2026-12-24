@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-24 | SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation | SegScale：探索可泛化医学图像分割的缩放定律 | [arXiv 2612.39464v1](https://arxiv.org/abs/2612.39464v1) |
 | 2026-12-24 | AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures | AR-ReasonSeg：基于解剖关系推理的病灶与关联结构联合分割 | [arXiv 2612.38173v1](https://arxiv.org/abs/2612.38173v1) |
-| 2026-12-24 | Where Precision Matters: Selection-Regret Learning for Quantized SAM 2 | 待翻译 | [arXiv 2612.36310v1](https://arxiv.org/abs/2612.36310v1) |
+| 2026-12-24 | Where Precision Matters: Selection-Regret Learning for Quantized SAM 2 | 精度至关重要之处：面向量化 SAM 2 的选择遗憾学习 | [arXiv 2612.36310v1](https://arxiv.org/abs/2612.36310v1) |
 | 2026-12-24 | AwSAM: One-Shot Vocabulary-Free Segmentation of Anything with SAM-3 | 待翻译 | [arXiv 2612.33114v1](https://arxiv.org/abs/2612.33114v1) |
 | 2026-12-23 | Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization | Confucius4-T3PO: 通过帕累托策略优化的同声传译 | [arXiv 2612.36232v1](https://arxiv.org/abs/2612.36232v1) |
 | 2026-12-23 | Distributional Residual Adaptation for Open-Vocabulary Segmentation | 面向开放词汇分割的分布残差适配 | [arXiv 2612.36204v1](https://arxiv.org/abs/2612.36204v1) |
