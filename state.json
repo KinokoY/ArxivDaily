@@ -297,7 +297,7 @@
       "created_at": "2026-12-23T13:17:42.854459+00:00"
     },
     "20261224T132713Z-ebf9355c-55f511c003b7": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-24T13:27:13.505970+00:00"
     }
   },
@@ -979,10 +979,12 @@
     "2026-12-24": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261224T132713Z-ebf9355c-55f511c003b7"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -12966,6 +12968,8 @@
     "20261224T132713Z-ebf9355c-55f511c003b7": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/24/20261224T132713Z-ebf9355c-55f511c003b7.md",
+      "attempt_run": "20261224T132713Z-ebf9355c",
+      "attempt_started": "2026-12-24T13:34:27.581995+00:00",
       "chain_root": "20261224T132713Z-ebf9355c-55f511c003b7",
       "chain_roots": [
         "20261224T132713Z-ebf9355c-55f511c003b7"
@@ -13480,6 +13484,7 @@
         }
       ],
       "notification_hash": "ad5761702cb3d8b2d40bf224a3d083dd4003a0116dedaef92ac8cb8dda00e314",
+      "quota_day": "2026-12-24",
       "recovery_of": [],
       "rendered": {
         "2612.33114": "rendered_inline_translation",
@@ -13489,7 +13494,7 @@
       },
       "run_id": "20261224T132713Z-ebf9355c",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -54468,6 +54473,7 @@
       ]
     },
     "2612.33114": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -54495,7 +54501,18 @@
           "不是 RL/DPO 方法，也未讨论拓扑/结构目标。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261224T132713Z-ebf9355c-55f511c003b7",
+      "events": [
+        {
+          "at": "2026-12-24T13:34:27.581995+00:00",
+          "digest_id": "20261224T132713Z-ebf9355c-55f511c003b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
@@ -54516,6 +54533,7 @@
         "updated": "2026-12-20T10:41:22+00:00",
         "version_id": "2612.33114v1"
       },
+      "pending_digest": "20261224T132713Z-ebf9355c-55f511c003b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -55603,6 +55621,7 @@
       ]
     },
     "2612.36310": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -55629,7 +55648,18 @@
           "未确认该方法是否涉及 RL 或 DPO；摘要中的 learning/objective 不足以判定为 RL 方法"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261224T132713Z-ebf9355c-55f511c003b7",
+      "events": [
+        {
+          "at": "2026-12-24T13:34:27.581995+00:00",
+          "digest_id": "20261224T132713Z-ebf9355c-55f511c003b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
@@ -55649,6 +55679,7 @@
         "updated": "2026-12-22T05:21:27+00:00",
         "version_id": "2612.36310v1"
       },
+      "pending_digest": "20261224T132713Z-ebf9355c-55f511c003b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -55781,6 +55812,7 @@
       ]
     },
     "2612.38173": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -55807,7 +55839,18 @@
           "未核实 AR-LSS-9K 的构建质量、标注一致性及跨数据集泛化表现。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261224T132713Z-ebf9355c-55f511c003b7",
+      "events": [
+        {
+          "at": "2026-12-24T13:34:27.581995+00:00",
+          "digest_id": "20261224T132713Z-ebf9355c-55f511c003b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
@@ -55829,6 +55872,7 @@
         "updated": "2026-12-23T02:17:29+00:00",
         "version_id": "2612.38173v1"
       },
+      "pending_digest": "20261224T132713Z-ebf9355c-55f511c003b7",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -56141,6 +56185,7 @@
       ]
     },
     "2612.39464": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -56168,7 +56213,18 @@
           "强化学习仅以一句“improved mask overlap through reinforcement learning”提及，缺少奖励设计、算法和消融，无法确认其是否为实质性方法贡献。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261224T132713Z-ebf9355c-55f511c003b7",
+      "events": [
+        {
+          "at": "2026-12-24T13:34:27.581995+00:00",
+          "digest_id": "20261224T132713Z-ebf9355c-55f511c003b7",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
@@ -56197,6 +56253,7 @@
         "updated": "2026-12-23T16:32:17+00:00",
         "version_id": "2612.39464v1"
       },
+      "pending_digest": "20261224T132713Z-ebf9355c-55f511c003b7",
       "presentation_modules": [
         "title",
         "title_translation",
