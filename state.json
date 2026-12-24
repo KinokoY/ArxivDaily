@@ -53552,9 +53552,33 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We introduce AwSAM, a vocabulary-free FSS framework that fits a set of concept tokens from a single annotated example by test-time optimization.",
+          "We further study external localization cues by pairing the fitted tokens with point prompts from a simple closed-form discriminant on VFM features."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文属于基于冻结 SAM-3 的少样本分割与测试时概念 token 优化，不是医学影像推理分割，也没有 RL/DPO 方法贡献。其概念 token 拟合和闭式判别定位可能对医学域的小样本定位有迁移价值，但摘要未给出优化目标的理论依据，也未证明可迁移到隐含请求/空间推理到像素掩码的任务，因此只能作为不确定的轻量候选。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "transferable_objective",
+        "score": 32,
+        "status": "uncertain",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未提供测试时概念 token 优化的理论依据或收敛/泛化分析。",
+          "未证明该优化目标可迁移到医学影像推理分割、隐含请求或空间/位置推理到像素掩码的任务。",
+          "未涉及医学数据、医学概念或临床场景，跨域迁移证据不足。",
+          "不是 RL/DPO 方法，也未讨论拓扑/结构目标。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating points and boxes require specifying the target in every query image. Few-shot semantic segmentation (FSS) addresses this challenge by specifying a novel category at inference from a small set of annotated support examples. Existing FSS methods follow one of two routes: (i) converting support examples into geometric prompts by matching support and query patch features in a frozen VFM, which improves generalization but underperforms on fine-grained targets due to coarse patch features; or (ii) learning an explicit concept representation through meta-learning on base classes, tens of labeled images, or learned text-token conditioning, which improves performance but limits cross-domain generalization. We therefore ask whether a single annotated example can define a transferable concept directly, without meta-learning, additional annotated data, or a class name. We show that a frozen SAM-3 can hold such a concept in its prompt space, a shared token sequence into which its text, geometric, and visual-exemplar encoders write. Fitting concept tokens in this space bypasses the text encoder entirely, and thus the language prior that limits generalization. We introduce AwSAM, a vocabulary-free FSS framework that fits a set of concept tokens from a single annotated example by test-time optimization. We further study external localization cues by pairing the fitted tokens with point prompts from a simple closed-form discriminant on VFM features. AwSAM sets a new state-of-the-art in one-shot vocabulary-free FSS across 12 diverse benchmarks, outperforming the strongest prior method by 11.3 mIoU.",
         "authors": [
@@ -53611,6 +53635,7 @@
         "source": "matched",
         "version_id": "2612.33114v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -53654,12 +53679,7 @@
         "source": "matched",
         "version_id": "2612.33114v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-24T13:27:13.505970+00:00",
-        "run_id": "20261224T132713Z-ebf9355c",
-        "stage": "selection"
-      },
+      "stage": "uncertain",
       "versions": [
         "2612.33114v1"
       ]
