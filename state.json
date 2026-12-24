@@ -54680,9 +54680,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation.",
+          "we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation.",
+          "we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization."
+        ],
+        "dpo_is_method": false,
+        "reason": "论文提出医学影像中的解剖关系约束病灶-结构联合分割任务，核心是病灶与相关解剖结构的关系推理及双目标空间定位，属于医学影像推理分割。方法上以 ARSA-GRPO 作为核心训练机制，利用临床分级关系奖励和空间反馈优化关系推理与目标特定空间提示生成，再由冻结的可提示分割模型输出掩码；RL 是本研究的方法贡献而非基线或背景提及。因此按 medical_reasoning 入选并为 full。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "medical_reasoning",
+        "score": 90,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "仅依据摘要，未核实 ARSA-GRPO 的具体奖励函数、训练细节、消融实验及统计显著性。",
+          "未核实 AR-LSS-9K 的构建质量、标注一致性及跨数据集泛化表现。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are insufficient in clinical scenarios that require explicit modeling of lesion-structure relations. To bridge this gap, we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation. To address this challenge, we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation. Specifically, it infers clinically coherent lesion-structure relations and generates target-specific spatial prompts, which a frozen promptable segmentation model subsequently converts into accurate masks. To optimize anatomical relation reasoning and target-specific spatial prompt generation, we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization. Specifically, ARSA-GRPO employs clinically graded relation rewards and spatial feedback over both targets, while a complementary difficulty-aware resampling strategy prioritizes challenging lesion-structure interactions to reduce bias toward easy cases and improve robustness on difficult cases. To support this task, we construct AR-LSS-9K, the first benchmark designed for AR-LSS, enabling training and evaluation of anatomical reasoning and dense segmentation. Extensive experiments demonstrate that AR-ReasonSeg consistently outperforms state-of-the-art medical reasoning and segmentation methods, establishing a strong benchmark for anatomically grounded medical image understanding. Code: https://github.com/wwlinzi/AR-ReasonSeg",
         "authors": [
@@ -54840,6 +54863,7 @@
         "source": "matched",
         "version_id": "2612.38173v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning",
         "general_rl",
@@ -54985,12 +55009,7 @@
         "source": "matched",
         "version_id": "2612.38173v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-24T13:27:13.505970+00:00",
-        "run_id": "20261224T132713Z-ebf9355c",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.38173v1"
       ]
