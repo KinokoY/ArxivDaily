@@ -13529,9 +13529,16 @@
       "content_hash": "91ab2998a2930e4f7083e53a0bbb8a39a8e6f3ca760a8bcee1c8795d2af2db4b",
       "created_at": "2026-12-25T13:15:52.255274+00:00",
       "day": "2026-12-25",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "78137452",
+        "status": "confirmed"
+      },
       "digest_id": "20261225T131552Z-728ab989-91ab2998a293",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/25",
+      "finished_at": "2026-12-25T13:25:57.555335+00:00",
       "items": [
         {
           "modules": [
@@ -13809,7 +13816,7 @@
       },
       "run_id": "20261225T131552Z-728ab989",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -56941,7 +56948,6 @@
       ]
     },
     "2612.39045": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -56974,7 +56980,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -57001,7 +57007,6 @@
         "updated": "2026-12-23T13:01:14+00:00",
         "version_id": "2612.39045v1"
       },
-      "pending_digest": "20261225T131552Z-728ab989-91ab2998a293",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -57081,7 +57086,7 @@
         "source": "matched",
         "version_id": "2612.39045v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "难度不等于能力：准确率-成本约束下专家VLM融合的系统性研究",
       "translation": {
         "abstract_zh": "将专用感知模型与生成式视觉语言模型（VLM）相结合，可以利用互补的视觉能力。然而，一个模型的难度并不必然意味着另一个模型能够提供有用或具有成本效益的替代方案。我们通过一个统一的纠正-破坏框架来分析异构融合，该框架将互补能力、有害覆盖和推理成本区分开来。该框架指导对四个相互关联决策的系统性研究：何时融合、传递何种信息、如何分解任务以及分配多少推理。我们的评估涵盖六种视觉能力类型和五个VLM，使用强且低成本的参考、配对比较、留出的工作点以及实测成本。在识别任务中，基于置信度的延迟很少能优于使用第二个编码器的融合。然而，当VLM兼具高条件能力与低破坏性时，尽管成本显著更高，仍可能取得可观增益。传递专家信息改善融合的主要方式是抑制有害覆盖，而非增加纠正，其收益取决于模型和任务。当语义解释和感知执行需要互补能力时，角色分解尤为有效：在推理分割中，当VLM根据图像重写查询或自行定位目标时，相比重排序的专家流水线获得24-34个gIoU点的增益。增加推理可以显著改善组合验证，但其收益因模型和视觉能力而异。这些发现表明，仅具备互补能力并不能保证有效融合。其效用取决于如何选择模型、如何向其提供信息、如何分配角色以及如何分配计算。我们据此得出有实证依据的设计指南，并发布可复现的评估输出。",
@@ -57986,7 +57991,6 @@
       ]
     },
     "2612.40959": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -58018,7 +58022,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -58049,7 +58053,6 @@
         "updated": "2026-12-24T13:17:36+00:00",
         "version_id": "2612.40959v1"
       },
-      "pending_digest": "20261225T131552Z-728ab989-91ab2998a293",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -58155,7 +58158,7 @@
         "source": "matched",
         "version_id": "2612.40959v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "ComplexLU：一个用于复杂土地利用分割的证据辅助多模态数据集",
       "translation": {
         "abstract_zh": "复杂土地利用类别的专题制图对于区域规划和可持续发展至关重要。然而，复杂功能区域呈现多样的空间格局，且通常由多种组成要素构成，仅依靠全局视觉特征难以对其进行识别和勾绘。我们提出了 ComplexLU，这是一个高分辨率、证据辅助的多模态数据集，涵盖 12 个前景功能土地利用类别。每个域内正样本均标注了区域级语义掩膜、局部关键要素标注和推理描述。基于这些标注，我们建立了六种评估协议，涵盖仅视觉分割、多任务分割、类别条件语义分割、指代式分割、推理分割和证据辅助指代分割。大量实验揭示了三个关键发现。第一，在有限标注设置下，基于 LLM 的分割模型总体优于所评估的传统视觉分割基线。第二，对于目标类别明确定义的功能区域分割，在所评估的协议下，生成显式推理描述或中间要素掩膜预测并不能持续提升最终分割性能。第三，对局部关键要素进行显式监督可进一步增强基于 LLM 的分割。基于这一发现，我们提出了一种要素辅助的基于 LLM 的分割方法，该方法可在无需显式推理文本监督的情况下，联合预测局部要素掩膜和整体功能区域掩膜。该方法同时提升了分割精度和跨区域泛化能力。ComplexLU 为开发更准确、更具泛化能力的遥感专题制图视觉-语言模型提供了一个统一基准。",
@@ -58168,7 +58171,6 @@
       ]
     },
     "2612.41372": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -58203,7 +58205,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -58238,7 +58240,6 @@
         "updated": "2026-12-24T18:23:35+00:00",
         "version_id": "2612.41372v1"
       },
-      "pending_digest": "20261225T131552Z-728ab989-91ab2998a293",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -58372,7 +58373,7 @@
         "source": "matched",
         "version_id": "2612.41372v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "疾病基础模型",
       "translation": {
         "abstract_zh": "用于医学影像的视觉-语言模型（VLM）主要通过对图像与放射学报告进行对比学习来训练。然而，这一目标鼓励粗粒度的图像-文本对齐，而疾病可能仅占据3D CT扫描中的少数体素和报告中的少数词语。因此，VLM常常漏检疾病。我们认为，医学基础模型应当转而学习细粒度的疾病检测与定位——这是临床影像的两项核心任务。我们提出了Disease Foundation，这是一个采用新预训练方法训练的基础模型，能够直接从放射学报告中学习疾病检测与分割，而无需稀缺的疾病分割掩膜。我们的新损失函数将报告中的疾病描述转化为对疾病存在性、位置和范围的约束，从而为学习3D图像特征与疾病语言嵌入之间的体素级对齐提供可扩展的监督。Disease Foundation在多达186k例3D CT扫描及报告上训练，在疾病检测（直接推理）以及下游疾病分割、分类和报告生成方面均优于其他基础模型。在检测113种疾病时，Disease Foundation较最佳替代基础模型RADAR（其训练数据集比我们的数据集大一个数量级）平均AUC提升+6%。这些结果确立了Disease Foundation作为腹部CT最先进基础模型的地位，并支持报告监督的疾病分割作为标准对比预训练的有效替代方案。开放代码和模型权重：https://github.com/MrGiovanni/DiseaseFoundation",
