@@ -56718,9 +56718,30 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We present ERA-Rail, a training-free evidence-aware region assessment framework combining independent multi-scale region decoding with source-aware conservative selection.",
+          "A deterministic selector replaces the whole-image anchor only when a local candidate group clears source-specific structural checks and an agreement margin."
+        ],
+        "dpo_is_method": false,
+        "reason": "该工作面向铁路表面缺陷的训练无关分割，核心是多尺度独立区域解码与确定性候选筛选，并非医学推理分割，也未将 RL 或 DPO 作为方法贡献。其选择规则是领域相关的工程启发式，摘要未给出传统分割/SAM 优化目标的理论依据或向医学推理分割迁移的实质证据；VLM 仅用于查询分析和记录决策，不足以认定为本研究关注的推理到像素掩码机制。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 18,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未明确该任务是否属于通用推理分割，且未提供理论依据或跨任务迁移验证。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Pixel-level segmentation delineates rail-surface defects after frame-level screening to estimate damage extent and monitor deterioration. Supervised models excel under matched conditions, yet adapting them to new defect definitions or imaging setups requires fresh annotation and retraining. Frozen foundation models avoid task-specific training, though their masks remain sensitive to prompt placement, reflections, and image geometry. Local crops magnify small defects but risk clipping targets or admitting clutter, making candidate selection central. We present ERA-Rail, a training-free evidence-aware region assessment framework combining independent multi-scale region decoding with source-aware conservative selection. Frozen contrastive language-image pretraining retrieval and three-tier vision-language reasoning configure query analysis and log each decision. Query saliency and evidence contrast then propose geometry-adaptive regions, which the frozen Segment Anything Model 2 decodes separately. A deterministic selector replaces the whole-image anchor only when a local candidate group clears source-specific structural checks and an agreement margin. Across five pixel-annotated test sets (222 queries, with 47 box-only queries evaluated separately), ERA-Rail reaches 0.4460 Dice and 0.6106 precision, improving by +0.0241 Dice and +0.0646 precision over its anchor, outperforming advanced training-free methods, and exceeding Matcher by +0.1448 precision at comparable Dice. Controlled replays confirm that anchor-centred refinement drives most gains, while evidence contrast provides auxiliary recoveries.",
         "authors": [
@@ -56779,6 +56800,7 @@
         "source": "matched",
         "version_id": "2612.40333v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -56821,12 +56843,7 @@
         "source": "matched",
         "version_id": "2612.40333v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-25T13:15:52.255274+00:00",
-        "run_id": "20261225T131552Z-728ab989",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.40333v1"
       ]
