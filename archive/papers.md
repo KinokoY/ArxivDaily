@@ -7,7 +7,7 @@
 | 2026-12-25 | Disease Foundation | 疾病基础模型 | [arXiv 2612.41372v1](https://arxiv.org/abs/2612.41372v1) |
 | 2026-12-25 | ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation | ComplexLU：一个用于复杂土地利用分割的证据辅助多模态数据集 | [arXiv 2612.40959v1](https://arxiv.org/abs/2612.40959v1) |
 | 2026-12-25 | AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis | 待翻译 | [arXiv 2612.40784v1](https://arxiv.org/abs/2612.40784v1) |
-| 2026-12-25 | EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation | 待翻译 | [arXiv 2612.40684v1](https://arxiv.org/abs/2612.40684v1) |
+| 2026-12-25 | EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation | EQ-ICS：高效且高质量的免训练上下文分割 | [arXiv 2612.40684v1](https://arxiv.org/abs/2612.40684v1) |
 | 2026-12-25 | ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection | 待翻译 | [arXiv 2612.40333v1](https://arxiv.org/abs/2612.40333v1) |
 | 2026-12-25 | Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints | 难度不等于能力：准确率-成本约束下专家VLM融合的系统性研究 | [arXiv 2612.39045v1](https://arxiv.org/abs/2612.39045v1) |
 | 2026-12-25 | Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM? | 待翻译 | [arXiv 2612.37928v1](https://arxiv.org/abs/2612.37928v1) |
