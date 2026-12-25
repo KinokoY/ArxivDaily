@@ -56473,7 +56473,8 @@
     },
     "2612.39045": {
       "attempts": {
-        "selection": 1
+        "selection": 1,
+        "translation": 1
       },
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
       "decision": {
@@ -56599,6 +56600,11 @@
         "version_id": "2612.39045v1"
       },
       "stage": "ready",
+      "stage_started": {
+        "at": "2026-12-25T13:15:52.255274+00:00",
+        "run_id": "20261225T131552Z-728ab989",
+        "stage": "translation"
+      },
       "versions": [
         "2612.39045v1"
       ]
