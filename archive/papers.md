@@ -11,7 +11,7 @@
 | 2026-12-25 | ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection | ERA-Rail：基于独立区域解码与保守选择的免训练轨面缺陷分割 | [arXiv 2612.40333v1](https://arxiv.org/abs/2612.40333v1) |
 | 2026-12-25 | Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints | 难度不等于能力：准确率-成本约束下专家VLM融合的系统性研究 | [arXiv 2612.39045v1](https://arxiv.org/abs/2612.39045v1) |
 | 2026-12-25 | Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM? | 基础编码器能否减少体积电镜细胞器分割所需的标注？ | [arXiv 2612.37928v1](https://arxiv.org/abs/2612.37928v1) |
-| 2026-12-25 | Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets | 待翻译 | [arXiv 2612.37845v1](https://arxiv.org/abs/2612.37845v1) |
+| 2026-12-25 | Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets | 微调与融合用于将 SAM 3 适配到少标注图像的植物分割：六数据集上的受控比较 | [arXiv 2612.37845v1](https://arxiv.org/abs/2612.37845v1) |
 | 2026-12-24 | SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation | SegScale：探索可泛化医学图像分割的缩放定律 | [arXiv 2612.39464v1](https://arxiv.org/abs/2612.39464v1) |
 | 2026-12-24 | AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures | AR-ReasonSeg：基于解剖关系推理的病灶与关联结构联合分割 | [arXiv 2612.38173v1](https://arxiv.org/abs/2612.38173v1) |
 | 2026-12-24 | Where Precision Matters: Selection-Regret Learning for Quantized SAM 2 | 精度至关重要之处：面向量化 SAM 2 的选择遗憾学习 | [arXiv 2612.36310v1](https://arxiv.org/abs/2612.36310v1) |

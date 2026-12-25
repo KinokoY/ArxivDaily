@@ -55956,11 +55956,8 @@
         "version_id": "2612.37845v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-25T13:15:52.255274+00:00",
-        "run_id": "20261225T131552Z-728ab989",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "微调与融合用于将 SAM 3 适配到少标注图像的植物分割：六数据集上的受控比较",
       "versions": [
         "2612.37845v1"
       ]
