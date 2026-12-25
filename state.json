@@ -299,6 +299,10 @@
     "20261224T132713Z-ebf9355c-55f511c003b7": {
       "attempts": 1,
       "created_at": "2026-12-24T13:27:13.505970+00:00"
+    },
+    "20261225T131552Z-728ab989-91ab2998a293": {
+      "attempts": 0,
+      "created_at": "2026-12-25T13:15:52.255274+00:00"
     }
   },
   "collection": {
@@ -13510,6 +13514,297 @@
       "run_id": "20261224T132713Z-ebf9355c",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261225T131552Z-728ab989-91ab2998a293": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/25/20261225T131552Z-728ab989-91ab2998a293.md",
+      "chain_root": "20261225T131552Z-728ab989-91ab2998a293",
+      "chain_roots": [
+        "20261225T131552Z-728ab989-91ab2998a293"
+      ],
+      "content_hash": "91ab2998a2930e4f7083e53a0bbb8a39a8e6f3ca760a8bcee1c8795d2af2db4b",
+      "created_at": "2026-12-25T13:15:52.255274+00:00",
+      "day": "2026-12-25",
+      "digest_id": "20261225T131552Z-728ab989-91ab2998a293",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/25",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentation as an effective alternative to standard contrastive pretraining. Open code and model weights: https://github.com/MrGiovanni/DiseaseFoundation",
+            "authors": [
+              "Pedro R. A. S. Bassi",
+              "Szymon Płotka",
+              "Wenxuan Li",
+              "Fabian Ozga",
+              "Ignacy Kolton",
+              "Timing Yang",
+              "Feng Wang",
+              "Arkadiusz Sitek",
+              "Ulas Bagci",
+              "Jiancheng Yang",
+              "Kang Wang",
+              "Yang Yang",
+              "Alan L. Yuille",
+              "Zongwei Zhou"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.41372v1",
+            "published": "2026-12-24T18:23:35+00:00",
+            "title": "Disease Foundation",
+            "updated": "2026-12-24T18:23:35+00:00",
+            "version_id": "2612.41372v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "medical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "clinical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "radiology"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "CT"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "vision-language models"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.41372v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "用于医学影像的视觉-语言模型（VLM）主要通过对图像与放射学报告进行对比学习来训练。然而，这一目标鼓励粗粒度的图像-文本对齐，而疾病可能仅占据3D CT扫描中的少数体素和报告中的少数词语。因此，VLM常常漏检疾病。我们认为，医学基础模型应当转而学习细粒度的疾病检测与定位——这是临床影像的两项核心任务。我们提出了Disease Foundation，这是一个采用新预训练方法训练的基础模型，能够直接从放射学报告中学习疾病检测与分割，而无需稀缺的疾病分割掩膜。我们的新损失函数将报告中的疾病描述转化为对疾病存在性、位置和范围的约束，从而为学习3D图像特征与疾病语言嵌入之间的体素级对齐提供可扩展的监督。Disease Foundation在多达186k例3D CT扫描及报告上训练，在疾病检测（直接推理）以及下游疾病分割、分类和报告生成方面均优于其他基础模型。在检测113种疾病时，Disease Foundation较最佳替代基础模型RADAR（其训练数据集比我们的数据集大一个数量级）平均AUC提升+6%。这些结果确立了Disease Foundation作为腹部CT最先进基础模型的地位，并支持报告监督的疾病分割作为标准对比预训练的有效替代方案。开放代码和模型权重：https://github.com/MrGiovanni/DiseaseFoundation",
+            "title_zh": "疾病基础模型"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.",
+            "authors": [
+              "Guanjun Zhou",
+              "Jienan Lyu",
+              "Keyang Zhang",
+              "Yihao Gu",
+              "Junfei Gou",
+              "Yiwen Hu",
+              "Miao Yang",
+              "Jiyao Zhao",
+              "Weihuan Zheng",
+              "Runmin Dong"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.40959v1",
+            "published": "2026-12-24T13:17:36+00:00",
+            "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
+            "updated": "2026-12-24T13:17:36+00:00",
+            "version_id": "2612.40959v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "reasoning segmentation"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "semantic segmentation"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "referring segmentation"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.40959v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "复杂土地利用类别的专题制图对于区域规划和可持续发展至关重要。然而，复杂功能区域呈现多样的空间格局，且通常由多种组成要素构成，仅依靠全局视觉特征难以对其进行识别和勾绘。我们提出了 ComplexLU，这是一个高分辨率、证据辅助的多模态数据集，涵盖 12 个前景功能土地利用类别。每个域内正样本均标注了区域级语义掩膜、局部关键要素标注和推理描述。基于这些标注，我们建立了六种评估协议，涵盖仅视觉分割、多任务分割、类别条件语义分割、指代式分割、推理分割和证据辅助指代分割。大量实验揭示了三个关键发现。第一，在有限标注设置下，基于 LLM 的分割模型总体优于所评估的传统视觉分割基线。第二，对于目标类别明确定义的功能区域分割，在所评估的协议下，生成显式推理描述或中间要素掩膜预测并不能持续提升最终分割性能。第三，对局部关键要素进行显式监督可进一步增强基于 LLM 的分割。基于这一发现，我们提出了一种要素辅助的基于 LLM 的分割方法，该方法可在无需显式推理文本监督的情况下，联合预测局部要素掩膜和整体功能区域掩膜。该方法同时提升了分割精度和跨区域泛化能力。ComplexLU 为开发更准确、更具泛化能力的遥感专题制图视觉-语言模型提供了一个统一基准。",
+            "title_zh": "ComplexLU：一个用于复杂土地利用分割的证据辅助多模态数据集"
+          }
+        },
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Combining specialised perceptual models with generative vision-language models (VLMs) can exploit complementary visual capabilities. However, difficulty for one model does not necessarily indicate that another can provide a useful or cost-effective alternative. We analyse heterogeneous fusion through a common correction-breakage framework that separates complementary competence, harmful overrides and inference cost. This framework guides a systematic study of four connected decisions: when to fuse, what information to transfer, how to decompose the task, and how much reasoning to allocate. Our evaluation spans six visual capability types and five VLMs, using strong inexpensive references, paired comparisons, held-out operating points and measured costs. In recognition, confidence-based deferral rarely outperforms fusion with a second encoder. Substantial gains are nevertheless possible when the VLM combines high conditional competence with low breakage, albeit at considerably higher cost. Transferring specialist information improves fusion primarily by suppressing harmful overrides rather than increasing correction, with benefits that depend on the model and task. Role decomposition is particularly effective when semantic interpretation and perceptual execution require complementary capabilities, gaining 24-34 gIoU points over the re-ranked specialist pipeline in reasoning segmentation when the VLM rewrites the query from the image or localises the target itself. Additional reasoning can substantially improve compositional verification, but its benefits vary across models and visual capabilities. These findings show that complementary capabilities alone do not guarantee effective fusion. Their utility depends on how models are selected, informed, assigned roles and allocated computation. We derive empirically grounded design guidelines and release reproducible evaluation outputs.",
+            "authors": [
+              "Vlad-Cristian Miclea",
+              "Anca Chetan",
+              "Paul Pop",
+              "Patric Fulop",
+              "Sergiu Nedevschi"
+            ],
+            "categories": [
+              "cs.LG",
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.39045v1",
+            "published": "2026-12-23T13:01:14+00:00",
+            "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
+            "updated": "2026-12-23T13:01:14+00:00",
+            "version_id": "2612.39045v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "reasoning segmentation"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.39045v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "将专用感知模型与生成式视觉语言模型（VLM）相结合，可以利用互补的视觉能力。然而，一个模型的难度并不必然意味着另一个模型能够提供有用或具有成本效益的替代方案。我们通过一个统一的纠正-破坏框架来分析异构融合，该框架将互补能力、有害覆盖和推理成本区分开来。该框架指导对四个相互关联决策的系统性研究：何时融合、传递何种信息、如何分解任务以及分配多少推理。我们的评估涵盖六种视觉能力类型和五个VLM，使用强且低成本的参考、配对比较、留出的工作点以及实测成本。在识别任务中，基于置信度的延迟很少能优于使用第二个编码器的融合。然而，当VLM兼具高条件能力与低破坏性时，尽管成本显著更高，仍可能取得可观增益。传递专家信息改善融合的主要方式是抑制有害覆盖，而非增加纠正，其收益取决于模型和任务。当语义解释和感知执行需要互补能力时，角色分解尤为有效：在推理分割中，当VLM根据图像重写查询或自行定位目标时，相比重排序的专家流水线获得24-34个gIoU点的增益。增加推理可以显著改善组合验证，但其收益因模型和视觉能力而异。这些发现表明，仅具备互补能力并不能保证有效融合。其效用取决于如何选择模型、如何向其提供信息、如何分配角色以及如何分配计算。我们据此得出有实证依据的设计指南，并发布可复现的评估输出。",
+            "title_zh": "难度不等于能力：准确率-成本约束下专家VLM融合的系统性研究"
+          }
+        }
+      ],
+      "notification_hash": "2db40c62455dde5d72756341d92af3a9dcc2febdfda7ca5c7d2ebe17d33ae2a9",
+      "recovery_of": [],
+      "rendered": {
+        "2612.39045": "rendered_inline_translation",
+        "2612.40959": "rendered_inline_translation",
+        "2612.41372": "rendered_inline_translation"
+      },
+      "run_id": "20261225T131552Z-728ab989",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
