@@ -9,7 +9,7 @@
 | 2026-12-25 | AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis | 待翻译 | [arXiv 2612.40784v1](https://arxiv.org/abs/2612.40784v1) |
 | 2026-12-25 | EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation | 待翻译 | [arXiv 2612.40684v1](https://arxiv.org/abs/2612.40684v1) |
 | 2026-12-25 | ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection | 待翻译 | [arXiv 2612.40333v1](https://arxiv.org/abs/2612.40333v1) |
-| 2026-12-25 | Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints | 待翻译 | [arXiv 2612.39045v1](https://arxiv.org/abs/2612.39045v1) |
+| 2026-12-25 | Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints | 难度不等于能力：准确率-成本约束下专家VLM融合的系统性研究 | [arXiv 2612.39045v1](https://arxiv.org/abs/2612.39045v1) |
 | 2026-12-25 | Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM? | 待翻译 | [arXiv 2612.37928v1](https://arxiv.org/abs/2612.37928v1) |
 | 2026-12-25 | Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets | 待翻译 | [arXiv 2612.37845v1](https://arxiv.org/abs/2612.37845v1) |
 | 2026-12-24 | SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation | SegScale：探索可泛化医学图像分割的缩放定律 | [arXiv 2612.39464v1](https://arxiv.org/abs/2612.39464v1) |
