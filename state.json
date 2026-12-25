@@ -303,7 +303,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-24T13:27:13.505970+00:00"
+    "last_complete_end": "2026-12-25T13:15:52.255274+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -55495,6 +55495,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-23T13:17:42.854459+00:00",
+      "latest_version": "2612.36232v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
@@ -55671,6 +55672,7 @@
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.36310v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Segment Anything Model 2 (SAM 2) generates multiple mask candidates for each prompt and selects one using its predicted-IoU head, but existing quantization objectives evaluate candidates independently and do not protect this selection process. We propose a mixed-precision quantization method that jointly learns the weights and a bit width for every layer, together with a teacher-relative selection-regret objective that penalizes only the additional mask quality forfeited by the quantized selector beyond its full-precision teacher. A controlled precision sweep over video propagation units shows that hard selection accuracy degrades significantly already at eight bits, even when candidate quality remains within half a percent of full precision, and that the damage increases with propagation depth. Precision learned using only the segmentation loss concentrates around the same predicted-IoU interface, which two independent routes single out. At an average precision of 4.79 bits, our method achieves 71.1 SA-V J&F and 0.743 COCO mIoU on SAM 2.1 Base+, whereas two mixed-precision baselines at the same budget preserve COCO accuracy but fall below 2.4 on video. At a matched budget, the regret objective raises candidate-set and selected-mask quality, each with a paired interval excluding zero.",
@@ -55818,6 +55820,138 @@
         "2612.36310v1"
       ]
     },
+    "2612.37845": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "A segmentation model for a new crop often has few labelled images. With SAM 3, a foundation model that segments concepts from text prompts, two routes are open: fine-tune SAM 3 on the labelled images, or keep it frozen and average its output with the output of a small network trained on them. We compared the two routes on five public datasets of crops, vegetation and flowers, on which the fusion was developed, and on a new top-view greenhouse dataset of ranunculus, labelled by correcting automatically generated masks, with 1 to 50 labelled images and five random draws each. Accuracy was the intersection over union (IoU) on held-out images. Fine-tuning was repeated three times, and a difference counted as robust only if it held in every run. Neither route was better everywhere: of 28 dataset and support-size combinations, 13 robustly favoured fine-tuning and 9 favoured fusion, including all support sizes on the greenhouse data (without a post-hoc safeguard, 14 and 8; resampling draws too, 12 and 7). Fusion gained over its two parts mainly when the small network was about as accurate as zero-shot SAM 3. Combining the fine-tuned SAM 3 with the small network was often better than either route (secondary, single run). A rule that picks a route by cross-validation on the labelled images was, on average, not worse than always fine-tuning and better than always fusing, but not better than fine-tuning. The findings concern binary plant and flower segmentation. The dataset, code and per-image IoU values are released.",
+        "authors": [
+          "Mehran Tarif",
+          "Fatemeh Moradi",
+          "Marcello Militello",
+          "Davide Quaglia"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37845v1",
+        "published": "2026-12-22T19:29:05+00:00",
+        "title": "Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets",
+        "updated": "2026-12-22T19:29:05+00:00",
+        "version_id": "2612.37845v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.37845v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.37845v1"
+      ]
+    },
+    "2612.37928": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "Volume electron microscopy (vEM) resolves organelles across whole cells but requires extensive slice-level segmentation. Although foundation encoders may reduce annotation requirements, previous EM studies focused mainly on mitochondria, used either full annotations or untrained models with sparse prompts, and lacked comparisons with networks trained from scratch on identical data. We address these gaps by comparing the ViT-Large encoders of DINOv3, SAM and μSAM, frozen or adapted with low-rank adaptation (LoRA), with nnU-Net trained from scratch for segmenting mitochondria, insulin granules and the Golgi apparatus in FIB-SEM volumes of pancreatic \\b{eta} cells. We trained all models without augmentation on the same 5%, 25% or 100% of the training slices. Mitochondria were segmented well with 5% of the slices, and the models differed mainly on the Golgi. Frozen encoders performed worse than nnU-Net at 5% and 25%. LoRA-adapted DINOv3 matched nnU-Net at 5% with much less variation across seeds, and at 25% it came close to nnU-Net trained on all slices. Code and all slice subsets will be available at https://github.com/ZE-WEN/foundation_encoders4EM upon acceptance.",
+        "authors": [
+          "Zewen Zhuo",
+          "Alejandra Sierra",
+          "Jussi Tohka"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.37928v1",
+        "published": "2026-12-22T21:04:29+00:00",
+        "title": "Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM?",
+        "updated": "2026-12-22T21:04:29+00:00",
+        "version_id": "2612.37928v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmenting"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.37928v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.37928v1"
+      ]
+    },
     "2612.38173": {
       "attempts": {
         "selection": 1,
@@ -55860,6 +55994,7 @@
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.38173v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are insufficient in clinical scenarios that require explicit modeling of lesion-structure relations. To bridge this gap, we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation. To address this challenge, we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation. Specifically, it infers clinically coherent lesion-structure relations and generates target-specific spatial prompts, which a frozen promptable segmentation model subsequently converts into accurate masks. To optimize anatomical relation reasoning and target-specific spatial prompt generation, we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization. Specifically, ARSA-GRPO employs clinically graded relation rewards and spatial feedback over both targets, while a complementary difficulty-aware resampling strategy prioritizes challenging lesion-structure interactions to reduce bias toward easy cases and improve robustness on difficult cases. To support this task, we construct AR-LSS-9K, the first benchmark designed for AR-LSS, enabling training and evaluation of anatomical reasoning and dense segmentation. Extensive experiments demonstrate that AR-ReasonSeg consistently outperforms state-of-the-art medical reasoning and segmentation methods, establishing a strong benchmark for anatomically grounded medical image understanding. Code: https://github.com/wwlinzi/AR-ReasonSeg",
@@ -56033,9 +56168,9 @@
       },
       "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
-        "medical_reasoning",
+        "general_reasoning",
         "general_rl",
-        "general_reasoning"
+        "medical_reasoning"
       ],
       "rule_trace": {
         "clauses": [
@@ -56189,6 +56324,70 @@
         "2612.38173v1"
       ]
     },
+    "2612.39045": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "Combining specialised perceptual models with generative vision-language models (VLMs) can exploit complementary visual capabilities. However, difficulty for one model does not necessarily indicate that another can provide a useful or cost-effective alternative. We analyse heterogeneous fusion through a common correction-breakage framework that separates complementary competence, harmful overrides and inference cost. This framework guides a systematic study of four connected decisions: when to fuse, what information to transfer, how to decompose the task, and how much reasoning to allocate. Our evaluation spans six visual capability types and five VLMs, using strong inexpensive references, paired comparisons, held-out operating points and measured costs. In recognition, confidence-based deferral rarely outperforms fusion with a second encoder. Substantial gains are nevertheless possible when the VLM combines high conditional competence with low breakage, albeit at considerably higher cost. Transferring specialist information improves fusion primarily by suppressing harmful overrides rather than increasing correction, with benefits that depend on the model and task. Role decomposition is particularly effective when semantic interpretation and perceptual execution require complementary capabilities, gaining 24-34 gIoU points over the re-ranked specialist pipeline in reasoning segmentation when the VLM rewrites the query from the image or localises the target itself. Additional reasoning can substantially improve compositional verification, but its benefits vary across models and visual capabilities. These findings show that complementary capabilities alone do not guarantee effective fusion. Their utility depends on how models are selected, informed, assigned roles and allocated computation. We derive empirically grounded design guidelines and release reproducible evaluation outputs.",
+        "authors": [
+          "Vlad-Cristian Miclea",
+          "Anca Chetan",
+          "Paul Pop",
+          "Patric Fulop",
+          "Sergiu Nedevschi"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.39045v1",
+        "published": "2026-12-23T13:01:14+00:00",
+        "title": "Difficulty Is Not Capability: A Systematic Study of Specialist-VLM Fusion under Accuracy-Cost Constraints",
+        "updated": "2026-12-23T13:01:14+00:00",
+        "version_id": "2612.39045v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.39045v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.39045v1"
+      ]
+    },
     "2612.39464": {
       "attempts": {
         "selection": 1,
@@ -56232,6 +56431,7 @@
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.39464v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
@@ -56385,8 +56585,8 @@
       },
       "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
-        "medical_reasoning",
-        "general_rl"
+        "general_rl",
+        "medical_reasoning"
       ],
       "rule_trace": {
         "clauses": [
@@ -56512,6 +56712,461 @@
       "translation_provider": "llm",
       "versions": [
         "2612.39464v1"
+      ]
+    },
+    "2612.40333": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "Pixel-level segmentation delineates rail-surface defects after frame-level screening to estimate damage extent and monitor deterioration. Supervised models excel under matched conditions, yet adapting them to new defect definitions or imaging setups requires fresh annotation and retraining. Frozen foundation models avoid task-specific training, though their masks remain sensitive to prompt placement, reflections, and image geometry. Local crops magnify small defects but risk clipping targets or admitting clutter, making candidate selection central. We present ERA-Rail, a training-free evidence-aware region assessment framework combining independent multi-scale region decoding with source-aware conservative selection. Frozen contrastive language-image pretraining retrieval and three-tier vision-language reasoning configure query analysis and log each decision. Query saliency and evidence contrast then propose geometry-adaptive regions, which the frozen Segment Anything Model 2 decodes separately. A deterministic selector replaces the whole-image anchor only when a local candidate group clears source-specific structural checks and an agreement margin. Across five pixel-annotated test sets (222 queries, with 47 box-only queries evaluated separately), ERA-Rail reaches 0.4460 Dice and 0.6106 precision, improving by +0.0241 Dice and +0.0646 precision over its anchor, outperforming advanced training-free methods, and exceeding Matcher by +0.1448 precision at comparable Dice. Controlled replays confirm that anchor-centred refinement drives most gains, while evidence contrast provides auxiliary recoveries.",
+        "authors": [
+          "Yu Fang",
+          "Pan Tao",
+          "Tianrui Li",
+          "Fan Min",
+          "Xin Wang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40333v1",
+        "published": "2026-12-24T05:20:22+00:00",
+        "title": "ERA-Rail: Training-Free Rail-Surface Defect Segmentation with Independent Region Decoding and Conservative Selection",
+        "updated": "2026-12-24T05:20:22+00:00",
+        "version_id": "2612.40333v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.40333v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.40333v1"
+      ]
+    },
+    "2612.40684": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "In-context segmentation (ICS) aims to segment a specified concept in a target image according to an annotated reference example. To improve segmentation performance, existing training-free methods usually combine vision foundation model with an additional heavy segmentor SAM or complex clustering and aggregation pipeline. In this paper, we propose an efficient and high-quality training-free framework, named EQ-ICS, which does not require such heavy or complex processing by exploiting intrinsic feature and attention information in DINOv3. Our EQ-ICS contains three components, including reference-target dual-branch contrast (RefDC), reference-guided attention propagation (RefAP), and target-similarity foreground recovery (TarFR). RefDC and RefAP jointly exploit the information from reference image to improve segmentation. Specifically, RefDC leverages patch-level and global-level reference-target contrastive information to adaptively generate the target mask logits, while RefAP dynamically selects the most effective attention heads to improve target mask logits according to their performance on occluded reference masks. Complementing these reference-guided modules, TarFR further exploits patch-level similarity map within target image to recover some missed foreground patches from background. Extensive experiments across nine datasets, covering one-shot semantic, part, and personalized segmentation, demonstrate the effectiveness and efficiency of our EQ-ICS. For example, our EQ-ICS achieves an average mIoU score of 60.0%, outperforming the existing training-free approach INSID3 by 4.9% while operating at 2.94 times inference speedup. Our source code:https://github.com/nano-fly/EQ-ICS",
+        "authors": [
+          "Chaofan Ma",
+          "Jiale Cao",
+          "Jin Xie",
+          "Aiping Yang",
+          "Yanwei Pang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40684v1",
+        "published": "2026-12-24T09:44:30+00:00",
+        "title": "EQ-ICS: Efficient and High-Quality Training-Free In-Context Segmentation",
+        "updated": "2026-12-24T09:44:30+00:00",
+        "version_id": "2612.40684v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.40684v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.40684v1"
+      ]
+    },
+    "2612.40784": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "Breast cancer remains one of the most commonly diagnosed cancers among women worldwide and a leading cause of cancer-related mortality, making early and accurate detection essential for improving survival. We present a robust end-to-end framework comprising three novel components: (i) a tumor-aware adaptive preprocessing pipeline, (ii) the AHR-MBConv-UNet model with high-resolution MBConv (HR-MBConv) blocks, and (iii) HRM-GAN, a high-resolution MBConv-based generative adversarial network that synthesizes 10,000 realistic images to address data scarcity.\n  The preprocessing pipeline performs perceptual deduplication (pHash, with 137 duplicates removed), lesion-centric adaptive-margin ROI cropping (reducing the background ratio from 68.4% to 11.2%), ROI-restricted CLAHE, anti-aliased super-resolution, and rigorous two-stage intensity normalization. This stage improves the lesion contrast-to-noise ratio by 126%, SSIM by 16.2%, and PSNR by 3.7 dB, while increasing the inter-dataset variance reduction metric from 43.2% to 85.6% (p < 0.001).\n  AHR-MBConv-UNet preserves fine-grained details, achieving strong performance across four public datasets (BrEaST, BUSI, Thammasat, and HMSS) using five-fold cross-validation. For segmentation on BrEaST and BUSI, it attains an mDice of 0.86, mIoU of 0.76, mTversky of 0.81, mGDC of 0.86, and Dice loss of 0.14, outperforming YOLOv7, YOLOv8, and the Segment Anything Model (SAM). For binary classification (benign vs. malignant) across the four datasets, it achieves 95.38% accuracy, 95.43% precision, 95.33% recall, 95.35% F1 score, 95.38% F-beta score, 95.43% negative predictive value, 95.43% specificity, 90.75% markedness, and 90.85% informedness. Prospective real-time validation is underway.",
+        "authors": [
+          "Hari Mohan Rai",
+          "Anwar Ghani",
+          "Aditya Pal"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40784v1",
+        "published": "2026-12-22T08:31:25+00:00",
+        "title": "AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis",
+        "updated": "2026-12-22T08:31:25+00:00",
+        "version_id": "2612.40784v1"
+      },
+      "rule_hits": [
+        "medical_objective",
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "SAM",
+              "OBJECTIVE"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "lesion"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                }
+              ],
+              "OBJECTIVE": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "Dice loss"
+                }
+              ],
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "medical_objective"
+          },
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.40784v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.40784v1"
+      ]
+    },
+    "2612.40959": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making their identification and delineation challenging using global visual features alone. We introduce ComplexLU, a high-resolution, evidence-assisted multimodal dataset covering 12 foreground functional land-use categories. Each in-domain positive sample is annotated with a region-level semantic mask, localized key-element annotations, and a reasoning description. Based on these annotations, we establish six evaluation protocols covering visual-only segmentation, multi-task segmentation, category-conditioned semantic segmentation, referring-style segmentation, reasoning segmentation, and evidence-assisted referring segmentation. Extensive experiments reveal three key findings. First, under the limited-annotation setting, LLM-based segmentation models generally outperform the evaluated conventional visual segmentation baselines. Second, for functional-region segmentation with explicitly defined target categories, generating explicit reasoning descriptions or intermediate element-mask predictions does not consistently improve final segmentation performance under the evaluated protocols. Third, explicitly supervising local key elements further enhances LLM-based segmentation. Based on this finding, we introduce an element-assisted LLM-based segmentation approach that jointly predicts local element masks and holistic functional-region masks without requiring explicit reasoning-text supervision. This approach improves both segmentation accuracy and cross-region generalization. ComplexLU provides a unified benchmark for developing more accurate and generalizable vision-language models for remote-sensing thematic mapping.",
+        "authors": [
+          "Guanjun Zhou",
+          "Jienan Lyu",
+          "Keyang Zhang",
+          "Yihao Gu",
+          "Junfei Gou",
+          "Yiwen Hu",
+          "Miao Yang",
+          "Jiyao Zhao",
+          "Weihuan Zheng",
+          "Runmin Dong"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.40959v1",
+        "published": "2026-12-24T13:17:36+00:00",
+        "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
+        "updated": "2026-12-24T13:17:36+00:00",
+        "version_id": "2612.40959v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "referring segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.40959v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.40959v1"
+      ]
+    },
+    "2612.41372": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "paper": {
+        "abstract": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentation as an effective alternative to standard contrastive pretraining. Open code and model weights: https://github.com/MrGiovanni/DiseaseFoundation",
+        "authors": [
+          "Pedro R. A. S. Bassi",
+          "Szymon Płotka",
+          "Wenxuan Li",
+          "Fabian Ozga",
+          "Ignacy Kolton",
+          "Timing Yang",
+          "Feng Wang",
+          "Arkadiusz Sitek",
+          "Ulas Bagci",
+          "Jiancheng Yang",
+          "Kang Wang",
+          "Yang Yang",
+          "Alan L. Yuille",
+          "Zongwei Zhou"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41372v1",
+        "published": "2026-12-24T18:23:35+00:00",
+        "title": "Disease Foundation",
+        "updated": "2026-12-24T18:23:35+00:00",
+        "version_id": "2612.41372v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clinical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "radiology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.41372v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.41372v1"
       ]
     }
   },
@@ -59805,10 +60460,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-25",
+      "discovered_candidates": 44,
+      "discovered_papers": 44,
       "run_id": "20261225T131552Z-728ab989",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-25T13:15:00+00:00",
+          "seen": 6789,
+          "start": "2026-12-11T13:15:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-25T13:15:52.255274+00:00",
       "window": {
         "end": "2026-12-25T13:15:52.255274+00:00",
