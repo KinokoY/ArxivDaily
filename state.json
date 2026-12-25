@@ -57144,9 +57144,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We present a robust end-to-end framework comprising three novel components: (i) a tumor-aware adaptive preprocessing pipeline, (ii) the AHR-MBConv-UNet model with high-resolution MBConv (HR-MBConv) blocks, and (iii) HRM-GAN, a high-resolution MBConv-based generative adversarial network that synthesizes 10,000 realistic images to address data scarcity.",
+          "For segmentation on BrEaST and BUSI, it attains an mDice of 0.86, mIoU of 0.76, mTversky of 0.81, mGDC of 0.86, and Dice loss of 0.14, outperforming YOLOv7, YOLOv8, and the Segment Anything Model (SAM)."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文的贡献是乳腺病灶分割/分类的端到端工程框架，包括自适应预处理、HR-MBConv-UNet 架构和 HRM-GAN 数据合成；未涉及医学影像推理分割、隐含请求或空间/位置推理到像素掩码的机制，也无 DPO/RL 方法贡献。Dice/Tversky/GDC 仅作为评估指标或常规分割目标出现，未提出有理论依据且可迁移的优化目标；SAM 仅作为比较基线。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Breast cancer remains one of the most commonly diagnosed cancers among women worldwide and a leading cause of cancer-related mortality, making early and accurate detection essential for improving survival. We present a robust end-to-end framework comprising three novel components: (i) a tumor-aware adaptive preprocessing pipeline, (ii) the AHR-MBConv-UNet model with high-resolution MBConv (HR-MBConv) blocks, and (iii) HRM-GAN, a high-resolution MBConv-based generative adversarial network that synthesizes 10,000 realistic images to address data scarcity.\n  The preprocessing pipeline performs perceptual deduplication (pHash, with 137 duplicates removed), lesion-centric adaptive-margin ROI cropping (reducing the background ratio from 68.4% to 11.2%), ROI-restricted CLAHE, anti-aliased super-resolution, and rigorous two-stage intensity normalization. This stage improves the lesion contrast-to-noise ratio by 126%, SSIM by 16.2%, and PSNR by 3.7 dB, while increasing the inter-dataset variance reduction metric from 43.2% to 85.6% (p < 0.001).\n  AHR-MBConv-UNet preserves fine-grained details, achieving strong performance across four public datasets (BrEaST, BUSI, Thammasat, and HMSS) using five-fold cross-validation. For segmentation on BrEaST and BUSI, it attains an mDice of 0.86, mIoU of 0.76, mTversky of 0.81, mGDC of 0.86, and Dice loss of 0.14, outperforming YOLOv7, YOLOv8, and the Segment Anything Model (SAM). For binary classification (benign vs. malignant) across the four datasets, it achieves 95.38% accuracy, 95.43% precision, 95.33% recall, 95.35% F1 score, 95.38% F-beta score, 95.43% negative predictive value, 95.43% specificity, 90.75% markedness, and 90.85% informedness. Prospective real-time validation is underway.",
         "authors": [
@@ -57273,6 +57292,7 @@
         "source": "matched",
         "version_id": "2612.40784v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_objective",
         "transferable_objective"
@@ -57385,12 +57405,7 @@
         "source": "matched",
         "version_id": "2612.40784v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-25T13:15:52.255274+00:00",
-        "run_id": "20261225T131552Z-728ab989",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.40784v1"
       ]
