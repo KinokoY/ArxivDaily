@@ -55821,7 +55821,9 @@
       ]
     },
     "2612.37845": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
@@ -55840,6 +55842,40 @@
         "published": "2026-12-22T19:29:05+00:00",
         "title": "Fine-tuning versus fusion for adapting SAM 3 to plant segmentation with few labelled images: a controlled comparison on six datasets",
         "updated": "2026-12-22T19:29:05+00:00",
+        "version_id": "2612.37845v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.37845v1"
       },
       "rule_hits": [
@@ -55880,6 +55916,11 @@
         "version_id": "2612.37845v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-25T13:15:52.255274+00:00",
+        "run_id": "20261225T131552Z-728ab989",
+        "stage": "selection"
+      },
       "versions": [
         "2612.37845v1"
       ]
