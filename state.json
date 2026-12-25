@@ -56328,9 +56328,30 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "Role decomposition is particularly effective when semantic interpretation and perceptual execution require complementary capabilities, gaining 24-34 gIoU points over the re-ranked specialist pipeline in reasoning segmentation when the VLM rewrites the query from the image or localises the target itself.",
+          "Additional reasoning can substantially improve compositional verification, but its benefits vary across models and visual capabilities."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是通用视觉中专家模型与VLM融合的系统性研究，评估了推理分割中的角色分解等策略，与推理分割相关；但方法贡献是准确率-成本约束下的融合分析与经验性设计准则，未提出DPO/RL或新的推理分割训练目标，因此按通用推理分割无RL/DPO方法贡献保留为轻量清单。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "general_reasoning",
+        "score": 62,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未确认该研究是否提出可迁移到推理分割的新方法，还是主要将推理分割作为融合策略的评估场景。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Combining specialised perceptual models with generative vision-language models (VLMs) can exploit complementary visual capabilities. However, difficulty for one model does not necessarily indicate that another can provide a useful or cost-effective alternative. We analyse heterogeneous fusion through a common correction-breakage framework that separates complementary competence, harmful overrides and inference cost. This framework guides a systematic study of four connected decisions: when to fuse, what information to transfer, how to decompose the task, and how much reasoning to allocate. Our evaluation spans six visual capability types and five VLMs, using strong inexpensive references, paired comparisons, held-out operating points and measured costs. In recognition, confidence-based deferral rarely outperforms fusion with a second encoder. Substantial gains are nevertheless possible when the VLM combines high conditional competence with low breakage, albeit at considerably higher cost. Transferring specialist information improves fusion primarily by suppressing harmful overrides rather than increasing correction, with benefits that depend on the model and task. Role decomposition is particularly effective when semantic interpretation and perceptual execution require complementary capabilities, gaining 24-34 gIoU points over the re-ranked specialist pipeline in reasoning segmentation when the VLM rewrites the query from the image or localises the target itself. Additional reasoning can substantially improve compositional verification, but its benefits vary across models and visual capabilities. These findings show that complementary capabilities alone do not guarantee effective fusion. Their utility depends on how models are selected, informed, assigned roles and allocated computation. We derive empirically grounded design guidelines and release reproducible evaluation outputs.",
         "authors": [
@@ -56382,6 +56403,7 @@
         "source": "matched",
         "version_id": "2612.39045v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_reasoning"
       ],
@@ -56417,12 +56439,7 @@
         "source": "matched",
         "version_id": "2612.39045v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-25T13:15:52.255274+00:00",
-        "run_id": "20261225T131552Z-728ab989",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.39045v1"
       ]
