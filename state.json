@@ -56789,9 +56789,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "In this paper, we propose an efficient and high-quality training-free framework, named EQ-ICS, which does not require such heavy or complex processing by exploiting intrinsic feature and attention information in DINOv3.",
+          "Extensive experiments across nine datasets, covering one-shot semantic, part, and personalized segmentation, demonstrate the effectiveness and efficiency of our EQ-ICS."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文提出的是无需训练的高效上下文分割框架，核心是DINOv3特征与注意力机制、参考-目标对比和相似度恢复模块，并非医学影像推理分割、隐含/空间推理到掩码机制研究，也没有RL/DPO方法贡献。规则虽命中transferable_objective，但摘要未给出传统分割优化目标的理论依据或可迁移证据，因此不满足transferable_objective入选条件。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "In-context segmentation (ICS) aims to segment a specified concept in a target image according to an annotated reference example. To improve segmentation performance, existing training-free methods usually combine vision foundation model with an additional heavy segmentor SAM or complex clustering and aggregation pipeline. In this paper, we propose an efficient and high-quality training-free framework, named EQ-ICS, which does not require such heavy or complex processing by exploiting intrinsic feature and attention information in DINOv3. Our EQ-ICS contains three components, including reference-target dual-branch contrast (RefDC), reference-guided attention propagation (RefAP), and target-similarity foreground recovery (TarFR). RefDC and RefAP jointly exploit the information from reference image to improve segmentation. Specifically, RefDC leverages patch-level and global-level reference-target contrastive information to adaptively generate the target mask logits, while RefAP dynamically selects the most effective attention heads to improve target mask logits according to their performance on occluded reference masks. Complementing these reference-guided modules, TarFR further exploits patch-level similarity map within target image to recover some missed foreground patches from background. Extensive experiments across nine datasets, covering one-shot semantic, part, and personalized segmentation, demonstrate the effectiveness and efficiency of our EQ-ICS. For example, our EQ-ICS achieves an average mIoU score of 60.0%, outperforming the existing training-free approach INSID3 by 4.9% while operating at 2.94 times inference speedup. Our source code:https://github.com/nano-fly/EQ-ICS",
         "authors": [
@@ -56843,6 +56862,7 @@
         "source": "matched",
         "version_id": "2612.40684v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -56879,12 +56899,7 @@
         "source": "matched",
         "version_id": "2612.40684v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-25T13:15:52.255274+00:00",
-        "run_id": "20261225T131552Z-728ab989",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.40684v1"
       ]
