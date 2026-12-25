@@ -55888,9 +55888,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We address these gaps by comparing the ViT-Large encoders of DINOv3, SAM and μSAM, frozen or adapted with low-rank adaptation (LoRA), with nnU-Net trained from scratch for segmenting mitochondria, insulin granules and the Golgi apparatus in FIB-SEM volumes of pancreatic \\b{eta} cells.",
+          "Frozen encoders performed worse than nnU-Net at 5% and 25%."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是体积电镜细胞器分割的实证比较研究，评估 DINOv3、SAM、μSAM（冻结或 LoRA 适配）与 nnU-Net 在少量标注切片下的表现。摘要未提出或分析面向推理分割、空间/位置推理到掩码、DPO/RL、拓扑/结构目标的新方法，也未给出可迁移优化目标的理论依据；LoRA 适配和标注效率比较不构成上述研究兴趣的方法贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Volume electron microscopy (vEM) resolves organelles across whole cells but requires extensive slice-level segmentation. Although foundation encoders may reduce annotation requirements, previous EM studies focused mainly on mitochondria, used either full annotations or untrained models with sparse prompts, and lacked comparisons with networks trained from scratch on identical data. We address these gaps by comparing the ViT-Large encoders of DINOv3, SAM and μSAM, frozen or adapted with low-rank adaptation (LoRA), with nnU-Net trained from scratch for segmenting mitochondria, insulin granules and the Golgi apparatus in FIB-SEM volumes of pancreatic \\b{eta} cells. We trained all models without augmentation on the same 5%, 25% or 100% of the training slices. Mitochondria were segmented well with 5% of the slices, and the models differed mainly on the Golgi. Frozen encoders performed worse than nnU-Net at 5% and 25%. LoRA-adapted DINOv3 matched nnU-Net at 5% with much less variation across seeds, and at 25% it came close to nnU-Net trained on all slices. Code and all slice subsets will be available at https://github.com/ZE-WEN/foundation_encoders4EM upon acceptance.",
         "authors": [
@@ -55946,6 +55965,7 @@
         "source": "matched",
         "version_id": "2612.37928v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -55988,12 +56008,7 @@
         "source": "matched",
         "version_id": "2612.37928v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-25T13:15:52.255274+00:00",
-        "run_id": "20261225T131552Z-728ab989",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.37928v1"
       ]
