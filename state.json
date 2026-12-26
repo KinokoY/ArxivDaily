@@ -305,7 +305,7 @@
       "created_at": "2026-12-25T13:15:52.255274+00:00"
     },
     "20261226T123644Z-54998ebb-12bce2174f7f": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-26T12:36:44.853360+00:00"
     }
   },
@@ -1007,10 +1007,12 @@
     "2026-12-26": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261226T123644Z-54998ebb-12bce2174f7f"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -13833,6 +13835,8 @@
     "20261226T123644Z-54998ebb-12bce2174f7f": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/26/20261226T123644Z-54998ebb-12bce2174f7f.md",
+      "attempt_run": "20261226T123644Z-54998ebb",
+      "attempt_started": "2026-12-26T12:41:46.853737+00:00",
       "chain_root": "20261226T123644Z-54998ebb-12bce2174f7f",
       "chain_roots": [
         "20261226T123644Z-54998ebb-12bce2174f7f"
@@ -14033,13 +14037,14 @@
         }
       ],
       "notification_hash": "b68e03182724ed3800a5da2383105812a6435d8f6f017798212944aef100942b",
+      "quota_day": "2026-12-26",
       "recovery_of": [],
       "rendered": {
         "2612.40858": "rendered_inline_translation"
       },
       "run_id": "20261226T123644Z-54998ebb",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -58381,6 +58386,7 @@
       ]
     },
     "2612.40858": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -58410,7 +58416,18 @@
           "无法确认互监督机制是否具有超出常规特征桥接或蒸馏的实质方法贡献。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261226T123644Z-54998ebb-12bce2174f7f",
+      "events": [
+        {
+          "at": "2026-12-26T12:41:46.853737+00:00",
+          "digest_id": "20261226T123644Z-54998ebb-12bce2174f7f",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-26T12:36:44.853360+00:00",
       "intended_tier": "translation",
@@ -58435,6 +58452,7 @@
         "updated": "2026-12-24T12:01:39+00:00",
         "version_id": "2612.40858v1"
       },
+      "pending_digest": "20261226T123644Z-54998ebb-12bce2174f7f",
       "presentation_modules": [
         "title",
         "title_translation",
