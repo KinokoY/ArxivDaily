@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-26 | Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems | 待翻译 | [arXiv 2612.40858v1](https://arxiv.org/abs/2612.40858v1) |
+| 2026-12-26 | Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems | Mobius：在LVLM与SAM之间架起相互监督与补偿的桥梁，以构建可信的医学视觉-语言系统 | [arXiv 2612.40858v1](https://arxiv.org/abs/2612.40858v1) |
 | 2026-12-25 | Disease Foundation | 疾病基础模型 | [arXiv 2612.41372v1](https://arxiv.org/abs/2612.41372v1) |
 | 2026-12-25 | ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation | ComplexLU：一个用于复杂土地利用分割的证据辅助多模态数据集 | [arXiv 2612.40959v1](https://arxiv.org/abs/2612.40959v1) |
 | 2026-12-25 | AHR-MBConv-UNet: Multi-Task Breast Lesion Segmentation and Classification via Adaptive Preprocessing and HRM-GAN Synthesis | AHR-MBConv-UNet：通过自适应预处理和 HRM-GAN 合成实现多任务乳腺病灶分割与分类 | [arXiv 2612.40784v1](https://arxiv.org/abs/2612.40784v1) |
