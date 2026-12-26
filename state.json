@@ -303,6 +303,10 @@
     "20261225T131552Z-728ab989-91ab2998a293": {
       "attempts": 1,
       "created_at": "2026-12-25T13:15:52.255274+00:00"
+    },
+    "20261226T123644Z-54998ebb-12bce2174f7f": {
+      "attempts": 0,
+      "created_at": "2026-12-26T12:36:44.853360+00:00"
     }
   },
   "collection": {
@@ -13825,6 +13829,217 @@
       "run_id": "20261225T131552Z-728ab989",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20261226T123644Z-54998ebb-12bce2174f7f": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/26/20261226T123644Z-54998ebb-12bce2174f7f.md",
+      "chain_root": "20261226T123644Z-54998ebb-12bce2174f7f",
+      "chain_roots": [
+        "20261226T123644Z-54998ebb-12bce2174f7f"
+      ],
+      "content_hash": "12bce2174f7fa5f040222f3340aafbae4879ded924269b70eb3a8755ced74ac7",
+      "created_at": "2026-12-26T12:36:44.853360+00:00",
+      "day": "2026-12-26",
+      "digest_id": "20261226T123644Z-54998ebb-12bce2174f7f",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/26",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Large Vision-Language Models (LVLMs) and Segment Anything Models (SAMs) show promise in medical AI, yet suffer from modality bias with clinical risks: LVLMs frequently generate fluent but visually ungrounded responses, while SAMs struggle to interact with free-form textual instructions. To address these challenges, we propose Mobius, a novel bidirectional framework enabling mutual supervision and compensation between these independent foundations. It introduces two lightweight bridges to facilitate cross-model information flow. During training, each downstream model provides supervision to its upstream counterpart via auxiliary loss functions, encouraging it to acquire capabilities in its weaker modality. During inference, the models exchange complementary information to compensate for each other's limitations: SAM-derived visual evidence helps LVLM generate more visually grounded responses, while LVLM-derived semantic information enables SAM to perform free-text-prompted segmentation. Moreover, we introduce two key resources to clinical AI community: MedSegVQA, the first large-scale (1.55M) medical dataset unifying object-aligned masks, labels, and Q&A pairs; and MedHOPE, the first object-level hallucination benchmark for medical LVLMs that probes grounding in imaging modality, object existence, location, and appearance. Experiments across 7 tasks and ablations validate our framework. Both LVLM and SAM trained in Mobius outperform SOTA models, yielding fewer hallucinations and more accurate, prompt-adherent segmentation. Furthermore, bidirectional bridging unlocks mutual compensation and architecture-enabled advanced capabilities, including visual grounding, object-aware VQA, and referring expression generation. These achievements demonstrate that our framework effectively bridges the independent LVLM and SAM, helping clinicians to cross-verify outputs for reliable decisions.",
+            "authors": [
+              "Xiao Song",
+              "Haonan Qin",
+              "Jiaxin Liu",
+              "Yang Bai",
+              "Weijia Li",
+              "Yuqi Fang",
+              "Caifeng Shan"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.40858v1",
+            "published": "2026-12-24T12:01:39+00:00",
+            "title": "Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems",
+            "updated": "2026-12-24T12:01:39+00:00",
+            "version_id": "2612.40858v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning",
+            "transferable_objective",
+            "general_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "medical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "clinical"
+                    }
+                  ],
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "visual grounding"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              },
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "medical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "clinical"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "vision-language models"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              },
+              {
+                "groups": [
+                  "SEG",
+                  "SAM"
+                ],
+                "keywords": {
+                  "SAM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segment anything"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "SAM"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "transferable_objective"
+              },
+              {
+                "groups": [
+                  "SEG",
+                  "REASON"
+                ],
+                "keywords": {
+                  "REASON": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "visual grounding"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ]
+                },
+                "route": "general_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.40858v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "大型视觉-语言模型（LVLM）和分割一切模型（SAM）在医学AI领域展现出潜力，但仍存在带有临床风险模态偏差：LVLM经常生成流畅但视觉上缺乏依据的回应，而SAM难以与自由形式的文本指令进行交互。为应对这些挑战，我们提出Mobius，一种新颖的双向框架，使这两个独立基础模型之间能够相互监督与补偿。它引入两个轻量级桥梁以促进跨模型信息流动。在训练期间，每个下游模型通过辅助损失函数向上游对应模型提供监督，鼓励其获得较弱模态中的能力。在推理期间，模型交换互补信息以弥补彼此的局限：SAM衍生的视觉证据帮助LVLM生成视觉上更有依据的回应，而LVLM衍生的语义信息使SAM能够执行自由文本提示的分割。此外，我们向临床AI社区引入两项关键资源：MedSegVQA，首个统一对象对齐掩码、标签和问答对的大规模（1.55M）医学数据集；以及MedHOPE，首个面向医学LVLM的对象级幻觉基准，用于探测其在成像模态、对象存在性、位置和外观方面的依据性。跨7项任务和消融实验验证了我们的框架。在Mobius中训练的LVLM和SAM均优于SOTA模型，产生的幻觉更少，分割更准确且更遵循提示。此外，双向桥接解锁了相互补偿和由架构赋能的高级能力，包括视觉依据、对象感知VQA和指代表达生成。这些成果表明，我们的框架有效桥接了独立的LVLM和SAM，帮助临床医生交叉验证输出以作出可靠决策。",
+            "title_zh": "Mobius：在LVLM与SAM之间架起相互监督与补偿的桥梁，以构建可信的医学视觉-语言系统"
+          }
+        }
+      ],
+      "notification_hash": "b68e03182724ed3800a5da2383105812a6435d8f6f017798212944aef100942b",
+      "recovery_of": [],
+      "rendered": {
+        "2612.40858": "rendered_inline_translation"
+      },
+      "run_id": "20261226T123644Z-54998ebb",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
