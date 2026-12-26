@@ -58001,9 +58001,35 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we propose Mobius, a novel bidirectional framework enabling mutual supervision and compensation between these independent foundations.",
+          "During training, each downstream model provides supervision to its upstream counterpart via auxiliary loss functions, encouraging it to acquire capabilities in its weaker modality.",
+          "During inference, the models exchange complementary information to compensate for each other's limitations: SAM-derived visual evidence helps LVLM generate more visually grounded responses, while LVLM-derived semantic information enables SAM to perform free-text-prompted segmentation.",
+          "MedHOPE, the first object-level hallucination benchmark for medical LVLMs that probes grounding in imaging modality, object existence, location, and appearance.",
+          "Experiments across 7 tasks and ablations validate our framework."
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文面向医学视觉语言系统，提出LVLM与SAM之间的双向互监督与互补框架，使LVLM获得图像定位约束、SAM接受自由文本提示并生成分割，同时构建医学对象级幻觉基准，直接关联医学文本/位置/存在性推理到像素掩码及可信度评估。方法有辅助损失、7类任务与消融验证，属于本研究兴趣中的医学推理分割与定位机制；但未涉及RL或DPO，且辅助损失的理论与迁移价值仍需正文确认。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_reasoning",
+        "score": 81,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未读取正文，无法确认辅助损失的具体形式、理论依据及其是否可迁移到其他医学推理分割任务。",
+          "无法确认文本到分割的流程是否包含真正的空间/位置推理或隐含请求解析，而非主要依赖LVLM语义提示与SAM分割。",
+          "无法确认互监督机制是否具有超出常规特征桥接或蒸馏的实质方法贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-26T12:36:44.853360+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Large Vision-Language Models (LVLMs) and Segment Anything Models (SAMs) show promise in medical AI, yet suffer from modality bias with clinical risks: LVLMs frequently generate fluent but visually ungrounded responses, while SAMs struggle to interact with free-form textual instructions. To address these challenges, we propose Mobius, a novel bidirectional framework enabling mutual supervision and compensation between these independent foundations. It introduces two lightweight bridges to facilitate cross-model information flow. During training, each downstream model provides supervision to its upstream counterpart via auxiliary loss functions, encouraging it to acquire capabilities in its weaker modality. During inference, the models exchange complementary information to compensate for each other's limitations: SAM-derived visual evidence helps LVLM generate more visually grounded responses, while LVLM-derived semantic information enables SAM to perform free-text-prompted segmentation. Moreover, we introduce two key resources to clinical AI community: MedSegVQA, the first large-scale (1.55M) medical dataset unifying object-aligned masks, labels, and Q&A pairs; and MedHOPE, the first object-level hallucination benchmark for medical LVLMs that probes grounding in imaging modality, object existence, location, and appearance. Experiments across 7 tasks and ablations validate our framework. Both LVLM and SAM trained in Mobius outperform SOTA models, yielding fewer hallucinations and more accurate, prompt-adherent segmentation. Furthermore, bidirectional bridging unlocks mutual compensation and architecture-enabled advanced capabilities, including visual grounding, object-aware VQA, and referring expression generation. These achievements demonstrate that our framework effectively bridges the independent LVLM and SAM, helping clinicians to cross-verify outputs for reliable decisions.",
         "authors": [
@@ -58169,6 +58195,7 @@
         "source": "matched",
         "version_id": "2612.40858v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning",
         "transferable_objective",
@@ -58319,12 +58346,7 @@
         "source": "matched",
         "version_id": "2612.40858v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-26T12:36:44.853360+00:00",
-        "run_id": "20261226T123644Z-54998ebb",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.40858v1"
       ]
