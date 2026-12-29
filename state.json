@@ -59435,6 +59435,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Native 3D generators produce detailed textured meshes within minutes, but their baked textures lack the material regions artists need for local edits. Turning these meshes into editable assets requires deciding which surface components to separate, at what granularity, where they lie on the mesh, and how to shade them. In a six-asset pilot, general-purpose coding agents driven by frontier closed-source vision-language models (VLMs) can write their own labeling code, but open-source backbones are generally slower and less accurate. We introduce Materialist, an agent workflow that delegates segmentation and multi-view geometry to specialized tools while leaving semantic decisions to the VLM. We fine-tune SAM 3.1 with a dense competition head to jointly decode point-text prompts in a single rendered view into mutually exclusive material masks. The prompts determine segmentation granularity, allowing the agent to revise regions for the editing task. We train the segmenter on automatically generated point-mask pairs and public material and part datasets. On 99 artist-authored TexVerse assets with ground-truth material regions, Materialist achieves an oracle mIoU of 0.732 versus 0.636 for the strongest 3D part segmentation baseline, while producing fewer than half as many regions. It also scales to generated assets with millions of faces. With open-source VLMs, Materialist matches the quality of general coding agents driven by closed-source VLMs. Compared with the same open-source VLMs in stock Codex, it uses 4.7x less time and 6.8x fewer tokens.",
@@ -59457,6 +59458,17 @@
         "updated": "2026-12-25T07:23:12+00:00",
         "version_id": "2612.41872v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -59525,7 +59537,7 @@
         "source": "matched",
         "version_id": "2612.41872v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.41872v1"
       ]
@@ -59573,6 +59585,17 @@
         "updated": "2026-12-26T01:09:11+00:00",
         "version_id": "2612.42455v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -59751,6 +59774,17 @@
         "updated": "2026-12-28T09:46:29+00:00",
         "version_id": "2612.44558v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
