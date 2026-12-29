@@ -59505,9 +59505,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules.",
+          "It acts through a small API of perception (open-vocabulary segmentation with SAM 3, back-projection and triangulation from calibrated cameras) and IK-checked motion, while a step bridge lets it think without spending simulation steps."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文研究双臂机器人操作中的任务无关代码即动作智能体，重点是遵循 RoboDojo 评测规则、API 感知与运动执行及分数变化，而非医学影像推理分割或分割优化目标。SAM 3 仅作为开放词汇分割感知组件被调用，不构成推理分割、RL/DPO 或可迁移分割目标的方法贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 3,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules. The model sees the same text on every task except that description. It acts through a small API of perception (open-vocabulary segmentation with SAM 3, back-projection and triangulation from calibrated cameras) and IK-checked motion, while a step bridge lets it think without spending simulation steps. In the benchmark committee's own evaluation (50 episodes per task on 34 tasks) it scores 43.48 with gpt-6.2-sol, third among the conforming entries on the board of 16 December 2026; our self-test of the same code on another seed gave 40.97. We also measure what conformance cost, in two steps. An earlier version with notes and programs on 12 tasks scored 62.2 in self-evaluation. A version without them scored 63.29, but the committee's review found that it read the episode's step limit and had been tuned from layout rollouts. Removing both, and re-measuring the motion constants in a scene of our own, lowered the same-seed score by 22.3 points, with losses on 19 of 34 tasks. We report the skills we withdrew, the changes that measured negative, and how episodes fail. Since run-to-run variance is large (a standard deviation of 22.9 points per task-seed unit at two episodes), development before the review relied on concurrent paired runs. We describe that protocol and release our development and evaluation logs.",
         "authors": [
@@ -59561,6 +59580,7 @@
         "source": "matched",
         "version_id": "2612.44558v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -59596,12 +59616,7 @@
         "source": "matched",
         "version_id": "2612.44558v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-29T14:41:32.812602+00:00",
-        "run_id": "20261229T144132Z-43ad8bd6",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.44558v1"
       ]
