@@ -20512,6 +20512,88 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/26"
+      },
+      "2026-12-29": {
+        "created_at": "2026-12-29T14:48:09.872483+00:00",
+        "papers": {
+          "2612.41872": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "SAM"
+                  ],
+                  "keywords": {
+                    "SAM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "SAM"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "transferable_objective"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.41872v1"
+            },
+            "title": "Materialist: From Baked Appearance to Editable 3D Assets",
+            "title_zh": "Materialist：从烘焙外观到可编辑3D资产",
+            "url": "https://arxiv.org/abs/2612.41872v1",
+            "vote": "pending"
+          },
+          "2612.44750": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "REASON"
+                  ],
+                  "keywords": {
+                    "REASON": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "visual grounding"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "general_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.44750v1"
+            },
+            "title": "Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding",
+            "title_zh": "帮助还是妨碍？基于VLM的零样本3D定位中的视角预选",
+            "url": "https://arxiv.org/abs/2612.44750v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
