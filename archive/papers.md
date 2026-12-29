@@ -7,7 +7,7 @@
 | 2026-12-29 | MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation | MedJev-U：不确定性引导的Jev范式用于医学分割中的类型化视觉判断 | [arXiv 2612.44859v1](https://arxiv.org/abs/2612.44859v1) |
 | 2026-12-29 | Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding | 帮助还是妨碍？基于VLM的零样本3D定位中的视角预选 | [arXiv 2612.44750v1](https://arxiv.org/abs/2612.44750v1) |
 | 2026-12-29 | ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation | ActBridge 智能体：面向双臂操作的任务无关代码即动作方法 | [arXiv 2612.44558v1](https://arxiv.org/abs/2612.44558v1) |
-| 2026-12-29 | CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation | 待翻译 | [arXiv 2612.42455v1](https://arxiv.org/abs/2612.42455v1) |
+| 2026-12-29 | CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation | CA-Seg：一种用于统一分布外医学图像分割的基于属性的医学图像分割框架 | [arXiv 2612.42455v1](https://arxiv.org/abs/2612.42455v1) |
 | 2026-12-29 | Materialist: From Baked Appearance to Editable 3D Assets | Materialist：从烘焙外观到可编辑3D资产 | [arXiv 2612.41872v1](https://arxiv.org/abs/2612.41872v1) |
 | 2026-12-29 | Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library | 待翻译 | [arXiv 2612.41793v1](https://arxiv.org/abs/2612.41793v1) |
 | 2026-12-26 | Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems | Mobius：在LVLM与SAM之间架起相互监督与补偿的桥梁，以构建可信的医学视觉-语言系统 | [arXiv 2612.40858v1](https://arxiv.org/abs/2612.40858v1) |

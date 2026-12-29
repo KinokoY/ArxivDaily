@@ -59751,11 +59751,8 @@
         "version_id": "2612.42455v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-29T14:41:32.812602+00:00",
-        "run_id": "20261229T144132Z-43ad8bd6",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "CA-Seg：一种用于统一分布外医学图像分割的基于属性的医学图像分割框架",
       "versions": [
         "2612.42455v1"
       ]
