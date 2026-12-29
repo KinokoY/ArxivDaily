@@ -1,0 +1,165 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/29/20261229T144132Z-43ad8bd6-f50c5b7e2fcf.md",
+  "chain_roots": [
+    "20261229T144132Z-43ad8bd6-f50c5b7e2fcf"
+  ],
+  "content_hash": "f50c5b7e2fcf134ab73eb653927c11267614c2edad0e0f1baaa57886587e73f5",
+  "day": "2026-12-29",
+  "digest_id": "20261229T144132Z-43ad8bd6-f50c5b7e2fcf",
+  "empty": false,
+  "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/27",
+  "items": [
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision. This reduces computation but also removes potentially valuable visual evidence before the grounding model can assess it. We investigate whether the effect of this restriction on grounding accuracy depends on the VLM being used. We introduce Observe-Then-Ground (OTG), a grounding method and controlled evaluation protocol in which the VLM, in a single call, selects an image and localizes the target in 2D, followed by a fixed downstream pathway for segmentation, RGB-D lifting, and 3D instance assignment. Only the observations supplied to the VLM are varied. Across the same nested CLIP-ranked Top-3/6/12/24 inputs, dense Qwen3-VL checkpoints become less accurate as the number of views increases beyond their best-performing compact configuration, whereas GPT-5.6 and Gemini improve up to Top-12 and remain broadly stable at Top-24. From Top-6 to Top-24, recovering previously unseen targets accounts for the net improvement for GPT and Gemini, whereas all dense Qwen checkpoints exhibit a decrease in mean final 3D accuracy on targets that were already visible. For Qwen 4B, 8B, and 32B, this degradation is primarily associated with less accurate 2D bounding-box localization rather than a failure to select an image containing the target. Their localization is more reliable when the selected image occupies one of the first three positions in the input sequence, while relevance ordering, which places the most query-relevant views first, mitigates this degradation. These findings support compact, relevance-ordered inputs for smaller VLMs and show that the influence of view preselection on grounding accuracy depends on the VLM being used.",
+        "authors": [
+          "Wenting Xu",
+          "Kanchana Thilakarathna",
+          "Viorela Ila",
+          "Luping Zhou",
+          "Craig T. Jin"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.44750v1",
+        "published": "2026-12-28T12:23:44+00:00",
+        "title": "Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding",
+        "updated": "2026-12-28T12:23:44+00:00",
+        "version_id": "2612.44750v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.44750v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "零样本3D视觉定位通常先将在扫描场景中限制为一小部分与查询相关的视角，再由视觉-语言模型（VLM）做出定位决策。这减少了计算量，但也在定位模型能够评估之前移除了潜在的宝贵视觉证据。我们研究了这种限制对定位准确率的影响是否取决于所使用的VLM。我们提出了Observe-Then-Ground（OTG），这是一种定位方法和受控评估协议：VLM在单次调用中选择一张图像并在2D中定位目标，随后通过固定的下游流程进行分割、RGB-D提升和3D实例分配。实验仅改变提供给VLM的观测。在相同的嵌套CLIP排序Top-3/6/12/24输入下，密集Qwen3-VL检查点在视角数量超过其表现最佳的紧凑配置后准确率下降，而GPT-5.6和Gemini在Top-12之前不断提升，并在Top-24时总体保持稳定。从Top-6到Top-24，恢复此前未见的目标构成了GPT和Gemini的净提升，而所有密集Qwen检查点在已经可见的目标上平均最终3D准确率均下降。对于Qwen 4B、8B和32B，这种退化主要与2D边界框定位不够准确相关，而非未能选择包含目标的图像。当选中的图像位于输入序列前三个位置之一时，它们的定位更可靠；而相关性排序（将与查询最相关的视角置于最前）可缓解这种退化。这些发现支持为较小的VLM采用紧凑且按相关性排序的输入，并表明视角预选对定位准确率的影响取决于所使用的VLM。",
+        "title_zh": "帮助还是妨碍？基于VLM的零样本3D定位中的视角预选"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Native 3D generators produce detailed textured meshes within minutes, but their baked textures lack the material regions artists need for local edits. Turning these meshes into editable assets requires deciding which surface components to separate, at what granularity, where they lie on the mesh, and how to shade them. In a six-asset pilot, general-purpose coding agents driven by frontier closed-source vision-language models (VLMs) can write their own labeling code, but open-source backbones are generally slower and less accurate. We introduce Materialist, an agent workflow that delegates segmentation and multi-view geometry to specialized tools while leaving semantic decisions to the VLM. We fine-tune SAM 3.1 with a dense competition head to jointly decode point-text prompts in a single rendered view into mutually exclusive material masks. The prompts determine segmentation granularity, allowing the agent to revise regions for the editing task. We train the segmenter on automatically generated point-mask pairs and public material and part datasets. On 99 artist-authored TexVerse assets with ground-truth material regions, Materialist achieves an oracle mIoU of 0.732 versus 0.636 for the strongest 3D part segmentation baseline, while producing fewer than half as many regions. It also scales to generated assets with millions of faces. With open-source VLMs, Materialist matches the quality of general coding agents driven by closed-source VLMs. Compared with the same open-source VLMs in stock Codex, it uses 4.7x less time and 6.8x fewer tokens.",
+        "authors": [
+          "Xin Yang",
+          "Yixin Zhu",
+          "Xin Huang",
+          "Jiawei Lu",
+          "Yifei Feng",
+          "Jinglin Liang",
+          "Chunchao Guo"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41872v1",
+        "published": "2026-12-25T07:23:12+00:00",
+        "title": "Materialist: From Baked Appearance to Editable 3D Assets",
+        "updated": "2026-12-25T07:23:12+00:00",
+        "version_id": "2612.41872v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.41872v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "原生3D生成器能在几分钟内生成细节丰富的带纹理网格，但其烘焙纹理缺乏艺术家进行局部编辑所需的材质区域。将这些网格转化为可编辑资产，需要决定分离哪些表面组件、以何种粒度分离、它们在网格上的位置以及如何进行着色。在一项包含六个资产的试点中，由前沿闭源视觉语言模型（VLM）驱动的通用编码智能体可以自行编写标注代码，但开源骨干模型通常速度更慢且精度更低。我们提出了Materialist，一种将分割和多视图几何委托给专用工具、而将语义决策留给VLM的智能体工作流。我们用密集竞争头微调SAM 3.1，以在单个渲染视图中联合解码点-文本提示，生成互斥的材质掩码。提示决定分割粒度，使智能体能够针对编辑任务修订区域。我们在自动生成的点-掩码对以及公开的材质和部件数据集上训练该分割器。在99个由艺术家创作、具有真值材质区域的TexVerse资产上，Materialist达到0.732的oracle mIoU，而最强的3D部件分割基线为0.636，同时生成的区域数量不到后者的一半。它还可扩展到具有数百万个面的生成资产。借助开源VLM，Materialist能够达到由闭源VLM驱动的通用编码智能体的质量。与在原生Codex中使用相同开源VLM相比，它所用时间减少至1/4.7，token数量减少至1/6.8。",
+        "title_zh": "Materialist：从烘焙外观到可编辑3D资产"
+      }
+    }
+  ],
+  "notification_hash": "4007bd342b8801637bc53ebc8e89fd4ef3e202be85748ec8820ab5654956b671",
+  "recovery_of": [],
+  "rendered": {
+    "2612.41872": "rendered_inline_translation",
+    "2612.44750": "rendered_inline_translation"
+  },
+  "run_id": "20261229T144132Z-43ad8bd6",
+  "schema_version": 1
+}
