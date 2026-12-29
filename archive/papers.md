@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2026-12-29 | MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation | 待翻译 | [arXiv 2612.44859v1](https://arxiv.org/abs/2612.44859v1) |
+| 2026-12-29 | MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation | MedJev-U：不确定性引导的Jev范式用于医学分割中的类型化视觉判断 | [arXiv 2612.44859v1](https://arxiv.org/abs/2612.44859v1) |
 | 2026-12-29 | Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding | 帮助还是妨碍？基于VLM的零样本3D定位中的视角预选 | [arXiv 2612.44750v1](https://arxiv.org/abs/2612.44750v1) |
 | 2026-12-29 | ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation | 待翻译 | [arXiv 2612.44558v1](https://arxiv.org/abs/2612.44558v1) |
 | 2026-12-29 | CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation | 待翻译 | [arXiv 2612.42455v1](https://arxiv.org/abs/2612.42455v1) |
