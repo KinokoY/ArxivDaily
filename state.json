@@ -59852,6 +59852,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision. This reduces computation but also removes potentially valuable visual evidence before the grounding model can assess it. We investigate whether the effect of this restriction on grounding accuracy depends on the VLM being used. We introduce Observe-Then-Ground (OTG), a grounding method and controlled evaluation protocol in which the VLM, in a single call, selects an image and localizes the target in 2D, followed by a fixed downstream pathway for segmentation, RGB-D lifting, and 3D instance assignment. Only the observations supplied to the VLM are varied. Across the same nested CLIP-ranked Top-3/6/12/24 inputs, dense Qwen3-VL checkpoints become less accurate as the number of views increases beyond their best-performing compact configuration, whereas GPT-5.6 and Gemini improve up to Top-12 and remain broadly stable at Top-24. From Top-6 to Top-24, recovering previously unseen targets accounts for the net improvement for GPT and Gemini, whereas all dense Qwen checkpoints exhibit a decrease in mean final 3D accuracy on targets that were already visible. For Qwen 4B, 8B, and 32B, this degradation is primarily associated with less accurate 2D bounding-box localization rather than a failure to select an image containing the target. Their localization is more reliable when the selected image occupies one of the first three positions in the input sequence, while relevance ordering, which places the most query-relevant views first, mitigates this degradation. These findings support compact, relevance-ordered inputs for smaller VLMs and show that the influence of view preselection on grounding accuracy depends on the VLM being used.",
@@ -59871,6 +59872,17 @@
         "updated": "2026-12-28T12:23:44+00:00",
         "version_id": "2612.44750v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "general_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -59939,7 +59951,7 @@
         "source": "matched",
         "version_id": "2612.44750v1"
       },
-      "stage": "selected",
+      "stage": "ready",
       "versions": [
         "2612.44750v1"
       ]
@@ -59989,6 +60001,17 @@
         "updated": "2026-12-28T13:48:54+00:00",
         "version_id": "2612.44859v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
