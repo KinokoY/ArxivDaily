@@ -319,7 +319,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-28T15:49:11.059745+00:00"
+    "last_complete_end": "2026-12-29T14:41:32.812602+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -54625,7 +54625,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
-      "latest_version": "2612.31592v1",
+      "latest_version": "2612.31592v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Neural network parameter generation is a paradigm of producing the trained weights of a target network through a learned generator. It has emerged as a new direction for acquiring model parameters beyond hand-designed algorithms and backpropagation. However, the field still lacks a benchmark that enables comprehensive and standardized comparison across existing methods and provides a systematic understanding of the current state of development. To close this gap, we introduce ParaGen-Bench, the first benchmark for neural network parameter generation, covering image classification, text classification, image segmentation, reasoning, coding, multimodal understanding, and reinforcement learning. It comprises 44,000 trained checkpoints across 41 architectures and 29 datasets, each paired with 50 paraphrased prompts and structured metadata capturing training trajectories and hyperparameters. We conduct a comprehensive evaluation of ten representative methods spanning three paradigms: diffusion-based, hypernetwork-based, and large language model (LLM)-conditioned approaches. Results show that larger and more structurally complex target models exhibit greater performance gaps, parameter errors cause particularly severe downstream degradation in image segmentation and reinforcement learning, and gaps remain between generated and trained LoRA adapters across reasoning, coding, and multimodal tasks. Finally, we propose simple yet effective LLM-instructed parameter generation (LPG), a two-stage baseline that combines structure-aware weight tokenization with prompt-conditioned latent generation.",
@@ -54747,7 +54747,8 @@
       "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
       "title_zh": "ParaGen-Bench：神经网络参数生成基准",
       "versions": [
-        "2612.31592v1"
+        "2612.31592v1",
+        "2612.31592v2"
       ]
     },
     "2612.31850": {
@@ -56811,7 +56812,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
-      "latest_version": "2612.37845v1",
+      "latest_version": "2612.37845v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "A segmentation model for a new crop often has few labelled images. With SAM 3, a foundation model that segments concepts from text prompts, two routes are open: fine-tune SAM 3 on the labelled images, or keep it frozen and average its output with the output of a small network trained on them. We compared the two routes on five public datasets of crops, vegetation and flowers, on which the fusion was developed, and on a new top-view greenhouse dataset of ranunculus, labelled by correcting automatically generated masks, with 1 to 50 labelled images and five random draws each. Accuracy was the intersection over union (IoU) on held-out images. Fine-tuning was repeated three times, and a difference counted as robust only if it held in every run. Neither route was better everywhere: of 28 dataset and support-size combinations, 13 robustly favoured fine-tuning and 9 favoured fusion, including all support sizes on the greenhouse data (without a post-hoc safeguard, 14 and 8; resampling draws too, 12 and 7). Fusion gained over its two parts mainly when the small network was about as accurate as zero-shot SAM 3. Combining the fine-tuned SAM 3 with the small network was often better than either route (secondary, single run). A rule that picks a route by cross-validation on the labelled images was, on average, not worse than always fine-tuning and better than always fusing, but not better than fine-tuning. The findings concern binary plant and flower segmentation. The dataset, code and per-image IoU values are released.",
@@ -56917,7 +56918,8 @@
       "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
       "title_zh": "微调与融合用于将 SAM 3 适配到少标注图像的植物分割：六数据集上的受控比较",
       "versions": [
-        "2612.37845v1"
+        "2612.37845v1",
+        "2612.37845v2"
       ]
     },
     "2612.37928": {
@@ -59094,7 +59096,7 @@
       "failures": {},
       "first_discovered": "2026-12-25T13:15:52.255274+00:00",
       "intended_tier": "translation",
-      "latest_version": "2612.41372v1",
+      "latest_version": "2612.41372v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Vision-language models (VLMs) for medical imaging are predominantly trained to match images with radiology reports using contrastive learning. However, this objective encourages coarse image-text alignment, while diseases may occupy only a few voxels in a 3D CT scan and a few words in a report. As a result, VLMs often miss diseases. We argue that medical foundation models should instead learn fine-grained disease detection and localization, two core tasks of clinical imaging. We introduce Disease Foundation, a foundation model trained with a new pretraining method that learns disease detection and segmentation directly from radiology reports, without requiring scarce disease segmentation masks. Our new loss functions turn disease descriptions in reports into constraints on disease presence, location, and extent, providing scalable supervision for learning voxel-level alignment between 3D image features and disease language embeddings. Trained on up to 186k 3D CT scans and reports, Disease Foundation surpassed alternative foundation models in disease detection (direct inference) and downstream disease segmentation, classification, and report generation. Disease Foundation surpassed the best alternative foundation model, RADAR (trained on a dataset an order of magnitude bigger than ours), by +6% average AUC in detecting 113 diseases. These results establish Disease Foundation as a state-of-the-art foundation model for abdominal CT and support report-supervised disease segmentation as an effective alternative to standard contrastive pretraining. Open code and model weights: https://github.com/MrGiovanni/DiseaseFoundation",
@@ -59265,7 +59267,444 @@
       "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
       "translation_provider": "llm",
       "versions": [
-        "2612.41372v1"
+        "2612.41372v1",
+        "2612.41372v2"
+      ]
+    },
+    "2612.41793": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "paper": {
+        "abstract": "Automated cardiac MRI segmentation faces three challenges. Networks can lose accuracy across centres or scanners. Extending them to new views or structures often requires retraining. Supervised training depends on expert annotations. Our goal is to segment seven cardiac structures in any imaging plane, on any cardiac MRI dataset and at any centre. We propose a training-free, zero-shot framework for whole-heart segmentation using a library of 46 labelled 3-D MR volumes from CARE 2025. We indexed 228,889 resliced planes using frozen DINOv2 features. For each target image, we retrieve visually similar slices. Frozen SAM 2 uses these slices and their masks as memory to generate an initial segmentation. We estimate the target plane's position and orientation from the predicted masks. We then reslice the library hearts to match this plane and refine the segmentation. Our method outperformed the best training-free baseline by 23-31 Dice points on short-axis images from five datasets. On long-axis images from two datasets, refinement improved mean Dice by 4.4-6.7 points over the initial SAM 2 segmentation. On held-out CARE 2025 hearts, mean Dice was 0.801 across five standard views when we supplied the view class. Our method required no additional training, target annotations or manual prompts.",
+        "authors": [
+          "Jie Cao",
+          "Xiaoke Hao",
+          "Ke Lv",
+          "Weipeng Liu",
+          "Wenxue Zhang",
+          "Yuanquan Wang",
+          "Shoujun Zhou"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41793v1",
+        "published": "2026-12-25T05:35:52+00:00",
+        "title": "Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library",
+        "updated": "2026-12-25T05:35:52+00:00",
+        "version_id": "2612.41793v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM 2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.41793v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.41793v1"
+      ]
+    },
+    "2612.41872": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "paper": {
+        "abstract": "Native 3D generators produce detailed textured meshes within minutes, but their baked textures lack the material regions artists need for local edits. Turning these meshes into editable assets requires deciding which surface components to separate, at what granularity, where they lie on the mesh, and how to shade them. In a six-asset pilot, general-purpose coding agents driven by frontier closed-source vision-language models (VLMs) can write their own labeling code, but open-source backbones are generally slower and less accurate. We introduce Materialist, an agent workflow that delegates segmentation and multi-view geometry to specialized tools while leaving semantic decisions to the VLM. We fine-tune SAM 3.1 with a dense competition head to jointly decode point-text prompts in a single rendered view into mutually exclusive material masks. The prompts determine segmentation granularity, allowing the agent to revise regions for the editing task. We train the segmenter on automatically generated point-mask pairs and public material and part datasets. On 99 artist-authored TexVerse assets with ground-truth material regions, Materialist achieves an oracle mIoU of 0.732 versus 0.636 for the strongest 3D part segmentation baseline, while producing fewer than half as many regions. It also scales to generated assets with millions of faces. With open-source VLMs, Materialist matches the quality of general coding agents driven by closed-source VLMs. Compared with the same open-source VLMs in stock Codex, it uses 4.7x less time and 6.8x fewer tokens.",
+        "authors": [
+          "Xin Yang",
+          "Yixin Zhu",
+          "Xin Huang",
+          "Jiawei Lu",
+          "Yifei Feng",
+          "Jinglin Liang",
+          "Chunchao Guo"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.41872v1",
+        "published": "2026-12-25T07:23:12+00:00",
+        "title": "Materialist: From Baked Appearance to Editable 3D Assets",
+        "updated": "2026-12-25T07:23:12+00:00",
+        "version_id": "2612.41872v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.41872v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.41872v1"
+      ]
+    },
+    "2612.42455": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "paper": {
+        "abstract": "Accurate medical image segmentation is challenging due to the high variance of out-of-distribution (OOD) data, which is costly for acquisition and annotation. However, existing methods often focus on the sub-scenarios of the OOD problem (eg, Domain generalization) and approach this via a pretraining and fine-tuning domain adaptation paradigm, which does not explicitly utilize the intrinsic semantic relationship among those OOD tasks. To address this problem, we introduce a novel Attribute-Based Segmentation (CA-Seg) method to unify the OOD problems, where only the OOD object class semantic information is required to bridge the domain gap. CA-Seg contains two stages of learning: high-level semantic abstraction learning and low-level visual pattern learning. In the first stage of the training phase, we extract morphological knowledge of the tissue/organ of interest using an off-the-shelf Vision-Language Model (VLM), leveraging its rich language and image pattern association ability to describe class semantics into a set of human-understandable text attributes. Subsequently, the concepts serve as a condition to guide the low-level visual pattern learning by using the flow-matching or dice loss. During the adaptation phase, CA-Seg only requires the OOD class labels to rebind the attributes and the target object class to achieve good segmentation performance. CA-Seg addresses the limitations of data scarcity in the broad OOD problems and is computationally efficient in adapting to the OOD data, making it ideal in resource-constrained settings. We evaluated CA-Seg on 3 common OOD tasks in medical image segmentation, demonstrating a high cross-domain segmentation performance with limited data availability. Our code is available at https://github.com/iClaude1998/CA-seg",
+        "authors": [
+          "Yunxiang Liu",
+          "Johan Verjans",
+          "Vu Minh Hieu Phan",
+          "Zhibin Liao"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.42455v1",
+        "published": "2026-12-26T01:09:11+00:00",
+        "title": "CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation",
+        "updated": "2026-12-26T01:09:11+00:00",
+        "version_id": "2612.42455v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "organ"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision language model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "VLM"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.42455v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.42455v1"
+      ]
+    },
+    "2612.44558": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "paper": {
+        "abstract": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules. The model sees the same text on every task except that description. It acts through a small API of perception (open-vocabulary segmentation with SAM 3, back-projection and triangulation from calibrated cameras) and IK-checked motion, while a step bridge lets it think without spending simulation steps. In the benchmark committee's own evaluation (50 episodes per task on 34 tasks) it scores 43.48 with gpt-6.2-sol, third among the conforming entries on the board of 16 December 2026; our self-test of the same code on another seed gave 40.97. We also measure what conformance cost, in two steps. An earlier version with notes and programs on 12 tasks scored 62.2 in self-evaluation. A version without them scored 63.29, but the committee's review found that it read the episode's step limit and had been tuned from layout rollouts. Removing both, and re-measuring the motion constants in a scene of our own, lowered the same-seed score by 22.3 points, with losses on 19 of 34 tasks. We report the skills we withdrew, the changes that measured negative, and how episodes fail. Since run-to-run variance is large (a standard deviation of 22.9 points per task-seed unit at two episodes), development before the review relied on concurrent paired runs. We describe that protocol and release our development and evaluation logs.",
+        "authors": [
+          "Honggang Jiang",
+          "Wen Tian",
+          "Zhihao Xu",
+          "Wenzhuo Xue",
+          "Hongru Hua",
+          "Yanjian Zou",
+          "Donghai Shi"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.44558v1",
+        "published": "2026-12-28T09:46:29+00:00",
+        "title": "ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation",
+        "updated": "2026-12-28T09:46:29+00:00",
+        "version_id": "2612.44558v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.44558v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.44558v1"
+      ]
+    },
+    "2612.44750": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "paper": {
+        "abstract": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision. This reduces computation but also removes potentially valuable visual evidence before the grounding model can assess it. We investigate whether the effect of this restriction on grounding accuracy depends on the VLM being used. We introduce Observe-Then-Ground (OTG), a grounding method and controlled evaluation protocol in which the VLM, in a single call, selects an image and localizes the target in 2D, followed by a fixed downstream pathway for segmentation, RGB-D lifting, and 3D instance assignment. Only the observations supplied to the VLM are varied. Across the same nested CLIP-ranked Top-3/6/12/24 inputs, dense Qwen3-VL checkpoints become less accurate as the number of views increases beyond their best-performing compact configuration, whereas GPT-5.6 and Gemini improve up to Top-12 and remain broadly stable at Top-24. From Top-6 to Top-24, recovering previously unseen targets accounts for the net improvement for GPT and Gemini, whereas all dense Qwen checkpoints exhibit a decrease in mean final 3D accuracy on targets that were already visible. For Qwen 4B, 8B, and 32B, this degradation is primarily associated with less accurate 2D bounding-box localization rather than a failure to select an image containing the target. Their localization is more reliable when the selected image occupies one of the first three positions in the input sequence, while relevance ordering, which places the most query-relevant views first, mitigates this degradation. These findings support compact, relevance-ordered inputs for smaller VLMs and show that the influence of view preselection on grounding accuracy depends on the VLM being used.",
+        "authors": [
+          "Wenting Xu",
+          "Kanchana Thilakarathna",
+          "Viorela Ila",
+          "Luping Zhou",
+          "Craig T. Jin"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.44750v1",
+        "published": "2026-12-28T12:23:44+00:00",
+        "title": "Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding",
+        "updated": "2026-12-28T12:23:44+00:00",
+        "version_id": "2612.44750v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "visual grounding"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.44750v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.44750v1"
+      ]
+    },
+    "2612.44859": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "paper": {
+        "abstract": "In promptable medical image segmentation, different box prompts for the same target can yield several plausible masks. Even the best of these masks may fall short of a predefined quality criterion. Scoring each mask independently overlooks differences among predictions, and a single quality estimate does not specify how likely a mask is to meet the criterion. We propose MedJev-U, which adapts the Jev paradigm to mask selection and quality assessment through uncertainty-guided typed visual judgment. Given a fixed set of masks from the frozen Medical Segment Anything Model (MedSAM), we use disagreement among predictions as a cue to uncertainty. For mask selection (Choice), disagreement-guided pairwise refinement uses signed differences between predictions to pool visual features and update the candidate ranking. A shared quality head combines visual features with candidate-wise disagreement descriptors to estimate a quality distribution for each mask. The estimated Dice coefficient (Score) and the probability of meeting the quality criterion (Noul) jointly determine whether to accept the mask selected by Choice. Across four datasets spanning computed tomography, ultrasound, endoscopy, and optical coherence tomography, MedJev-U improves selected-mask Dice by 1.56--8.16 percentage points over MedSAM's native score selection on identical candidate pools. The full ranking model improves Dice by 1.30--2.21 percentage points over Pointer-only scoring. Adding disagreement descriptors improves qualification AUROC on all four datasets and reduces mean expected calibration error by approximately 11\\% for Choice after pairwise refinement and 13\\% for Noul. At matched coverage, MedJev-U reduces the proportion of accepted masks that fall below the quality threshold by 0.57--2.55 percentage points compared with a score-only policy.",
+        "authors": [
+          "Zhiqin Zhu",
+          "Kaixiang Li",
+          "Guanqiu Qi",
+          "Yu Liu",
+          "Ling Huang",
+          "Ke Zou"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.44859v1",
+        "published": "2026-12-28T13:48:54+00:00",
+        "title": "MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation",
+        "updated": "2026-12-28T13:48:54+00:00",
+        "version_id": "2612.44859v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MedSAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.44859v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.44859v1"
       ]
     }
   },
@@ -62727,10 +63166,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-29",
+      "discovered_candidates": 34,
+      "discovered_papers": 34,
       "run_id": "20261229T144132Z-43ad8bd6",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-29T14:41:00+00:00",
+          "seen": 6132,
+          "start": "2026-12-15T14:41:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-29T14:41:32.812602+00:00",
       "window": {
         "end": "2026-12-29T14:41:32.812602+00:00",

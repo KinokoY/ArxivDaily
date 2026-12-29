@@ -4,6 +4,12 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-29 | MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation | 待翻译 | [arXiv 2612.44859v1](https://arxiv.org/abs/2612.44859v1) |
+| 2026-12-29 | Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding | 待翻译 | [arXiv 2612.44750v1](https://arxiv.org/abs/2612.44750v1) |
+| 2026-12-29 | ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation | 待翻译 | [arXiv 2612.44558v1](https://arxiv.org/abs/2612.44558v1) |
+| 2026-12-29 | CA-Seg: An attribute-based medical image segmentation framework for unified out-of-distribution medical image segmentation | 待翻译 | [arXiv 2612.42455v1](https://arxiv.org/abs/2612.42455v1) |
+| 2026-12-29 | Materialist: From Baked Appearance to Editable 3D Assets | 待翻译 | [arXiv 2612.41872v1](https://arxiv.org/abs/2612.41872v1) |
+| 2026-12-29 | Training-free, target-annotation-free, zero-shot whole-heart segmentation across MRI views, datasets and centres using one anatomical library | 待翻译 | [arXiv 2612.41793v1](https://arxiv.org/abs/2612.41793v1) |
 | 2026-12-26 | Mobius: Bridging Mutual Supervision and Compensation between LVLMs and SAMs for Trustworthy Medical Vision-Language Systems | Mobius：在LVLM与SAM之间架起相互监督与补偿的桥梁，以构建可信的医学视觉-语言系统 | [arXiv 2612.40858v1](https://arxiv.org/abs/2612.40858v1) |
 | 2026-12-25 | Disease Foundation | 疾病基础模型 | [arXiv 2612.41372v1](https://arxiv.org/abs/2612.41372v1) |
 | 2026-12-25 | ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation | ComplexLU：一个用于复杂土地利用分割的证据辅助多模态数据集 | [arXiv 2612.40959v1](https://arxiv.org/abs/2612.40959v1) |
