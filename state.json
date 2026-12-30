@@ -60865,7 +60865,9 @@
       ]
     },
     "2612.46534": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
@@ -60884,6 +60886,50 @@
         "published": "2026-12-29T13:00:10+00:00",
         "title": "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence",
         "updated": "2026-12-29T13:00:10+00:00",
+        "version_id": "2612.46534v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.46534v1"
       },
       "rule_hits": [
@@ -60934,6 +60980,11 @@
         "version_id": "2612.46534v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-30T13:49:20.283263+00:00",
+        "run_id": "20261230T134920Z-5acdb642",
+        "stage": "selection"
+      },
       "versions": [
         "2612.46534v1"
       ]
