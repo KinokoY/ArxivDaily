@@ -61347,11 +61347,8 @@
         "version_id": "2612.46534v1"
       },
       "stage": "rejected",
-      "stage_started": {
-        "at": "2026-12-30T13:49:20.283263+00:00",
-        "run_id": "20261230T134920Z-5acdb642",
-        "stage": "title_translation"
-      },
+      "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
+      "title_zh": "洞见未见：利用 SAM3 的上下文潜力通过属性证据进行红外小目标检测",
       "versions": [
         "2612.46534v1"
       ]
