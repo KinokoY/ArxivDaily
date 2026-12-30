@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | 2026-12-30 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | TAVOS：第一人称视觉中的任务感知视频物体分割 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
 | 2026-12-30 | Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence | 洞见未见：利用 SAM3 的上下文潜力通过属性证据进行红外小目标检测 | [arXiv 2612.46534v1](https://arxiv.org/abs/2612.46534v1) |
-| 2026-12-30 | Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets | 待翻译 | [arXiv 2612.46131v1](https://arxiv.org/abs/2612.46131v1) |
+| 2026-12-30 | Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets | 冻结还是适配？MedSAM 与一个小型 U-Net 在未见数据集上的视网膜血管分割 | [arXiv 2612.46131v1](https://arxiv.org/abs/2612.46131v1) |
 | 2026-12-30 | MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging | 待翻译 | [arXiv 2612.45707v1](https://arxiv.org/abs/2612.45707v1) |
 | 2026-12-30 | From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer | 从分割到下游任务：3D Slicer 中的智能体式 3D 分割、细化与应用 | [arXiv 2612.45585v1](https://arxiv.org/abs/2612.45585v1) |
 | 2026-12-29 | MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation | MedJev-U：不确定性引导的Jev范式用于医学分割中的类型化视觉判断 | [arXiv 2612.44859v1](https://arxiv.org/abs/2612.44859v1) |
