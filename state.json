@@ -323,7 +323,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-29T14:41:32.812602+00:00"
+    "last_complete_end": "2026-12-30T13:49:20.283263+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -55772,7 +55772,7 @@
       "failures": {},
       "first_discovered": "2026-12-24T13:27:13.505970+00:00",
       "intended_tier": "translation",
-      "latest_version": "2612.33114v1",
+      "latest_version": "2612.33114v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Promptable vision foundation models (VFMs) such as SAM-3 can segment targets from text or geometric prompts, but each input creates distinct limitations for domain-specific applications. Text prompts fail for concepts outside the model's learned semantic space, while geometric prompts incorporating points and boxes require specifying the target in every query image. Few-shot semantic segmentation (FSS) addresses this challenge by specifying a novel category at inference from a small set of annotated support examples. Existing FSS methods follow one of two routes: (i) converting support examples into geometric prompts by matching support and query patch features in a frozen VFM, which improves generalization but underperforms on fine-grained targets due to coarse patch features; or (ii) learning an explicit concept representation through meta-learning on base classes, tens of labeled images, or learned text-token conditioning, which improves performance but limits cross-domain generalization. We therefore ask whether a single annotated example can define a transferable concept directly, without meta-learning, additional annotated data, or a class name. We show that a frozen SAM-3 can hold such a concept in its prompt space, a shared token sequence into which its text, geometric, and visual-exemplar encoders write. Fitting concept tokens in this space bypasses the text encoder entirely, and thus the language prior that limits generalization. We introduce AwSAM, a vocabulary-free FSS framework that fits a set of concept tokens from a single annotated example by test-time optimization. We further study external localization cues by pairing the fitted tokens with point prompts from a simple closed-form discriminant on VFM features. AwSAM sets a new state-of-the-art in one-shot vocabulary-free FSS across 12 diverse benchmarks, outperforming the strongest prior method by 11.3 mIoU.",
@@ -55894,7 +55894,8 @@
       "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
       "translation_provider": "llm",
       "versions": [
-        "2612.33114v1"
+        "2612.33114v1",
+        "2612.33114v2"
       ]
     },
     "2612.33540": {
@@ -56234,7 +56235,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-22T13:39:27.859264+00:00",
-      "latest_version": "2612.34423v1",
+      "latest_version": "2612.34423v2",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Lacking explicit evidence constraints, the reasoning processes of vision-language models often yield plausible yet inaccurate diagnoses. Multi-agent debate frameworks, which has recently emerged, attempt to mitigate this bias by introducing diverse perspectives through free-form discussions. However, such free-form discussions lack explicit evidence constraints, resulting unsupported reasoning,and textual noise spread during the interaction. To address these issues, we propose RoboColon, a diagnostic pipeline that employs multi-agent debate with iterative correction to achieve concise, evidence-based polyp image diagnosis. First, to lay a foundation for the diagnosis, we design a novel evidence extraction process, where we invoke task-specific evidence models for lesion localization, guideline retrieval and segmentation. Second, we propose PolypDebate, a staged claim-level debate paradigm, where agents independently formulate diagnoses, cross-review one another's claims, and revise those less reliable claims, ultimately to generate the final diagnosis. This staged process restricts the discussion scope to suppress textual noise while grounding diagnostic claims in visual and clinical guideline evidence. Finally, we propose PolypTrust, a matrix that enhances diagnostic accuracy by evaluating multi-agents'responses through confidence scoring and selecting the most reliable answer to construct the final diagnosis. Experiments demonstrate that RoboColon outperforms single-agent and multi-agent baselines by an average of 5%, achieving an average LLM-Score of 88.09 for report-level quality, a Colon-DLC score of 82.50 for attribute-level correctness, and a Textual-NSR of 0.83 for the noise ratio. These results demonstrate that RoboColon enables more evidence-grounded and concise polyp diagnosis, suppressing unsupported diagnostic content.",
@@ -56382,7 +56383,8 @@
       "title_translation_prompt_fingerprint": "bca7795c4703e036518b4b57941ae68c3d5e0ec346c9f66935716c437bb16a88",
       "title_zh": "RoboColon：面向可信息肉诊断的循证多智能体协作",
       "versions": [
-        "2612.34423v1"
+        "2612.34423v1",
+        "2612.34423v2"
       ]
     },
     "2612.34499": {
@@ -59578,6 +59580,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "latest_version": "2612.41793v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Automated cardiac MRI segmentation faces three challenges. Networks can lose accuracy across centres or scanners. Extending them to new views or structures often requires retraining. Supervised training depends on expert annotations. Our goal is to segment seven cardiac structures in any imaging plane, on any cardiac MRI dataset and at any centre. We propose a training-free, zero-shot framework for whole-heart segmentation using a library of 46 labelled 3-D MR volumes from CARE 2025. We indexed 228,889 resliced planes using frozen DINOv2 features. For each target image, we retrieve visually similar slices. Frozen SAM 2 uses these slices and their masks as memory to generate an initial segmentation. We estimate the target plane's position and orientation from the predicted masks. We then reslice the library hearts to match this plane and refine the segmentation. Our method outperformed the best training-free baseline by 23-31 Dice points on short-axis images from five datasets. On long-axis images from two datasets, refinement improved mean Dice by 4.4-6.7 points over the initial SAM 2 segmentation. On held-out CARE 2025 hearts, mean Dice was 0.801 across five standard views when we supplied the view class. Our method required no additional training, target annotations or manual prompts.",
@@ -59743,6 +59746,7 @@
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.41872v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Native 3D generators produce detailed textured meshes within minutes, but their baked textures lack the material regions artists need for local edits. Turning these meshes into editable assets requires deciding which surface components to separate, at what granularity, where they lie on the mesh, and how to shade them. In a six-asset pilot, general-purpose coding agents driven by frontier closed-source vision-language models (VLMs) can write their own labeling code, but open-source backbones are generally slower and less accurate. We introduce Materialist, an agent workflow that delegates segmentation and multi-view geometry to specialized tools while leaving semantic decisions to the VLM. We fine-tune SAM 3.1 with a dense competition head to jointly decode point-text prompts in a single rendered view into mutually exclusive material masks. The prompts determine segmentation granularity, allowing the agent to revise regions for the editing task. We train the segmenter on automatically generated point-mask pairs and public material and part datasets. On 99 artist-authored TexVerse assets with ground-truth material regions, Materialist achieves an oracle mIoU of 0.732 versus 0.636 for the strongest 3D part segmentation baseline, while producing fewer than half as many regions. It also scales to generated assets with millions of faces. With open-source VLMs, Materialist matches the quality of general coding agents driven by closed-source VLMs. Compared with the same open-source VLMs in stock Codex, it uses 4.7x less time and 6.8x fewer tokens.",
@@ -59882,6 +59886,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "latest_version": "2612.42455v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Accurate medical image segmentation is challenging due to the high variance of out-of-distribution (OOD) data, which is costly for acquisition and annotation. However, existing methods often focus on the sub-scenarios of the OOD problem (eg, Domain generalization) and approach this via a pretraining and fine-tuning domain adaptation paradigm, which does not explicitly utilize the intrinsic semantic relationship among those OOD tasks. To address this problem, we introduce a novel Attribute-Based Segmentation (CA-Seg) method to unify the OOD problems, where only the OOD object class semantic information is required to bridge the domain gap. CA-Seg contains two stages of learning: high-level semantic abstraction learning and low-level visual pattern learning. In the first stage of the training phase, we extract morphological knowledge of the tissue/organ of interest using an off-the-shelf Vision-Language Model (VLM), leveraging its rich language and image pattern association ability to describe class semantics into a set of human-understandable text attributes. Subsequently, the concepts serve as a condition to guide the low-level visual pattern learning by using the flow-matching or dice loss. During the adaptation phase, CA-Seg only requires the OOD class labels to rebind the attributes and the target object class to achieve good segmentation performance. CA-Seg addresses the limitations of data scarcity in the broad OOD problems and is computationally efficient in adapting to the OOD data, making it ideal in resource-constrained settings. We evaluated CA-Seg on 3 common OOD tasks in medical image segmentation, demonstrating a high cross-domain segmentation performance with limited data availability. Our code is available at https://github.com/iClaude1998/CA-seg",
@@ -60070,6 +60075,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "latest_version": "2612.44558v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Agents in which a large language model (LLM) writes Python against a robot API are the strongest pure-API entries on the RoboDojo bimanual manipulation benchmark. Much of their reported progress, however, came from task-specific notes, per-task programs and knowledge of the scoring code. The benchmark's Agent Track Rules of November 2026 no longer allow these: the only task-dependent input is the official task description, and nothing may be tuned from rollouts on the benchmark's layouts. We present ActBridge Agent, a task-agnostic code-as-action agent built to these rules. The model sees the same text on every task except that description. It acts through a small API of perception (open-vocabulary segmentation with SAM 3, back-projection and triangulation from calibrated cameras) and IK-checked motion, while a step bridge lets it think without spending simulation steps. In the benchmark committee's own evaluation (50 episodes per task on 34 tasks) it scores 43.48 with gpt-6.2-sol, third among the conforming entries on the board of 16 December 2026; our self-test of the same code on another seed gave 40.97. We also measure what conformance cost, in two steps. An earlier version with notes and programs on 12 tasks scored 62.2 in self-evaluation. A version without them scored 63.29, but the committee's review found that it read the episode's step limit and had been tuned from layout rollouts. Removing both, and re-measuring the motion constants in a scene of our own, lowered the same-seed score by 22.3 points, with losses on 19 of 34 tasks. We report the skills we withdrew, the changes that measured negative, and how episodes fail. Since run-to-run variance is large (a standard deviation of 22.9 points per task-seed unit at two episodes), development before the review relied on concurrent paired runs. We describe that protocol and release our development and evaluation logs.",
@@ -60219,6 +60225,7 @@
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.44750v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Zero-shot 3D visual grounding often restricts a scanned scene to a small set of query-relevant views before a vision-language model (VLM) makes its grounding decision. This reduces computation but also removes potentially valuable visual evidence before the grounding model can assess it. We investigate whether the effect of this restriction on grounding accuracy depends on the VLM being used. We introduce Observe-Then-Ground (OTG), a grounding method and controlled evaluation protocol in which the VLM, in a single call, selects an image and localizes the target in 2D, followed by a fixed downstream pathway for segmentation, RGB-D lifting, and 3D instance assignment. Only the observations supplied to the VLM are varied. Across the same nested CLIP-ranked Top-3/6/12/24 inputs, dense Qwen3-VL checkpoints become less accurate as the number of views increases beyond their best-performing compact configuration, whereas GPT-5.6 and Gemini improve up to Top-12 and remain broadly stable at Top-24. From Top-6 to Top-24, recovering previously unseen targets accounts for the net improvement for GPT and Gemini, whereas all dense Qwen checkpoints exhibit a decrease in mean final 3D accuracy on targets that were already visible. For Qwen 4B, 8B, and 32B, this degradation is primarily associated with less accurate 2D bounding-box localization rather than a failure to select an image containing the target. Their localization is more reliable when the selected image occupies one of the first three positions in the input sequence, while relevance ordering, which places the most query-relevant views first, mitigates this degradation. These findings support compact, relevance-ordered inputs for smaller VLMs and show that the influence of view preselection on grounding accuracy depends on the VLM being used.",
@@ -60355,6 +60362,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-29T14:41:32.812602+00:00",
+      "latest_version": "2612.44859v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "In promptable medical image segmentation, different box prompts for the same target can yield several plausible masks. Even the best of these masks may fall short of a predefined quality criterion. Scoring each mask independently overlooks differences among predictions, and a single quality estimate does not specify how likely a mask is to meet the criterion. We propose MedJev-U, which adapts the Jev paradigm to mask selection and quality assessment through uncertainty-guided typed visual judgment. Given a fixed set of masks from the frozen Medical Segment Anything Model (MedSAM), we use disagreement among predictions as a cue to uncertainty. For mask selection (Choice), disagreement-guided pairwise refinement uses signed differences between predictions to pool visual features and update the candidate ranking. A shared quality head combines visual features with candidate-wise disagreement descriptors to estimate a quality distribution for each mask. The estimated Dice coefficient (Score) and the probability of meeting the quality criterion (Noul) jointly determine whether to accept the mask selected by Choice. Across four datasets spanning computed tomography, ultrasound, endoscopy, and optical coherence tomography, MedJev-U improves selected-mask Dice by 1.56--8.16 percentage points over MedSAM's native score selection on identical candidate pools. The full ranking model improves Dice by 1.30--2.21 percentage points over Pointer-only scoring. Adding disagreement descriptors improves qualification AUROC on all four datasets and reduces mean expected calibration error by approximately 11\\% for Choice after pairwise refinement and 13\\% for Noul. At matched coverage, MedJev-U reduces the proportion of accepted masks that fall below the quality threshold by 0.57--2.55 percentage points compared with a score-only policy.",
@@ -60485,6 +60493,511 @@
       "title_zh": "MedJev-U：不确定性引导的Jev范式用于医学分割中的类型化视觉判断",
       "versions": [
         "2612.44859v1"
+      ]
+    },
+    "2612.45585": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "paper": {
+        "abstract": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at https://github.com/BM2Lab/SlicerAgentKit.",
+        "authors": [
+          "Letian Ai",
+          "Aravindan Kolandaivelu",
+          "Junichi Tokuda",
+          "Yue Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.45585v1",
+        "published": "2026-12-28T21:37:41+00:00",
+        "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+        "updated": "2026-12-28T21:37:41+00:00",
+        "version_id": "2612.45585v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "biomedical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomy"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "surgical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.45585v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.45585v1"
+      ]
+    },
+    "2612.45707": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "paper": {
+        "abstract": "Accurate mitral valve (MV) segmentation is essential for quantitative anatomical assessment, patient-specific intervention planning, and intraoperative guidance. However, existing benchmarks predominantly focus on individual imaging modalities. We introduce the Mitral Valve Anatomy Analysis (MVAA) benchmark, a multimodal challenge covering cardiac computed tomography (CT), three-dimensional transesophageal echocardiography (3D TEE), and intraoperative surgical videos. The benchmark comprises 1,167 CT volumes (127 labelled), 175 labelled 3D TEE volumes, and 1,690 surgical video frames from 102 patients (311 labelled). A total of 171 participants from 56 teams registered for the challenge, with 35 teams completing the final evaluation. We systematically analyse the ten highest-ranked solutions through quantitative and qualitative evaluation, methodological comparison, and ranking sensitivity analysis. nnU-Net-based frameworks predominated in volumetric segmentation, whereas pretrained visual encoders, particularly DINO- and SAM-based models, were frequently adopted for surgical video analysis. Unlabelled data were extensively exploited in CT and surgical video tasks through self-supervised and semi-supervised learning strategies. The highest mean Dice similarity coefficients (DSCs) reached 0.8536, 0.9464, and 0.8546 for CT, 3D TEE, and surgical video, respectively. The overall winning team ranked first in 82.84% of 5,151 metric-weighting configurations, indicating substantial ranking stability under alternative evaluation schemes. MVAA provides a reproducible benchmark and systematic methodological insights into modality-specific segmentation strategies and annotation-efficient learning.",
+        "authors": [
+          "Jieyun Bai",
+          "Jiake Li",
+          "Qinyuan Zeng",
+          "Bo Deng",
+          "Rodrigo Medellín-Robles",
+          "Chingyi Ho",
+          "Mohamed Hammad",
+          "Yashu Liu",
+          "Han Wu",
+          "Dinggang Shen",
+          "Jie Xu",
+          "Bowen Guo",
+          "Yi Guo",
+          "Yuanyuan Wang",
+          "Zeju Li",
+          "Matej Gazda",
+          "David Paik",
+          "Zhuohang Li",
+          "Hongshun Ling",
+          "Harshit Agrawal",
+          "Yue Qi",
+          "Xin Yang",
+          "Asuka Shin",
+          "Kazuyuki Inoue",
+          "Sida Chen",
+          "Bo Du",
+          "Hui Xu",
+          "Yue Zhao",
+          "Eirik Fagerbakke",
+          "Arian Ranjbar",
+          "Junxiao Chen",
+          "Sanket Kachole",
+          "Spyridon Bakas",
+          "Zi Yang",
+          "Yu Fu",
+          "Sidratul Montaha",
+          "Nilanjan Ray",
+          "Xinyu Yang",
+          "Shunsuke Kikuchi",
+          "Han Xu",
+          "Roland Eils",
+          "Xihe Qiu",
+          "Yingfa Li",
+          "Yu Gu",
+          "Julia Mellert",
+          "Anja Hennemuth",
+          "Jiansong Zhang",
+          "Linlin Shen",
+          "Durgesh Kumar Singh",
+          "Anne Schistad Solberg",
+          "Donglin Yang",
+          "Wei Hu",
+          "Hang Yang",
+          "Daoming Lyu",
+          "Meijing Li",
+          "Runnan He",
+          "Xiuyun Liu",
+          "Abdul Qayyum",
+          "Steven A. Niederer",
+          "Sihan Chen",
+          "Jianning Chi",
+          "Taiping Qu",
+          "Hongkai Zhang",
+          "Xiaowei Xu",
+          "Fangyijie Wang",
+          "Kathleen Curran",
+          "Hua Lu",
+          "Shengjie Liao",
+          "Yufei Zhan",
+          "Yu Zhang",
+          "Mohammad Yaqub",
+          "Karim Lekadir",
+          "Henggui Zhang",
+          "Guang Yang",
+          "Jichao Zhao",
+          "Xiaoshen Zhang",
+          "Shuo Li"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.45707v1",
+        "published": "2026-12-29T00:32:58+00:00",
+        "title": "MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging",
+        "updated": "2026-12-29T00:32:58+00:00",
+        "version_id": "2612.45707v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.45707v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.45707v1"
+      ]
+    },
+    "2612.46131": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "paper": {
+        "abstract": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), LoRA MedSAM had a higher clDice than the U-Net that received the image and a vesselness map (difference 0.039, 95% CI 0.035 to 0.042). Frozen MedSAM was slightly higher in clDice than this U-Net (0.005, 0.003 to 0.008), but lower in Dice. We then found that resizing had broken the HRF labels. Scoring against the full-size labels gave the same conclusions. An image-only U-Net was stronger than the U-Net with the map. It came within 0.003 clDice of LoRA MedSAM on average over the other three external datasets, but was 0.030 lower on HRF, and it was about 35 times faster. We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used. The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
+        "authors": [
+          "Thanadon Piboonthummasak"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.46131v1",
+        "published": "2026-12-29T07:43:08+00:00",
+        "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
+        "updated": "2026-12-29T07:43:08+00:00",
+        "version_id": "2612.46131v1"
+      },
+      "rule_hits": [
+        "medical_objective",
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "SAM",
+              "OBJECTIVE"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "retinal"
+                }
+              ],
+              "OBJECTIVE": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "topology"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "clDice"
+                }
+              ],
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "MedSAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "vessel segmentation"
+                }
+              ]
+            },
+            "route": "medical_objective"
+          },
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "MedSAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "vessel segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.46131v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.46131v1"
+      ]
+    },
+    "2612.46534": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "paper": {
+        "abstract": "Infrared small target detection remains challenging due to the limited appearance cues of weak and spatially compact targets, making contextual discrimination essential for distinguishing targets from complex backgrounds. Large-scale vision foundation models, such as Segment Anything Model (SAM), offer rich pretrained representations that may capture transferable scene structures and contextual relationships. However, their broad visual perception capabilities do not directly translate into effective infrared small target localization. In this work, we explore how task-specific infrared evidence can harness the contextual potential of frozen SAM3 representations for small target detection. Specifically, we develop three attribute-oriented pathways to model local contrast, background-relative deviation, and scale-dependent responses, providing complementary evidence for target discrimination. Their fused evidence representation modulates the frozen scene context extracted by SAM3, while a progressive coarse-to-fine decoder propagates the modulated context and incorporates infrared features and evidence across resolutions for pixel-level prediction. Experiments on IRSTD-1K and SIRST-UAVB demonstrate that attribute-evidence conditioning enables effective utilization of frozen SAM3 representations and achieves competitive performance on infrared small target segmentation. Code will be released.",
+        "authors": [
+          "Wen Guo",
+          "Fulong Cai",
+          "Wuzhou Quan",
+          "Mingqiang Wei"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.46534v1",
+        "published": "2026-12-29T13:00:10+00:00",
+        "title": "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence",
+        "updated": "2026-12-29T13:00:10+00:00",
+        "version_id": "2612.46534v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segment anything model"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.46534v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.46534v1"
+      ]
+    },
+    "2612.46920": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "paper": {
+        "abstract": "We introduce TAVOS (Task-Aware Video Object Segmentation), a new benchmark to evaluate a model's ability to ground objects through procedural reasoning. While current VOS benchmarks primarily focus on explicit linguistic descriptions, we argue that effective egocentric AI assistants must identify objects based on their functional relevance to high-level tasks even when those objects remain unmentioned in the instructions. TAVOS contributes a large set of dense, temporally-consistent, task-level mask annotations built upon HD-EPIC, organized into a novel functional taxonomy that enables distinguishing between shallow textual grounding and genuine functional reasoning. We further introduce a new evaluation protocol that independently quantifies object-level reasoning (what to segment) and mask-level quality (how to segment), revealing critical failures in current models' task understanding. Finally, we evaluate both existing end-to-end reasoning-segmentation models and modular pipelines that decouple MLLM-based reasoning, segmentation and temporal propagation. Our experiments show substantial limitations in current models' ability to recover the complete set of task-relevant objects. We further show that the flexibility of modular pipelines enables substantial improvements through appropriate component choices and prompting strategies, achieving higher task coverage while reducing false-positive predictions. Nevertheless, recovering less directly specified objects remains challenging, highlighting the gap between conventional video segmentation and task-level functional understanding.",
+        "authors": [
+          "Julia Tomas-Barba",
+          "Alejandro Perez-Yus",
+          "Jesus Bermudez-Cameo"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.46920v1",
+        "published": "2026-12-29T16:45:40+00:00",
+        "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+        "updated": "2026-12-29T16:45:40+00:00",
+        "version_id": "2612.46920v1"
+      },
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.46920v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.46920v1"
       ]
     }
   },
@@ -63988,10 +64501,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-30",
+      "discovered_candidates": 40,
+      "discovered_papers": 40,
       "run_id": "20261230T134920Z-5acdb642",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-30T13:49:00+00:00",
+          "seen": 6106,
+          "start": "2026-12-16T13:49:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-30T13:49:20.283263+00:00",
       "window": {
         "end": "2026-12-30T13:49:20.283263+00:00",

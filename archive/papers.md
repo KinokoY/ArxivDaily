@@ -4,6 +4,11 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
+| 2026-12-30 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | 待翻译 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
+| 2026-12-30 | Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence | 待翻译 | [arXiv 2612.46534v1](https://arxiv.org/abs/2612.46534v1) |
+| 2026-12-30 | Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets | 待翻译 | [arXiv 2612.46131v1](https://arxiv.org/abs/2612.46131v1) |
+| 2026-12-30 | MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging | 待翻译 | [arXiv 2612.45707v1](https://arxiv.org/abs/2612.45707v1) |
+| 2026-12-30 | From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer | 待翻译 | [arXiv 2612.45585v1](https://arxiv.org/abs/2612.45585v1) |
 | 2026-12-29 | MedJev-U: Uncertainty Guided Jev Paradigm for Typed Visual Judgment in Medical Segmentation | MedJev-U：不确定性引导的Jev范式用于医学分割中的类型化视觉判断 | [arXiv 2612.44859v1](https://arxiv.org/abs/2612.44859v1) |
 | 2026-12-29 | Help or Hinder? View Preselection in VLM-Based Zero-Shot 3D Grounding | 帮助还是妨碍？基于VLM的零样本3D定位中的视角预选 | [arXiv 2612.44750v1](https://arxiv.org/abs/2612.44750v1) |
 | 2026-12-29 | ActBridge Agent: Task-Agnostic Code-as-Action for Bimanual Manipulation | ActBridge 智能体：面向双臂操作的任务无关代码即动作方法 | [arXiv 2612.44558v1](https://arxiv.org/abs/2612.44558v1) |
