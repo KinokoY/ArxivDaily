@@ -60525,6 +60525,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "intended_tier": "translation",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at https://github.com/BM2Lab/SlicerAgentKit.",
@@ -60543,6 +60544,17 @@
         "updated": "2026-12-28T21:37:41+00:00",
         "version_id": "2612.45585v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_reasoning"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -60691,7 +60703,7 @@
         "source": "matched",
         "version_id": "2612.45585v1"
       },
-      "stage": "uncertain",
+      "stage": "ready",
       "versions": [
         "2612.45585v1"
       ]
@@ -60812,6 +60824,17 @@
         "updated": "2026-12-29T00:32:58+00:00",
         "version_id": "2612.45707v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -60932,6 +60955,18 @@
         "updated": "2026-12-29T07:43:08+00:00",
         "version_id": "2612.46131v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "medical_objective",
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
@@ -61191,6 +61226,17 @@
         "updated": "2026-12-29T13:00:10+00:00",
         "version_id": "2612.46534v1"
       },
+      "presentation_modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "presentation_rule_hits": [
+        "transferable_objective"
+      ],
       "presentation_rule_trace": {
         "clauses": [
           {
