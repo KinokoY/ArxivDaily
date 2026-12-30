@@ -1,0 +1,200 @@
+{
+  "alert": false,
+  "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/30/20261230T134920Z-5acdb642-04eaad080cae.md",
+  "chain_roots": [
+    "20261230T134920Z-5acdb642-04eaad080cae"
+  ],
+  "content_hash": "04eaad080caecc3c49e9ff936d745c2b9c77a00922586e07713a82a813de2332",
+  "day": "2026-12-30",
+  "digest_id": "20261230T134920Z-5acdb642-04eaad080cae",
+  "empty": false,
+  "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/28",
+  "items": [
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "We introduce TAVOS (Task-Aware Video Object Segmentation), a new benchmark to evaluate a model's ability to ground objects through procedural reasoning. While current VOS benchmarks primarily focus on explicit linguistic descriptions, we argue that effective egocentric AI assistants must identify objects based on their functional relevance to high-level tasks even when those objects remain unmentioned in the instructions. TAVOS contributes a large set of dense, temporally-consistent, task-level mask annotations built upon HD-EPIC, organized into a novel functional taxonomy that enables distinguishing between shallow textual grounding and genuine functional reasoning. We further introduce a new evaluation protocol that independently quantifies object-level reasoning (what to segment) and mask-level quality (how to segment), revealing critical failures in current models' task understanding. Finally, we evaluate both existing end-to-end reasoning-segmentation models and modular pipelines that decouple MLLM-based reasoning, segmentation and temporal propagation. Our experiments show substantial limitations in current models' ability to recover the complete set of task-relevant objects. We further show that the flexibility of modular pipelines enables substantial improvements through appropriate component choices and prompting strategies, achieving higher task coverage while reducing false-positive predictions. Nevertheless, recovering less directly specified objects remains challenging, highlighting the gap between conventional video segmentation and task-level functional understanding.",
+        "authors": [
+          "Julia Tomas-Barba",
+          "Alejandro Perez-Yus",
+          "Jesus Bermudez-Cameo"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.46920v1",
+        "published": "2026-12-29T16:45:40+00:00",
+        "title": "TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision",
+        "updated": "2026-12-29T16:45:40+00:00",
+        "version_id": "2612.46920v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "general_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "REASON"
+            ],
+            "keywords": {
+              "REASON": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "reasoning segmentation"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "general_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.46920v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "我们提出TAVOS（任务感知视频物体分割），这是一个用于评估模型通过程序性推理进行物体定位能力的新基准。当前VOS基准主要关注显式的语言描述，而我们认为，有效的第一人称AI助手必须根据物体与高层任务的功能相关性来识别物体，即使这些物体在指令中未被提及。TAVOS基于HD-EPIC构建了一大批密集、时间一致的任务级掩码标注，并将其组织为一个新的功能分类体系，从而能够区分浅层文本定位与真正的功能推理。我们进一步引入了一种新的评估协议，独立量化物体级推理（分割什么）和掩码级质量（如何分割），揭示了当前模型在任务理解方面的关键失败。最后，我们评估了现有的端到端推理-分割模型，以及将基于MLLM的推理、分割和时间传播解耦的模块化流水线。我们的实验表明，当前模型在恢复完整的任务相关物体集合方面存在显著局限。我们进一步表明，模块化流水线的灵活性能够通过合适的组件选择和提示策略实现实质性改进，在提高任务覆盖率的同时减少假阳性预测。尽管如此，恢复较少被直接指定的物体仍然具有挑战性，这凸显了传统视频分割与任务级功能理解之间的差距。",
+        "title_zh": "TAVOS：第一人称视觉中的任务感知视频物体分割"
+      }
+    },
+    {
+      "modules": [
+        "title",
+        "title_translation",
+        "abstract",
+        "abstract_translation",
+        "source",
+        "screening_routes"
+      ],
+      "paper": {
+        "abstract": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at https://github.com/BM2Lab/SlicerAgentKit.",
+        "authors": [
+          "Letian Ai",
+          "Aravindan Kolandaivelu",
+          "Junichi Tokuda",
+          "Yue Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.45585v1",
+        "published": "2026-12-28T21:37:41+00:00",
+        "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+        "updated": "2026-12-28T21:37:41+00:00",
+        "version_id": "2612.45585v1"
+      },
+      "recovery_of": "",
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "biomedical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "anatomy"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "tumor"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "CT"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "surgical"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "large language model"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.45585v1"
+      },
+      "summary": null,
+      "tier": "translation",
+      "translation": {
+        "abstract_zh": "生物医学成像任务——从解剖建模到手术规划——通常需要针对其特定目标定制的精确 3D 分割。现有分割智能体主要关注掩膜生成，对将任务特定细化与下游操作相结合提供的支持有限。我们提出 SlicerAgentKit，这是一个开源工具包，使大语言模型（LLM）智能体能够在统一工作流中执行 3D 分割、细化和下游任务。我们开发了四个互补工具，分别用于根据自由文本请求生成初始分割、去除不连通伪影、裁剪不需要的区域以及恢复缺失的解剖结构。该框架通过可扩展接口将外部 LLM 智能体连接到 3D Slicer，使用户能够将这些工具与现有成像功能组合成可复用工作流。在 Pediatric-CT-SEG 上，先去除孤岛再进行填充使平均 Dice 从 76.18 提高到 78.59。在模拟用户输入下，细化提升了全部五个评估数据集的平均 Dice，其中 AortaSeg24 上的相对增益最大，为 15.43%。该框架通过四个涉及心脏建模、肺肿瘤评估、导管导航模拟和肝切除规划的工作流进行了评估。不同的 LLM 智能体框架执行了该工作流，全部 80 次运行均满足预定义的任务特定标准。这四个智能体工具支持跨数据集的任务特定分割与细化，并且不同的智能体框架均成功完成了具有代表性的生物医学成像任务。SlicerAgentKit 弥合了自动分割与下游生物医学成像应用之间的差距，使 LLM 智能体能够在统一的成像环境中编排分割、细化和任务特定操作。源代码可在 https://github.com/BM2Lab/SlicerAgentKit 获取。",
+        "title_zh": "从分割到下游任务：3D Slicer 中的智能体式 3D 分割、细化与应用"
+      }
+    }
+  ],
+  "notification_hash": "7e8673ecf0402547e044f78a8f3b877f59b6d6389441943b881fee45aa8c60ec",
+  "recovery_of": [],
+  "rendered": {
+    "2612.45585": "rendered_inline_translation",
+    "2612.46920": "rendered_inline_translation"
+  },
+  "run_id": "20261230T134920Z-5acdb642",
+  "schema_version": 1
+}
