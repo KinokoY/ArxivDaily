@@ -14357,9 +14357,16 @@
       "content_hash": "04eaad080caecc3c49e9ff936d745c2b9c77a00922586e07713a82a813de2332",
       "created_at": "2026-12-30T13:49:20.283263+00:00",
       "day": "2026-12-30",
+      "delivery": {
+        "detail": "wechat_status",
+        "polls": 1,
+        "pushid": "79339556",
+        "status": "confirmed"
+      },
       "digest_id": "20261230T134920Z-5acdb642-04eaad080cae",
       "empty": false,
       "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/28",
+      "finished_at": "2026-12-30T13:55:51.870028+00:00",
       "items": [
         {
           "modules": [
@@ -14549,7 +14556,7 @@
       },
       "run_id": "20261230T134920Z-5acdb642",
       "schema_version": 1,
-      "status": "sending"
+      "status": "confirmed"
     }
   },
   "feedback": {
@@ -60842,7 +60849,6 @@
       ]
     },
     "2612.45585": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -60878,7 +60884,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -60903,7 +60909,6 @@
         "updated": "2026-12-28T21:37:41+00:00",
         "version_id": "2612.45585v1"
       },
-      "pending_digest": "20261230T134920Z-5acdb642-04eaad080cae",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -61063,7 +61068,7 @@
         "source": "matched",
         "version_id": "2612.45585v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "从分割到下游任务：3D Slicer 中的智能体式 3D 分割、细化与应用",
       "translation": {
         "abstract_zh": "生物医学成像任务——从解剖建模到手术规划——通常需要针对其特定目标定制的精确 3D 分割。现有分割智能体主要关注掩膜生成，对将任务特定细化与下游操作相结合提供的支持有限。我们提出 SlicerAgentKit，这是一个开源工具包，使大语言模型（LLM）智能体能够在统一工作流中执行 3D 分割、细化和下游任务。我们开发了四个互补工具，分别用于根据自由文本请求生成初始分割、去除不连通伪影、裁剪不需要的区域以及恢复缺失的解剖结构。该框架通过可扩展接口将外部 LLM 智能体连接到 3D Slicer，使用户能够将这些工具与现有成像功能组合成可复用工作流。在 Pediatric-CT-SEG 上，先去除孤岛再进行填充使平均 Dice 从 76.18 提高到 78.59。在模拟用户输入下，细化提升了全部五个评估数据集的平均 Dice，其中 AortaSeg24 上的相对增益最大，为 15.43%。该框架通过四个涉及心脏建模、肺肿瘤评估、导管导航模拟和肝切除规划的工作流进行了评估。不同的 LLM 智能体框架执行了该工作流，全部 80 次运行均满足预定义的任务特定标准。这四个智能体工具支持跨数据集的任务特定分割与细化，并且不同的智能体框架均成功完成了具有代表性的生物医学成像任务。SlicerAgentKit 弥合了自动分割与下游生物医学成像应用之间的差距，使 LLM 智能体能够在统一的成像环境中编排分割、细化和任务特定操作。源代码可在 https://github.com/BM2Lab/SlicerAgentKit 获取。",
@@ -61711,7 +61716,6 @@
       ]
     },
     "2612.46920": {
-      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -61743,7 +61747,7 @@
           "kind": "normal",
           "recovery_of": "",
           "rendered": "rendered_inline_translation",
-          "status": "sending",
+          "status": "confirmed",
           "tier": "translation"
         }
       ],
@@ -61767,7 +61771,6 @@
         "updated": "2026-12-29T16:45:40+00:00",
         "version_id": "2612.46920v1"
       },
-      "pending_digest": "20261230T134920Z-5acdb642-04eaad080cae",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -61849,7 +61852,7 @@
         "source": "matched",
         "version_id": "2612.46920v1"
       },
-      "stage": "ready",
+      "stage": "delivered",
       "title_zh": "TAVOS：第一人称视觉中的任务感知视频物体分割",
       "translation": {
         "abstract_zh": "我们提出TAVOS（任务感知视频物体分割），这是一个用于评估模型通过程序性推理进行物体定位能力的新基准。当前VOS基准主要关注显式的语言描述，而我们认为，有效的第一人称AI助手必须根据物体与高层任务的功能相关性来识别物体，即使这些物体在指令中未被提及。TAVOS基于HD-EPIC构建了一大批密集、时间一致的任务级掩码标注，并将其组织为一个新的功能分类体系，从而能够区分浅层文本定位与真正的功能推理。我们进一步引入了一种新的评估协议，独立量化物体级推理（分割什么）和掩码级质量（如何分割），揭示了当前模型在任务理解方面的关键失败。最后，我们评估了现有的端到端推理-分割模型，以及将基于MLLM的推理、分割和时间传播解耦的模块化流水线。我们的实验表明，当前模型在恢复完整的任务相关物体集合方面存在显著局限。我们进一步表明，模块化流水线的灵活性能够通过合适的组件选择和提示策略实现实质性改进，在提高任务覆盖率的同时减少假阳性预测。尽管如此，恢复较少被直接指定的物体仍然具有挑战性，这凸显了传统视频分割与任务级功能理解之间的差距。",
