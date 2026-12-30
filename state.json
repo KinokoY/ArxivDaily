@@ -60868,9 +60868,30 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "we explore how task-specific infrared evidence can harness the contextual potential of frozen SAM3 representations for small target detection",
+          "Experiments on IRSTD-1K and SIRST-UAVB demonstrate that attribute-evidence conditioning enables effective utilization of frozen SAM3 representations and achieves competitive performance on infrared small target segmentation"
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文研究红外小目标检测，利用冻结的 SAM3 表征与属性证据调制和编解码器进行分割；虽涉及通用视觉基础模型迁移，但没有针对推理分割、医学影像、RL/DPO 或可迁移优化目标的方法贡献，也未提供优化目标的理论依据或跨任务迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未显示任何优化目标层面的理论分析或跨领域迁移验证。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Infrared small target detection remains challenging due to the limited appearance cues of weak and spatially compact targets, making contextual discrimination essential for distinguishing targets from complex backgrounds. Large-scale vision foundation models, such as Segment Anything Model (SAM), offer rich pretrained representations that may capture transferable scene structures and contextual relationships. However, their broad visual perception capabilities do not directly translate into effective infrared small target localization. In this work, we explore how task-specific infrared evidence can harness the contextual potential of frozen SAM3 representations for small target detection. Specifically, we develop three attribute-oriented pathways to model local contrast, background-relative deviation, and scale-dependent responses, providing complementary evidence for target discrimination. Their fused evidence representation modulates the frozen scene context extracted by SAM3, while a progressive coarse-to-fine decoder propagates the modulated context and incorporates infrared features and evidence across resolutions for pixel-level prediction. Experiments on IRSTD-1K and SIRST-UAVB demonstrate that attribute-evidence conditioning enables effective utilization of frozen SAM3 representations and achieves competitive performance on infrared small target segmentation. Code will be released.",
         "authors": [
@@ -60932,6 +60953,7 @@
         "source": "matched",
         "version_id": "2612.46534v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -60979,12 +61001,7 @@
         "source": "matched",
         "version_id": "2612.46534v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-30T13:49:20.283263+00:00",
-        "run_id": "20261230T134920Z-5acdb642",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.46534v1"
       ]
