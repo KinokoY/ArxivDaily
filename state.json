@@ -60737,9 +60737,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each.",
+          "We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used.",
+          "The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是医学视网膜血管分割的实证比较研究，主要比较冻结/ LoRA 适配的 MedSAM 与小型 U-Net 在未见数据集上的表现，并报告拓扑损失测试时适配、持久同调修复等尝试效果有限。它不属于医学影像推理分割，也没有 RL 或 DPO 方法贡献；拓扑/结构目标仅作为负结果尝试出现，缺少理论依据和可迁移到推理分割任务的实质证据，因此不入选。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_objective",
+        "score": 18,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "未确认论文是否对拓扑损失或持久同调修复提出了新的优化目标或理论分析；摘要仅将其描述为效果有限的尝试。",
+          "未确认其结论是否包含可迁移到推理分割或通用结构目标研究的机制性贡献。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), LoRA MedSAM had a higher clDice than the U-Net that received the image and a vesselness map (difference 0.039, 95% CI 0.035 to 0.042). Frozen MedSAM was slightly higher in clDice than this U-Net (0.005, 0.003 to 0.008), but lower in Dice. We then found that resizing had broken the HRF labels. Scoring against the full-size labels gave the same conclusions. An image-only U-Net was stronger than the U-Net with the map. It came within 0.003 clDice of LoRA MedSAM on average over the other three external datasets, but was 0.030 lower on HRF, and it was about 35 times faster. We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used. The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
         "authors": [
@@ -60857,6 +60880,7 @@
         "source": "matched",
         "version_id": "2612.46131v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_objective",
         "transferable_objective"
@@ -60963,12 +60987,7 @@
         "source": "matched",
         "version_id": "2612.46131v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-30T13:49:20.283263+00:00",
-        "run_id": "20261230T134920Z-5acdb642",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.46131v1"
       ]
