@@ -62019,9 +62019,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation.",
+          "the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification.",
+          "PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline"
+        ],
+        "dpo_is_method": false,
+        "reason": "该文提出PAGE这一强化学习训练方法，核心贡献包括自动构建连续进度奖励与分层优势计算，并用LVLM驱动的子任务分段与完成验证实现轨迹内细粒度信用分配；RL是本研究的方法贡献而非基线。它属于通用长程GUI智能体RL，对医学影像推理分割具有方法参考价值，但摘要未提供医学迁移或理论保证。",
+        "review_evidence": [],
+        "rl_is_method": true,
+        "route": "general_rl",
+        "score": 78,
+        "status": "select",
+        "theory_evidence": false,
+        "tier": "full",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "摘要未说明该分层优势与进度奖励在医学影像推理分割任务上的可迁移性。",
+          "摘要未给出理论收敛或最优性保证。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment despite a substantial capability gap. Group Relative Policy Optimization (GRPO) is a widely used RL algorithm for improving SVLMs, yet its binary outcome rewards provide no intermediate progress signal across trajectories and its uniform advantages lead to semantically-blind credit assignment within each trajectory. We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation. The former derives structured evaluation criteria from successful trajectories through iterative extraction and produces stable continuous progress rewards through multi-round aggregation, while the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline, and competitive performance against the evaluated closed-source LVLMs.",
         "authors": [
@@ -62101,6 +62124,7 @@
         "source": "matched",
         "version_id": "2612.48089v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "general_rl"
       ],
@@ -62157,12 +62181,7 @@
         "source": "matched",
         "version_id": "2612.48089v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-31T14:00:31.982332+00:00",
-        "run_id": "20261231T140031Z-4c3666f9",
-        "stage": "selection"
-      },
+      "stage": "selected",
       "versions": [
         "2612.48089v1"
       ]
