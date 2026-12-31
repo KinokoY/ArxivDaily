@@ -61724,7 +61724,9 @@
       ]
     },
     "2612.46537": {
-      "attempts": {},
+      "attempts": {
+        "selection": 1
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
@@ -61745,6 +61747,46 @@
         "published": "2026-12-29T13:01:42+00:00",
         "title": "GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement",
         "updated": "2026-12-29T13:01:42+00:00",
+        "version_id": "2612.46537v1"
+      },
+      "presentation_rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
         "version_id": "2612.46537v1"
       },
       "rule_hits": [
@@ -61791,6 +61833,11 @@
         "version_id": "2612.46537v1"
       },
       "stage": "candidate",
+      "stage_started": {
+        "at": "2026-12-31T14:00:31.982332+00:00",
+        "run_id": "20261231T140031Z-4c3666f9",
+        "stage": "selection"
+      },
       "versions": [
         "2612.46537v1"
       ]
