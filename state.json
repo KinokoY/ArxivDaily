@@ -61949,9 +61949,31 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "without 3D sensors, camera pose, segmentation masks, or a preset scene count",
+          "We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches.",
+          "plug-and-play memory routing for SAM 2.1 and StreamVGGT"
+        ],
+        "dpo_is_method": false,
+        "reason": "The work is a streaming visual-memory architecture for long-horizon perception, not a medical or general reasoning-segmentation method, and it does not propose DPO/RL or a segmentation-specific loss with demonstrated theoretical and transfer value. SAM 2.1 appears only as a plug-and-play routing target; the Noisy-OR predictive energy governs memory activation rather than reasoning-to-mask segmentation.",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "No explicit theoretical justification or transfer evidence is provided for applying the energy-based memory objective to reasoning segmentation or medical-image segmentation."
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
         "authors": [
@@ -62009,6 +62031,7 @@
         "source": "matched",
         "version_id": "2612.47753v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -62050,12 +62073,7 @@
         "source": "matched",
         "version_id": "2612.47753v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2026-12-31T14:00:31.982332+00:00",
-        "run_id": "20261231T140031Z-4c3666f9",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.47753v1"
       ]
