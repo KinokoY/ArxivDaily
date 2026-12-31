@@ -62355,11 +62355,13 @@
         "version_id": "2612.48089v1"
       },
       "stage": "ready",
-      "stage_started": {
-        "at": "2026-12-31T14:00:31.982332+00:00",
-        "run_id": "20261231T140031Z-4c3666f9",
-        "stage": "translation"
+      "title_zh": "PAGE：面向长时程GUI智能体的进度感知与分层优势强化学习",
+      "translation": {
+        "abstract_zh": "大型视觉语言模型（LVLM）在长时程GUI任务上表现良好，但其高昂的推理成本使得小型视觉语言模型（SVLM）在低成本本地部署方面颇具吸引力，尽管存在显著的能力差距。Group Relative Policy Optimization（GRPO）是用于提升SVLM的一种广泛使用的强化学习算法，但其二值结果奖励无法在轨迹间提供中间进度信号，而其均匀优势导致轨迹内语义不敏感的信用分配。我们提出PAGE，一种基于自动进度奖励构建与分层优势计算的强化学习训练方法。前者通过迭代提取从成功轨迹中推导出结构化评估标准，并通过多轮聚合产生稳定的连续进度奖励；后者将基于进度的组间优势与通过LVLM驱动的分段和完成验证获得的轨迹内子任务级优势相结合。在三个长时程GUI场景中，PAGE使用8B SVLM达到79.3%的平均成功率，较GRPO基线提升16.0个百分点，并与所评估的闭源LVLM相比具有竞争力。",
+        "title_zh": "PAGE：面向长时程GUI智能体的进度感知与分层优势强化学习"
       },
+      "translation_prompt_fingerprint": "56cfe9a574867fdf4ddd8444610559b5584fa7f267ed6250f496fddc12536536",
+      "translation_provider": "llm",
       "versions": [
         "2612.48089v1"
       ]
