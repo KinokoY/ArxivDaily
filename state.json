@@ -21150,6 +21150,117 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/28"
+      },
+      "2026-12-31": {
+        "created_at": "2026-12-31T14:14:00.429535+00:00",
+        "papers": {
+          "2612.46537": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "SAM"
+                  ],
+                  "keywords": {
+                    "SAM": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "SAM"
+                      },
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "SAM2"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ]
+                  },
+                  "route": "transferable_objective"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.46537v1"
+            },
+            "title": "GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement",
+            "title_zh": "GrC-SAM2：粒度驱动的序贯三支决策用于SAM掩码精化",
+            "url": "https://arxiv.org/abs/2612.46537v1",
+            "vote": "pending"
+          },
+          "2612.48089": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "SEG",
+                    "VLM",
+                    "RL_PREF"
+                  ],
+                  "keywords": {
+                    "RL_PREF": [
+                      {
+                        "fields": [
+                          "title"
+                        ],
+                        "keyword": "reinforcement learning"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "policy optimization"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "GRPO"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "vision-language models"
+                      }
+                    ]
+                  },
+                  "route": "general_rl"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.48089v1"
+            },
+            "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+            "title_zh": "PAGE：面向长时程GUI智能体的进度感知与分层优势强化学习",
+            "url": "https://arxiv.org/abs/2612.48089v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
