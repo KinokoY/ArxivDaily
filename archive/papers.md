@@ -5,7 +5,7 @@
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
 | 2026-12-31 | PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents | PAGE：面向长时程GUI智能体的进度感知与分层优势强化学习 | [arXiv 2612.48089v1](https://arxiv.org/abs/2612.48089v1) |
-| 2026-12-31 | Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory | 待翻译 | [arXiv 2612.47753v1](https://arxiv.org/abs/2612.47753v1) |
+| 2026-12-31 | Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory | 面向开放式流式视觉记忆的预测式能量吸引子 | [arXiv 2612.47753v1](https://arxiv.org/abs/2612.47753v1) |
 | 2026-12-31 | GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement | GrC-SAM2：粒度驱动的序贯三支决策用于SAM掩码精化 | [arXiv 2612.46537v1](https://arxiv.org/abs/2612.46537v1) |
 | 2026-12-30 | TAVOS: Task-Aware Video Object Segmentation in Egocentric Vision | TAVOS：第一人称视觉中的任务感知视频物体分割 | [arXiv 2612.46920v1](https://arxiv.org/abs/2612.46920v1) |
 | 2026-12-30 | Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence | 洞见未见：利用 SAM3 的上下文潜力通过属性证据进行红外小目标检测 | [arXiv 2612.46534v1](https://arxiv.org/abs/2612.46534v1) |
