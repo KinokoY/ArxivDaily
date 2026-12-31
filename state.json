@@ -327,7 +327,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-30T13:49:20.283263+00:00"
+    "last_complete_end": "2026-12-31T14:00:31.982332+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -60895,6 +60895,7 @@
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.45585v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at https://github.com/BM2Lab/SlicerAgentKit.",
@@ -61110,6 +61111,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "latest_version": "2612.45707v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Accurate mitral valve (MV) segmentation is essential for quantitative anatomical assessment, patient-specific intervention planning, and intraoperative guidance. However, existing benchmarks predominantly focus on individual imaging modalities. We introduce the Mitral Valve Anatomy Analysis (MVAA) benchmark, a multimodal challenge covering cardiac computed tomography (CT), three-dimensional transesophageal echocardiography (3D TEE), and intraoperative surgical videos. The benchmark comprises 1,167 CT volumes (127 labelled), 175 labelled 3D TEE volumes, and 1,690 surgical video frames from 102 patients (311 labelled). A total of 171 participants from 56 teams registered for the challenge, with 35 teams completing the final evaluation. We systematically analyse the ten highest-ranked solutions through quantitative and qualitative evaluation, methodological comparison, and ranking sensitivity analysis. nnU-Net-based frameworks predominated in volumetric segmentation, whereas pretrained visual encoders, particularly DINO- and SAM-based models, were frequently adopted for surgical video analysis. Unlabelled data were extensively exploited in CT and surgical video tasks through self-supervised and semi-supervised learning strategies. The highest mean Dice similarity coefficients (DSCs) reached 0.8536, 0.9464, and 0.8546 for CT, 3D TEE, and surgical video, respectively. The overall winning team ranked first in 82.84% of 5,151 metric-weighting configurations, indicating substantial ranking stability under alternative evaluation schemes. MVAA provides a reproducible benchmark and systematic methodological insights into modality-specific segmentation strategies and annotation-efficient learning.",
@@ -61319,6 +61321,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "latest_version": "2612.46131v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), LoRA MedSAM had a higher clDice than the U-Net that received the image and a vesselness map (difference 0.039, 95% CI 0.035 to 0.042). Frozen MedSAM was slightly higher in clDice than this U-Net (0.005, 0.003 to 0.008), but lower in Dice. We then found that resizing had broken the HRF labels. Scoring against the full-size labels gave the same conclusions. An image-only U-Net was stronger than the U-Net with the map. It came within 0.003 clDice of LoRA MedSAM on average over the other three external datasets, but was 0.030 lower on HRF, and it was about 35 times faster. We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used. The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
@@ -61591,6 +61594,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
+      "latest_version": "2612.46534v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Infrared small target detection remains challenging due to the limited appearance cues of weak and spatially compact targets, making contextual discrimination essential for distinguishing targets from complex backgrounds. Large-scale vision foundation models, such as Segment Anything Model (SAM), offer rich pretrained representations that may capture transferable scene structures and contextual relationships. However, their broad visual perception capabilities do not directly translate into effective infrared small target localization. In this work, we explore how task-specific infrared evidence can harness the contextual potential of frozen SAM3 representations for small target detection. Specifically, we develop three attribute-oriented pathways to model local contrast, background-relative deviation, and scale-dependent responses, providing complementary evidence for target discrimination. Their fused evidence representation modulates the frozen scene context extracted by SAM3, while a progressive coarse-to-fine decoder propagates the modulated context and incorporates infrared features and evidence across resolutions for pixel-level prediction. Experiments on IRSTD-1K and SIRST-UAVB demonstrate that attribute-evidence conditioning enables effective utilization of frozen SAM3 representations and achieves competitive performance on infrared small target segmentation. Code will be released.",
@@ -61719,6 +61723,78 @@
         "2612.46534v1"
       ]
     },
+    "2612.46537": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-31T14:00:31.982332+00:00",
+      "paper": {
+        "abstract": "Initial masks from promptable foundation models, such as SAM and SAM2, often contain co-occurring false positives and false negatives despite high overall accuracy. Global re-decoders risk eroding accurate interiors, whereas thresholding static error maps cannot separate decisive local edits from ambiguities that warrant finer inspection. We propose GrC-SAM2 (Granular-Computing for SAM2), a granularity-driven sequential three-way decision framework for prompt-free mask refinement over disjoint spatial granules. Globally conditioned localization first screens region-level omission and false-alarm mass, forming a sparse initial frontier that leaves reliable regions untouched. Active granules then read a shared pre-level state, combining refinement memory with spatial--frequency cues to separate directional pixel errors along complex contours. A granule-induced risk criterion weighs edit risk against workload cost to select Accept, bidirectional Revise, or Defer, with synchronous updates preserving order invariance. Across three benchmarks spanning standard and multi-megapixel images, GrC-SAM2 improves initial masks while protecting accurate interiors from global over-editing. Risk-priced deferral yields significant gains over two-way control on high-resolution scenes, while halting low-return splitting where coarse granules already suffice. These results establish granularity-driven three-way adjudication as a lightweight, prompt-free mechanism for reconciling segmentation fidelity, edit safety, and computational cost.",
+        "authors": [
+          "Qiyang Yu",
+          "Yu Fang",
+          "Fan Min",
+          "Xin Wang",
+          "Yan Chen",
+          "Xiaoqi Pang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.46537v1",
+        "published": "2026-12-29T13:01:42+00:00",
+        "title": "GrC-SAM2: Granularity-Driven Sequential Three-Way Decisions for SAM Mask Refinement",
+        "updated": "2026-12-29T13:01:42+00:00",
+        "version_id": "2612.46537v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.46537v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.46537v1"
+      ]
+    },
     "2612.46920": {
       "attempts": {
         "selection": 1,
@@ -61758,6 +61834,7 @@
       "failures": {},
       "first_discovered": "2026-12-30T13:49:20.283263+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.46920v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "We introduce TAVOS (Task-Aware Video Object Segmentation), a new benchmark to evaluate a model's ability to ground objects through procedural reasoning. While current VOS benchmarks primarily focus on explicit linguistic descriptions, we argue that effective egocentric AI assistants must identify objects based on their functional relevance to high-level tasks even when those objects remain unmentioned in the instructions. TAVOS contributes a large set of dense, temporally-consistent, task-level mask annotations built upon HD-EPIC, organized into a novel functional taxonomy that enables distinguishing between shallow textual grounding and genuine functional reasoning. We further introduce a new evaluation protocol that independently quantifies object-level reasoning (what to segment) and mask-level quality (how to segment), revealing critical failures in current models' task understanding. Finally, we evaluate both existing end-to-end reasoning-segmentation models and modular pipelines that decouple MLLM-based reasoning, segmentation and temporal propagation. Our experiments show substantial limitations in current models' ability to recover the complete set of task-relevant objects. We further show that the flexibility of modular pipelines enables substantial improvements through appropriate component choices and prompting strategies, achieving higher task coverage while reducing false-positive predictions. Nevertheless, recovering less directly specified objects remains challenging, highlighting the gap between conventional video segmentation and task-level functional understanding.",
@@ -61866,6 +61943,168 @@
       "translation_provider": "llm",
       "versions": [
         "2612.46920v1"
+      ]
+    },
+    "2612.47753": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-31T14:00:31.982332+00:00",
+      "paper": {
+        "abstract": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
+        "authors": [
+          "Qing Su",
+          "Jiaxin Yuan",
+          "Shihao Ji"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG",
+          "cs.RO"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.47753v1",
+        "published": "2026-12-30T04:51:37+00:00",
+        "title": "Predictive Energy-Based Attractors for Open-Ended Streaming Visual Memory",
+        "updated": "2026-12-30T04:51:37+00:00",
+        "version_id": "2612.47753v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM 2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.47753v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.47753v1"
+      ]
+    },
+    "2612.48089": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2026-12-31T14:00:31.982332+00:00",
+      "paper": {
+        "abstract": "Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment despite a substantial capability gap. Group Relative Policy Optimization (GRPO) is a widely used RL algorithm for improving SVLMs, yet its binary outcome rewards provide no intermediate progress signal across trajectories and its uniform advantages lead to semantically-blind credit assignment within each trajectory. We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation. The former derives structured evaluation criteria from successful trajectories through iterative extraction and produces stable continuous progress rewards through multi-round aggregation, while the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline, and competitive performance against the evaluated closed-source LVLMs.",
+        "authors": [
+          "Qingliang Zhang",
+          "Yongqian Sun",
+          "Yuanhong Cai",
+          "Xiaohui Nie",
+          "Jiaju Wang",
+          "Yu Luo",
+          "Jiamin Jiang",
+          "Zhekang Chen",
+          "Yaozheng Fang",
+          "Meng Wang",
+          "Chaobo Xian",
+          "Peng Li",
+          "Dan Pei"
+        ],
+        "categories": [
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.48089v1",
+        "published": "2026-12-30T09:31:40+00:00",
+        "title": "PAGE: Progress-Aware Reinforcement Learning with Hierarchical Advantage for Long-Horizon GUI Agents",
+        "updated": "2026-12-30T09:31:40+00:00",
+        "version_id": "2612.48089v1"
+      },
+      "rule_hits": [
+        "general_rl"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "VLM",
+              "RL_PREF"
+            ],
+            "keywords": {
+              "RL_PREF": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "reinforcement learning"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "policy optimization"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "GRPO"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "vision-language models"
+                }
+              ]
+            },
+            "route": "general_rl"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.48089v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.48089v1"
       ]
     }
   },
@@ -65411,10 +65650,54 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2026-12-31",
+      "discovered_candidates": 42,
+      "discovered_papers": 42,
       "run_id": "20261231T140031Z-4c3666f9",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-31T14:00:00+00:00",
+          "error": "HTTPError (HTTP 429) after 4 attempts",
+          "http_status": 429,
+          "request_attempts": 4,
+          "seen": 2500,
+          "start": "2026-12-17T14:00:00+00:00",
+          "status": "split"
+        },
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-24T14:00:00+00:00",
+          "seen": 3744,
+          "start": "2026-12-17T14:00:00+00:00",
+          "status": "complete"
+        },
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2026-12-31T14:00:00+00:00",
+          "seen": 2335,
+          "start": "2026-12-24T14:00:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2026-12-31T14:00:31.982332+00:00",
       "window": {
         "end": "2026-12-31T14:00:31.982332+00:00",
