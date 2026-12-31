@@ -65409,6 +65409,13 @@
         "start": "2026-12-16T13:49:20.283263+00:00",
         "uncovered": []
       }
+    },
+    {
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "coverage_complete": false,
+      "day": "2026-12-31",
+      "run_id": "20261231T140031Z-4c3666f9",
+      "started_at": "2026-12-31T14:00:31.982332+00:00"
     }
   ],
   "schema_version": 1,
