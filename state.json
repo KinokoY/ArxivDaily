@@ -325,7 +325,7 @@
       "created_at": "2026-12-30T13:49:20.283263+00:00"
     },
     "20261231T140031Z-4c3666f9-434ef26fd07b": {
-      "attempts": 0,
+      "attempts": 1,
       "created_at": "2026-12-31T14:00:31.982332+00:00"
     }
   },
@@ -1073,10 +1073,12 @@
     "2026-12-31": {
       "alerts": [],
       "full_ids": [],
-      "normal_digests": [],
+      "normal_digests": [
+        "20261231T140031Z-4c3666f9-434ef26fd07b"
+      ],
       "query_reservations": 0,
       "review_ids": [],
-      "send_attempts": 0
+      "send_attempts": 1
     }
   },
   "digests": {
@@ -14573,6 +14575,8 @@
     "20261231T140031Z-4c3666f9-434ef26fd07b": {
       "alert": false,
       "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2026/12/31/20261231T140031Z-4c3666f9-434ef26fd07b.md",
+      "attempt_run": "20261231T140031Z-4c3666f9",
+      "attempt_started": "2026-12-31T14:14:09.922814+00:00",
       "chain_root": "20261231T140031Z-4c3666f9-434ef26fd07b",
       "chain_roots": [
         "20261231T140031Z-4c3666f9-434ef26fd07b"
@@ -14764,6 +14768,7 @@
         }
       ],
       "notification_hash": "d1904be778113bf10a8c771e2d8c76f8fc4d8b95f89dafcc82622b696640a69f",
+      "quota_day": "2026-12-31",
       "recovery_of": [],
       "rendered": {
         "2612.46537": "rendered_inline_translation",
@@ -14771,7 +14776,7 @@
       },
       "run_id": "20261231T140031Z-4c3666f9",
       "schema_version": 1,
-      "status": "prepared"
+      "status": "sending"
     }
   },
   "feedback": {
@@ -62053,6 +62058,7 @@
       ]
     },
     "2612.46537": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -62079,7 +62085,18 @@
           "未说明该方法与语言思维链、RL/DPO 或医学结构/拓扑目标的关系，因此方法贡献的迁移价值未确认。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261231T140031Z-4c3666f9-434ef26fd07b",
+      "events": [
+        {
+          "at": "2026-12-31T14:14:09.922814+00:00",
+          "digest_id": "20261231T140031Z-4c3666f9-434ef26fd07b",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
       "intended_tier": "translation",
@@ -62103,6 +62120,7 @@
         "updated": "2026-12-29T13:01:42+00:00",
         "version_id": "2612.46537v1"
       },
+      "pending_digest": "20261231T140031Z-4c3666f9-434ef26fd07b",
       "presentation_modules": [
         "title",
         "title_translation",
@@ -62508,6 +62526,7 @@
       ]
     },
     "2612.48089": {
+      "_pre_attempt_chain": null,
       "attempts": {
         "selection": 1,
         "translation": 1
@@ -62534,7 +62553,18 @@
           "摘要未给出理论收敛或最优性保证。"
         ]
       },
-      "events": [],
+      "delivery_chain": "20261231T140031Z-4c3666f9-434ef26fd07b",
+      "events": [
+        {
+          "at": "2026-12-31T14:14:09.922814+00:00",
+          "digest_id": "20261231T140031Z-4c3666f9-434ef26fd07b",
+          "kind": "normal",
+          "recovery_of": "",
+          "rendered": "rendered_inline_translation",
+          "status": "sending",
+          "tier": "translation"
+        }
+      ],
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
       "intended_tier": "translation",
@@ -62565,6 +62595,7 @@
         "updated": "2026-12-30T09:31:40+00:00",
         "version_id": "2612.48089v1"
       },
+      "pending_digest": "20261231T140031Z-4c3666f9-434ef26fd07b",
       "presentation_modules": [
         "title",
         "title_translation",
