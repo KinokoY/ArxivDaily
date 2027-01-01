@@ -62743,9 +62743,32 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add.",
+          "We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators."
+        ],
+        "dpo_is_method": false,
+        "reason": "该工作面向医学图像分割，核心是将分割建模为经典算子算法搜索，并用LLM迭代修正算子与公式、用数值优化拟合系数，且提出复杂度正则化的算法选择目标。它不是医学影像推理分割，也不涉及隐含请求或空间/位置推理到像素掩码的机制；未体现DPO或强化学习作为方法贡献。复杂度正则化目标属于算法选择/分割优化目标，但摘要未提供其理论依据，也未证明其能实质迁移到推理分割、DPO/RL或拓扑结构目标，因此不足以入选，宜保留不确定。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "medical_objective",
+        "score": 32,
+        "status": "uncertain",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": [
+          "复杂度正则化选择目标是否具有可迁移到医学推理分割或拓扑/结构目标的实质价值，摘要未说明。",
+          "LLM引导的迭代修正是否包含RL或DPO式训练，摘要未体现，不能确认。",
+          "该工作是否涉及隐含请求、空间/位置推理到像素掩码的机制，摘要显示更像传统医学图像分割而非推理分割。"
+        ]
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
         "authors": [
@@ -62822,6 +62845,7 @@
         "source": "matched",
         "version_id": "2612.50249v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "medical_reasoning"
       ],
@@ -62886,12 +62910,7 @@
         "source": "matched",
         "version_id": "2612.50249v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2027-01-01T14:40:04.986170+00:00",
-        "run_id": "20270101T144004Z-fef20b72",
-        "stage": "selection"
-      },
+      "stage": "uncertain",
       "versions": [
         "2612.50249v1"
       ]
