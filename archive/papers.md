@@ -4,7 +4,7 @@
 
 | 日期 | 英文标题 | 中文标题 | 链接 |
 | --- | --- | --- | --- |
-| 2027-01-01 | LEGO SAM: Segment Any LEGO Model through Chain of Disassembly | 待翻译 | [arXiv 2612.51139v1](https://arxiv.org/abs/2612.51139v1) |
+| 2027-01-01 | LEGO SAM: Segment Any LEGO Model through Chain of Disassembly | LEGO SAM：通过拆解链分割任意 LEGO 模型 | [arXiv 2612.51139v1](https://arxiv.org/abs/2612.51139v1) |
 | 2027-01-01 | DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks | 待翻译 | [arXiv 2612.51005v1](https://arxiv.org/abs/2612.51005v1) |
 | 2027-01-01 | Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family | 待翻译 | [arXiv 2612.50800v1](https://arxiv.org/abs/2612.50800v1) |
 | 2027-01-01 | The Return of Classical Operators: Medical Image Segmentation in the LLM Era | 经典算子的回归：大语言模型时代的医学图像分割 | [arXiv 2612.50249v1](https://arxiv.org/abs/2612.50249v1) |
