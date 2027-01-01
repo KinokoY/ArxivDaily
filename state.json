@@ -327,6 +327,10 @@
     "20261231T140031Z-4c3666f9-434ef26fd07b": {
       "attempts": 1,
       "created_at": "2026-12-31T14:00:31.982332+00:00"
+    },
+    "20270101T144004Z-fef20b72-bdd1c3ebbe76": {
+      "attempts": 0,
+      "created_at": "2027-01-01T14:40:04.986170+00:00"
     }
   },
   "collection": {
@@ -14792,6 +14796,126 @@
       "run_id": "20261231T140031Z-4c3666f9",
       "schema_version": 1,
       "status": "confirmed"
+    },
+    "20270101T144004Z-fef20b72-bdd1c3ebbe76": {
+      "alert": false,
+      "archive_url": "https://raw.githubusercontent.com/KinokoY/ArxivDaily/arxivdaily-state/archive/2027/01/01/20270101T144004Z-fef20b72-bdd1c3ebbe76.md",
+      "chain_root": "20270101T144004Z-fef20b72-bdd1c3ebbe76",
+      "chain_roots": [
+        "20270101T144004Z-fef20b72-bdd1c3ebbe76"
+      ],
+      "content_hash": "bdd1c3ebbe76d8ec90a5746b19e911ddd4f9d8b7564b3d94c37b1fed428e1cf6",
+      "created_at": "2027-01-01T14:40:04.986170+00:00",
+      "day": "2027-01-01",
+      "digest_id": "20270101T144004Z-fef20b72-bdd1c3ebbe76",
+      "empty": false,
+      "feedback_url": "https://github.com/KinokoY/ArxivDaily/issues/30",
+      "items": [
+        {
+          "modules": [
+            "title",
+            "title_translation",
+            "abstract",
+            "abstract_translation",
+            "source",
+            "screening_routes"
+          ],
+          "paper": {
+            "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+            "authors": [
+              "Qing Xu",
+              "Zhen Chen"
+            ],
+            "categories": [
+              "cs.CV"
+            ],
+            "pdf_url": "https://arxiv.org/pdf/2612.50249v1",
+            "published": "2026-12-31T11:07:17+00:00",
+            "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+            "updated": "2026-12-31T11:07:17+00:00",
+            "version_id": "2612.50249v1"
+          },
+          "recovery_of": "",
+          "rule_hits": [
+            "medical_reasoning"
+          ],
+          "rule_trace": {
+            "clauses": [
+              {
+                "groups": [
+                  "MED",
+                  "SEG",
+                  "VLM"
+                ],
+                "keywords": {
+                  "MED": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "medical"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "ultrasound"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "microscopy"
+                    },
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "laparoscopic"
+                    }
+                  ],
+                  "SEG": [
+                    {
+                      "fields": [
+                        "abstract",
+                        "title"
+                      ],
+                      "keyword": "segmentation"
+                    }
+                  ],
+                  "VLM": [
+                    {
+                      "fields": [
+                        "abstract"
+                      ],
+                      "keyword": "LLM-guided segmentation"
+                    }
+                  ]
+                },
+                "route": "medical_reasoning"
+              }
+            ],
+            "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+            "source": "matched",
+            "version_id": "2612.50249v1"
+          },
+          "summary": null,
+          "tier": "translation",
+          "translation": {
+            "abstract_zh": "深度神经网络主导医学图像分割已十年之久，但其分割知识隐含在数百万参数之中，使得每一次决策都难以追溯和纠正。经典算子以公式的形式显式表达这些知识，但因其每个公式都必须手工设计而被搁置。我们认为，它们不仅受限于表达能力，还受限于缓慢的人工探索，而大语言模型（LLM）如今可以缓解这一瓶颈。为此，我们提出 ReClassic，一个由 LLM 引导、从经典算子中发现算法的分割框架。我们的贡献有三点。(1) 将分割视为算法搜索：我们将分割表述为算法搜索问题，其中每个算法利用经典算子提取证据、形成区域并调整边界。(2) LLM 引导的细化：我们设计了一个迭代过程，定位这三个阶段中哪一个失败，并引导 LLM 修正其算子与公式，而系数则通过数值优化拟合。(3) 复杂度正则化选择：我们引入一个目标函数，在准确率与算法复杂度（以其系数的幅度衡量）之间取得平衡，并抑制那些准确率增益无法抵消其所增加复杂度的公式项。在推理时，所得的算法既不需要神经网络，也不需要调用 LLM。值得注意的是，ReClassic 在超声、显微和腹腔镜图像上的 Dice 指标上匹配或超越了七个深度网络，同时在单个 CPU 线程上每张图像仅需 15 至 32 ms。仅使用一到五张标注图像，它在每个数据集上都超越了全部七个网络，并在所有方法中取得了最高的平均 Dice。这些结果表明，在 LLM 时代，经典算子可以回归，成为医学图像分割的一种准确、透明且轻量的解决方案。",
+            "title_zh": "经典算子的回归：大语言模型时代的医学图像分割"
+          }
+        }
+      ],
+      "notification_hash": "acdc78064316c96a3d09d7555f05f3a51fcbc242b1d9391654c66311f1f6ccdd",
+      "recovery_of": [],
+      "rendered": {
+        "2612.50249": "rendered_inline_translation"
+      },
+      "run_id": "20270101T144004Z-fef20b72",
+      "schema_version": 1,
+      "status": "prepared"
     }
   },
   "feedback": {
