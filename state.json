@@ -62894,9 +62894,28 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology.",
+          "Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models"
+        ],
+        "dpo_is_method": false,
+        "reason": "该论文的核心贡献是发布首个大规模、多类别、专家 curated 的胰腺导管腺癌组织学切块分割数据集 DHCP，并在此基准上评测 U-Net、DeepLabV3+、SegFormer、SwinUNet、MedSAM2 与 PathSegmentor 等分割模型。它属于医学图像分割数据集与基准评测工作，不涉及推理分割、隐含/空间位置推理到像素掩码的机制，也不以 RL 或 DPO 为方法贡献；所提 human-in-the-loop 流程用于数据标注而非新的可迁移优化目标。MedSAM2/PathSegmentor 仅是基线或比较对象，不能视为本研究方法；亦无传统优化目标的理论依据与迁移证据。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 12,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
         "authors": [
@@ -62956,6 +62975,7 @@
         "source": "matched",
         "version_id": "2612.51005v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -62998,12 +63018,7 @@
         "source": "matched",
         "version_id": "2612.51005v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2027-01-01T14:40:04.986170+00:00",
-        "run_id": "20270101T144004Z-fef20b72",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.51005v1"
       ]
