@@ -62832,9 +62832,29 @@
       "attempts": {
         "selection": 1
       },
+      "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
+      "decision": {
+        "abstract_evidence": [
+          "We show that this inference can fail: a benchmark can move closer to careful annotation and still favor the family of the model that refined it.",
+          "A benchmark rewards models that share its annotation convention, and refining its labels with a model can transfer this advantage from one family to another rather than remove it.",
+          "Refined benchmarks should therefore name their tool, and comparisons that involve its relatives should be confirmed on independent labels."
+        ],
+        "dpo_is_method": false,
+        "reason": "该文是分割基准标签精修偏差的实证分析，指出用 SAM 等模型精修标签会造成排名偏向精修模型家族，并建议报告工具与独立标签验证。它不提出医学影像推理分割方法、RL/DPO 方法或具有理论依据的可迁移优化目标；rule_hits 中的 transferable_objective 仅对应“优势跨模型家族转移”的基准效应，并非分割损失或优化目标的迁移贡献。",
+        "review_evidence": [],
+        "rl_is_method": false,
+        "route": "irrelevant",
+        "score": 8,
+        "status": "reject",
+        "theory_evidence": false,
+        "tier": "light",
+        "transfer_evidence": false,
+        "uncertainty": []
+      },
       "events": [],
       "failures": {},
       "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "model": "deepseek-flash",
       "paper": {
         "abstract": "Foundation models increasingly refine the labels of vision benchmarks. Because the refined labels agree better with careful human annotation, changes in model rankings are interpreted as corrections. We show that this inference can fail: a benchmark can move closer to careful annotation and still favor the family of the model that refined it. COCO has been repaired twice, by annotators (Sama-COCO) and with SAM (COCO-ReM), and both repairs bring its masks closer to the independently drawn masks of LVIS. Only the human repair also brings the model rankings closer. The repair with SAM eliminates all 12 ranking reversals of the original labels relative to LVIS but introduces 13 others, all in favor of SAM's relatives. With identical predictions, these models trail COCO-trained detectors by 2.8 AP on average under LVIS but lead by 1.7 AP under COCO-ReM. Pixels that the refined masks leave out, mostly in holes, at occluders and along object outlines, account for 92% of this shift. When another model refines the same labels, its own relatives gain the most. Networks without SAM weights acquire the advantage by training on SAM-refined masks, and less than half of their gain under COCO-ReM remains under LVIS. A benchmark rewards models that share its annotation convention, and refining its labels with a model can transfer this advantage from one family to another rather than remove it. Refined benchmarks should therefore name their tool, and comparisons that involve its relatives should be confirmed on independent labels.",
         "authors": [
@@ -62884,6 +62904,7 @@
         "source": "matched",
         "version_id": "2612.50800v1"
       },
+      "prompt_fingerprint": "d27291a6a3787f1ec51a4a843b804940da89b0af04cc0553b91353a500018001",
       "rule_hits": [
         "transferable_objective"
       ],
@@ -62919,12 +62940,7 @@
         "source": "matched",
         "version_id": "2612.50800v1"
       },
-      "stage": "candidate",
-      "stage_started": {
-        "at": "2027-01-01T14:40:04.986170+00:00",
-        "run_id": "20270101T144004Z-fef20b72",
-        "stage": "selection"
-      },
+      "stage": "rejected",
       "versions": [
         "2612.50800v1"
       ]
