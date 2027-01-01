@@ -21495,6 +21495,79 @@
         },
         "status": "open",
         "url": "https://github.com/KinokoY/ArxivDaily/issues/29"
+      },
+      "2027-01-01": {
+        "created_at": "2027-01-01T14:45:33.888788+00:00",
+        "papers": {
+          "2612.50249": {
+            "rule_trace": {
+              "clauses": [
+                {
+                  "groups": [
+                    "MED",
+                    "SEG",
+                    "VLM"
+                  ],
+                  "keywords": {
+                    "MED": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "medical"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "ultrasound"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "microscopy"
+                      },
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "laparoscopic"
+                      }
+                    ],
+                    "SEG": [
+                      {
+                        "fields": [
+                          "abstract",
+                          "title"
+                        ],
+                        "keyword": "segmentation"
+                      }
+                    ],
+                    "VLM": [
+                      {
+                        "fields": [
+                          "abstract"
+                        ],
+                        "keyword": "LLM-guided segmentation"
+                      }
+                    ]
+                  },
+                  "route": "medical_reasoning"
+                }
+              ],
+              "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+              "source": "matched",
+              "version_id": "2612.50249v1"
+            },
+            "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+            "title_zh": "经典算子的回归：大语言模型时代的医学图像分割",
+            "url": "https://arxiv.org/abs/2612.50249v1",
+            "vote": "pending"
+          }
+        },
+        "status": "open"
       }
     },
     "repository": "KinokoY/ArxivDaily"
