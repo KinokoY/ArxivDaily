@@ -331,7 +331,7 @@
   },
   "collection": {
     "initial_floor": "2026-09-30T09:52:55.126385+00:00",
-    "last_complete_end": "2026-12-31T14:00:31.982332+00:00"
+    "last_complete_end": "2027-01-01T14:40:04.986170+00:00"
   },
   "daily": {
     "2026-10-07": {
@@ -62110,6 +62110,7 @@
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.46537v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Initial masks from promptable foundation models, such as SAM and SAM2, often contain co-occurring false positives and false negatives despite high overall accuracy. Global re-decoders risk eroding accurate interiors, whereas thresholding static error maps cannot separate decisive local edits from ambiguities that warrant finer inspection. We propose GrC-SAM2 (Granular-Computing for SAM2), a granularity-driven sequential three-way decision framework for prompt-free mask refinement over disjoint spatial granules. Globally conditioned localization first screens region-level omission and false-alarm mass, forming a sparse initial frontier that leaves reliable regions untouched. Active granules then read a shared pre-level state, combining refinement memory with spatial--frequency cues to separate directional pixel errors along complex contours. A granule-induced risk criterion weighs edit risk against workload cost to select Accept, bidirectional Revise, or Defer, with synchronous updates preserving order invariance. Across three benchmarks spanning standard and multi-megapixel images, GrC-SAM2 improves initial masks while protecting accurate interiors from global over-editing. Risk-priced deferral yields significant gains over two-way control on high-resolution scenes, while halting low-return splitting where coarse granules already suffice. These results establish granularity-driven three-way adjudication as a lightweight, prompt-free mechanism for reconciling segmentation fidelity, edit safety, and computational cost.",
@@ -62416,6 +62417,7 @@
       "events": [],
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
+      "latest_version": "2612.47753v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Long-horizon perception from monocular RGB streams requires organizing observations online into persistent, content-addressable scene memories--without 3D sensors, camera pose, segmentation masks, or a preset scene count. Existing memory mechanisms face three structural bottlenecks: (i) competitive slot models fix the slot count under zero-sum softmax, diluting co-visible scenes and preventing quiescence on unseen places; (ii) flat key-value and Hopfield stores grow linearly as $O(T)$ without scene-level grouping or explaining away shared objects across scenes; and (iii) binding distinct co-occurring landmarks into a shared representation averages retrieved features into blurred \"feature soup.\" We introduce Predictive Energy-Based Attractors (PEBA), an $O(1)$-state streaming visual memory atop frozen backbone patches. Online, PEBA infers non-exclusive scene activations via gradient-free, closed-form relaxation of a Noisy-OR Predictive Energy and spawns new scene registers when unexplained visual surprise remains high. By decoupling learned contextual place keys and foreground weights from frozen appearance values, PEBA routes memory writes across multi-facet registers by visual similarity--preventing feature soup while waking dormant memories across long excursions--and trains its lightweight adapter self-supervised across video streams. Across indoor (ScanNet, HM3D, ScanNet++), egocentric (EPIC-KITCHENS), and urban driving (KITTI) streams, diverse frozen visual backbones, and plug-and-play memory routing for SAM 2.1 and StreamVGGT, PEBA consistently improves long-horizon revisit recall and downstream tracking and 3D consistency.",
@@ -62576,6 +62578,7 @@
       "failures": {},
       "first_discovered": "2026-12-31T14:00:31.982332+00:00",
       "intended_tier": "translation",
+      "latest_version": "2612.48089v1",
       "model": "deepseek-flash",
       "paper": {
         "abstract": "Large vision-language models (LVLMs) perform well on long-horizon GUI tasks, but their high inference costs make small VLMs (SVLMs) attractive for cost-effective local deployment despite a substantial capability gap. Group Relative Policy Optimization (GRPO) is a widely used RL algorithm for improving SVLMs, yet its binary outcome rewards provide no intermediate progress signal across trajectories and its uniform advantages lead to semantically-blind credit assignment within each trajectory. We propose PAGE, an RL training method built on automatic progress reward construction and hierarchical advantage computation. The former derives structured evaluation criteria from successful trajectories through iterative extraction and produces stable continuous progress rewards through multi-round aggregation, while the latter combines progress-based inter-rollout advantages with intra-rollout subtask-level advantages obtained through LVLM-driven segmentation and completion verification. Across three long-horizon GUI scenarios, PAGE achieves a 79.3% average success rate with an 8B SVLM, a 16.0 pp gain over the GRPO baseline, and competitive performance against the evaluated closed-source LVLMs.",
@@ -62734,6 +62737,294 @@
       "translation_provider": "llm",
       "versions": [
         "2612.48089v1"
+      ]
+    },
+    "2612.50249": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "paper": {
+        "abstract": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+        "authors": [
+          "Qing Xu",
+          "Zhen Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.50249v1",
+        "published": "2026-12-31T11:07:17+00:00",
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "updated": "2026-12-31T11:07:17+00:00",
+        "version_id": "2612.50249v1"
+      },
+      "rule_hits": [
+        "medical_reasoning"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "MED",
+              "SEG",
+              "VLM"
+            ],
+            "keywords": {
+              "MED": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "medical"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "ultrasound"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "microscopy"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "laparoscopic"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ],
+              "VLM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "LLM-guided segmentation"
+                }
+              ]
+            },
+            "route": "medical_reasoning"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.50249v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.50249v1"
+      ]
+    },
+    "2612.50800": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "paper": {
+        "abstract": "Foundation models increasingly refine the labels of vision benchmarks. Because the refined labels agree better with careful human annotation, changes in model rankings are interpreted as corrections. We show that this inference can fail: a benchmark can move closer to careful annotation and still favor the family of the model that refined it. COCO has been repaired twice, by annotators (Sama-COCO) and with SAM (COCO-ReM), and both repairs bring its masks closer to the independently drawn masks of LVIS. Only the human repair also brings the model rankings closer. The repair with SAM eliminates all 12 ranking reversals of the original labels relative to LVIS but introduces 13 others, all in favor of SAM's relatives. With identical predictions, these models trail COCO-trained detectors by 2.8 AP on average under LVIS but lead by 1.7 AP under COCO-ReM. Pixels that the refined masks leave out, mostly in holes, at occluders and along object outlines, account for 92% of this shift. When another model refines the same labels, its own relatives gain the most. Networks without SAM weights acquire the advantage by training on SAM-refined masks, and less than half of their gain under COCO-ReM remains under LVIS. A benchmark rewards models that share its annotation convention, and refining its labels with a model can transfer this advantage from one family to another rather than remove it. Refined benchmarks should therefore name their tool, and comparisons that involve its relatives should be confirmed on independent labels.",
+        "authors": [
+          "Lian Duan",
+          "Shuchen Dong",
+          "Jingwei Duan"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.50800v1",
+        "published": "2026-12-31T16:15:55+00:00",
+        "title": "Agreement Is Not Enough: Model-Refined Segmentation Benchmarks Can Favor the Refiner's Family",
+        "updated": "2026-12-31T16:15:55+00:00",
+        "version_id": "2612.50800v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.50800v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.50800v1"
+      ]
+    },
+    "2612.51005": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "paper": {
+        "abstract": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
+        "authors": [
+          "Xin Xing",
+          "William Gasper",
+          "Zhikai Chi",
+          "Megan B. Wachsmann",
+          "Matteo Ligorio",
+          "Dario Ghersi"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51005v1",
+        "published": "2026-12-31T17:54:14+00:00",
+        "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+        "updated": "2026-12-31T17:54:14+00:00",
+        "version_id": "2612.51005v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "MedSAM2"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "segmentation"
+                },
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "semantic segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.51005v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.51005v1"
+      ]
+    },
+    "2612.51139": {
+      "attempts": {},
+      "events": [],
+      "failures": {},
+      "first_discovered": "2027-01-01T14:40:04.986170+00:00",
+      "paper": {
+        "abstract": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.",
+        "authors": [
+          "Jiahao Ge",
+          "Hanyou Zheng",
+          "Runsong Zhu",
+          "Hao Xu",
+          "Chi-Wing Fu"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.GR"
+        ],
+        "pdf_url": "https://arxiv.org/pdf/2612.51139v1",
+        "published": "2026-12-31T18:49:35+00:00",
+        "title": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+        "updated": "2026-12-31T18:49:35+00:00",
+        "version_id": "2612.51139v1"
+      },
+      "rule_hits": [
+        "transferable_objective"
+      ],
+      "rule_trace": {
+        "clauses": [
+          {
+            "groups": [
+              "SEG",
+              "SAM"
+            ],
+            "keywords": {
+              "SAM": [
+                {
+                  "fields": [
+                    "abstract",
+                    "title"
+                  ],
+                  "keyword": "SAM"
+                }
+              ],
+              "SEG": [
+                {
+                  "fields": [
+                    "abstract"
+                  ],
+                  "keyword": "segmentation"
+                }
+              ]
+            },
+            "route": "transferable_objective"
+          }
+        ],
+        "rules_fingerprint": "14199fbb173ebbf9a1765c91b247c8f68ca149209c48a033cf9d6288267a61c9",
+        "source": "matched",
+        "version_id": "2612.51139v1"
+      },
+      "stage": "candidate",
+      "versions": [
+        "2612.51139v1"
       ]
     }
   },
@@ -66348,10 +66639,27 @@
       }
     },
     {
+      "collection_errors": [],
       "config_fingerprint": "bf00cada9b0352e65a626812a1408aafd54607c2f2a0dae4525018a5bc5cd4f7",
-      "coverage_complete": false,
+      "coverage_complete": true,
       "day": "2027-01-01",
+      "discovered_candidates": 29,
+      "discovered_papers": 29,
       "run_id": "20270101T144004Z-fef20b72",
+      "shards": [
+        {
+          "categories": [
+            "cs.CV",
+            "cs.LG",
+            "cs.AI",
+            "cs.CL"
+          ],
+          "end": "2027-01-01T14:40:00+00:00",
+          "seen": 5865,
+          "start": "2026-12-18T14:40:00+00:00",
+          "status": "complete"
+        }
+      ],
       "started_at": "2027-01-01T14:40:04.986170+00:00",
       "window": {
         "end": "2027-01-01T14:40:04.986170+00:00",
